@@ -17,13 +17,15 @@
   52
  ],
  "detail": 0.004,
- "tips": ["Oranje dakpannen: westelijke helft. Metalen daken of plastic nepdakpannen: oostelijke helft.", "Kijk naar meerdere huizen. Het telt pas als bijna alle daken hetzelfde zijn."],
-  "metas": [
+ "tips": [
+  "Oranje dakpannen: westelijke helft. Metalen daken of plastic nepdakpannen: oostelijke helft.",
+  "Kijk naar meerdere huizen. Het telt pas als bijna alle daken hetzelfde zijn."
+ ],
+ "metas": [
   {
    "id": "daken",
    "name": "Daken",
    "ask": "Waar zie je dit vooral?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "west",
@@ -97,26 +99,22 @@
      "id": "oranje",
      "name": "Bijna alle huizen hebben oranje dakpannen",
      "zones": [
-      "west"
+      "west",
+      "midden"
      ],
      "images": [
       "romania-oranje.jpg"
-     ],
-     "light": [
-      "midden"
      ]
     },
     {
      "id": "metaal",
      "name": "Bijna alle huizen hebben metalen daken of plastic nepdakpannen",
      "zones": [
-      "oost"
+      "oost",
+      "midden"
      ],
      "images": [
       "romania-metaal.jpg"
-     ],
-     "light": [
-      "midden"
      ]
     }
    ]

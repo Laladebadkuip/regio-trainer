@@ -40,11 +40,11 @@ Kijk naar `brazil.json` (cijfers) en `argentina.json` (foto's).
   - Bron: de tekst die Lala voor het land plakte. Neem alleen over wat helpt bij het raden: uitzonderingen, wat een nummer niet zegt, hoe je iets herkent, wat je makkelijk verwart, en overlap tussen gebieden. Verzin er niets bij.
   - Hooguit ongeveer 6, elk 1 of 2 korte zinnen. Gewone tekst, geen HTML en geen links. Gaat het over één meta, begin dan met het onderwerp ("Wegnummers: ...").
   - Een tip mag een antwoord verklappen: hij staat open in de zijbalk als het land gekozen is, en dichtgeklapt tijdens een vraag.
-- `note` bij een meta staat wel open naast de vraag. Zet daar dus alleen in hoe je het nummer leest of wat je eerst aanklikt, nooit waar een gebied ligt.
+- `note` bij een meta staat wel open naast de vraag. Zet daar dus alleen in hoe je het nummer leest, nooit waar een gebied ligt.
 - Alleen tekst veranderd (`tips`, `note`, `ask`)? `node $T/tips.mjs <land>` zet die in het gebouwde bestand, zonder de kaart opnieuw te bouwen.
 - `metas[].zones[]`: `id`, `provinces`, en `cue` (kort, zoals "4") of `name`. Elke provincie zit precies één keer in een zone. `labelAt: [lengte, breedte]` verplaatst het label.
 - Zonder `questions` wordt elke zone met een `cue` één vraag. Zones zonder `cue` zijn dan afleiding.
-- `metas[].questions[]`: `id`, `name`, `zones` (allemaal aan te klikken), `light` (lichtrood op Plonk It: na `zones` aan te klikken, telt niet voor de score; te vroeg klikken is fout), `also` (hoeft niet, maar is ook niet fout), en `images: ["<land>-<vraag>.jpg"]` of `cue`.
+- `metas[].questions[]`: `id`, `name`, `zones` (allemaal aan te klikken), `also` (hoeft niet, maar is ook niet fout), en `images: ["<land>-<vraag>.jpg"]` of `cue`.
 - `borders: "nuts3"`: fijnere grenzen voor Europa (Eurostat NUTS 3, districten), ook voor de buurlanden. Handig als netnummers of postcodes door een provincie lopen, zoals in Duitsland, waar Natural Earth alleen deelstaten heeft. `build.sh` regelt de rest. De id's zie je met `python3 $T/nuts.py && python3 $T/provinces.py admin1-nuts3.geojson DEU`.
 - `hideProvinces: true`: geen dunne lijntjes tussen de provincies. Zet dit aan bij `nuts3`, want die lijntjes maken de kaart druk. `detail` rond 0.004 past bij een land zo groot als Duitsland.
 - In `provinces` mag een id op `*` eindigen: `"DE2*"` is alles wat met DE2 begint. Een precies id of een langer begin in een andere zone gaat voor.
@@ -66,9 +66,11 @@ Verander een `id` van een meta, zone of vraag niet meer als het land online staa
 - Verdeel een land in ongeveer 10 stukken, niet in 100. Vaak is alleen het eerste cijfer genoeg, soms de eerste twee.
 - Lala kiest per land de metas. Metas kunnen door elkaar komen, elk met een eigen kaart.
 - Voeg gebieden toe als afleiding, zodat het goede gebied niet het enige is.
-- Overlappen gebieden, maak dan subregio's die je samen moet aanklikken. Nooit meer dan 3 gebieden per vraag (`zones` en `light` samen). Is een meta gewoon noord tegen zuid, maak dan maar 2 gebieden.
-- Alleen donkerrood op Plonk It is het goede antwoord. Lichtrood komt pas daarna, als aparte stap die niet telt voor de score.
-- Zet bij fotovragen met `light` als `note`: "Klik eerst het hoofdgebied (donkerrood)."
+- **Vaste regel van Lala: elk antwoord is 1 gebied en 1 klik.** Een antwoord wordt alleen opgeknipt waar het overlapt met een ander antwoord van dezelfde meta.
+  Voorbeeld: gebied 1 is groot en gebied 2 ligt erin. Dan komen er twee gebieden op de kaart: 2, en wat er van 1 overblijft. Vraag 1 vraagt om allebei, vraag 2 alleen om 2.
+  Losse stukken zonder overlap (Kyushu en Okinawa, twee kusten) zijn samen 1 gebied: een klik op een van de stukken is goed. `build-country.mjs` stopt als een land zich hier niet aan houdt.
+- Nooit meer dan 3 gebieden per vraag.
+- Donkerrood en lichtrood op Plonk It horen samen bij het antwoord. Er is geen aparte stap voor lichtrood. Zet in `tips` waar iets het meest voorkomt.
 - Heeft een land metas met heel andere gebieden, geef elke meta dan een eigen, simpele kaart (zie `ecuador.json` en `guatemala.json`).
 - Het landmenu blijft op elk scherm zichtbaar.
 - Bij een landschap of voorwerp zie je een foto en niet de tekst. De naam komt pas na het antwoord.

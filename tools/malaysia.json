@@ -79,7 +79,6 @@
    "id": "palen",
    "name": "Palen en lantaarnpalen",
    "ask": "Waar zie je dit?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "schiereiland",
@@ -121,14 +120,12 @@
      "id": "zwart",
      "name": "Zwarte stickers op palen",
      "zones": [
-      "schiereiland"
+      "schiereiland",
+      "sarawak",
+      "sabah"
      ],
      "images": [
       "malaysia-zwart.jpg"
-     ],
-     "light": [
-      "sarawak",
-      "sabah"
      ]
     },
     {

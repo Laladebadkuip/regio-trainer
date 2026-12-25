@@ -33,23 +33,16 @@
    "id": "paalplaatjes",
    "name": "Palen",
    "ask": "Waar zie je dit vooral?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "oost",
-     "name": "Oosten en zuiden",
+     "name": "Oosten en zuiden, met Kaunas",
      "provinces": [
       "LT-UT",
       "LT-VL",
       "LT-AL",
       "LT-PN",
-      "LT-MR"
-     ]
-    },
-    {
-     "id": "midden",
-     "name": "Kaunas",
-     "provinces": [
+      "LT-MR",
       "LT-KU"
      ]
     },
@@ -73,9 +66,6 @@
      ],
      "images": [
       "lithuania-metaal.jpg"
-     ],
-     "light": [
-      "midden"
      ]
     }
    ]

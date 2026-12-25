@@ -33,13 +33,17 @@
   "w": 1800,
   "h": 1600
  },
- "tips": ["Hoge antenne: de draad zit helemaal boven het midden. Die zie je alleen in de noordelijke helft, dus dit is de nuttigste van de twee.", "Lage antenne: de meeste draad zit onder het midden, soms met een klein stukje bovenaan.", "Het vlakste gebied ligt rond Guayaquil, vooral langs de E-25 en de E-48.", "Pas op: de Amazone is ook heel vlak."],
-  "metas": [
+ "tips": [
+  "Hoge antenne: de draad zit helemaal boven het midden. Die zie je alleen in de noordelijke helft, dus dit is de nuttigste van de twee.",
+  "Lage antenne: de meeste draad zit onder het midden, soms met een klein stukje bovenaan.",
+  "Het vlakste gebied ligt rond Guayaquil, vooral langs de E-25 en de E-48.",
+  "Pas op: de Amazone is ook heel vlak."
+ ],
+ "metas": [
   {
    "id": "antenne",
    "name": "Antenne van de Google-auto",
    "ask": "Waar zie je dit?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "noord",
@@ -92,13 +96,11 @@
      "id": "laag",
      "name": "Lage antenne",
      "zones": [
-      "zuid"
+      "zuid",
+      "noord"
      ],
      "images": [
       "ecuador-antenne-laag.jpg"
-     ],
-     "light": [
-      "noord"
      ]
     }
    ]
@@ -107,7 +109,6 @@
    "id": "vlak",
    "name": "Vlakke gebieden",
    "ask": "Waar zie je dit?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "noordkust",

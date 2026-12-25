@@ -35,13 +35,16 @@
   "w": 1800,
   "h": 1200
  },
- "tips": ["Het midden is bergachtig en het noorden is meestal vrij vlak.", "Google-auto: de balk rechtsboven wijst bijna overal naar voren. In het zuidoosten wijst hij juist naar achteren.", "Blauw touw aan de balk rechtsonder hoort bij de auto met de balk naar achteren."],
-  "metas": [
+ "tips": [
+  "Het midden is bergachtig en het noorden is meestal vrij vlak.",
+  "Google-auto: de balk rechtsboven wijst bijna overal naar voren. In het zuidoosten wijst hij juist naar achteren.",
+  "Blauw touw aan de balk rechtsonder hoort bij de auto met de balk naar achteren."
+ ],
+ "metas": [
   {
    "id": "landschap",
    "name": "Landschap",
    "ask": "Waar zie je dit?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "noorden",
@@ -121,7 +124,6 @@
    "id": "auto",
    "name": "Google-auto",
    "ask": "Waar rijdt deze auto?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "noorden",

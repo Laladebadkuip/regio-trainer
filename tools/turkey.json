@@ -168,11 +168,10 @@
    "id": "daken",
    "name": "Daken: pannen, plat, piramide",
    "ask": "Waar zie je dit dak vooral?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "west",
-     "name": "West en midden",
+     "name": "Westen en midden",
      "provinces": [
       "TR-03",
       "TR-05",
@@ -216,29 +215,7 @@
       "TR-74",
       "TR-77",
       "TR-78",
-      "TR-81"
-     ]
-    },
-    {
-     "id": "zuidwestkust",
-     "name": "Zuidwestkust",
-     "provinces": [
-      "TR-48",
-      "TR-07"
-     ]
-    },
-    {
-     "id": "zuidkust",
-     "name": "Mersin en Adana",
-     "provinces": [
-      "TR-33",
-      "TR-01"
-     ]
-    },
-    {
-     "id": "oostrand",
-     "name": "Band ten oosten van het midden",
-     "provinces": [
+      "TR-81",
       "TR-52",
       "TR-58",
       "TR-28",
@@ -253,9 +230,19 @@
      ]
     },
     {
-     "id": "zuidoost",
-     "name": "Zuidoosten",
+     "id": "zuidwestkust",
+     "name": "Zuidwestkust",
      "provinces": [
+      "TR-48",
+      "TR-07"
+     ]
+    },
+    {
+     "id": "zuidkust",
+     "name": "Zuidoosten, met Mersin en Adana",
+     "provinces": [
+      "TR-33",
+      "TR-01",
       "TR-27",
       "TR-79",
       "TR-63",
@@ -274,13 +261,7 @@
      "name": "Rond het Vanmeer",
      "provinces": [
       "TR-65",
-      "TR-13"
-     ]
-    },
-    {
-     "id": "vanrand",
-     "name": "Rand rond Van",
-     "provinces": [
+      "TR-13",
       "TR-04",
       "TR-49",
       "TR-30",
@@ -308,23 +289,14 @@
       "west",
       "zuidwestkust"
      ],
-     "light": [
-      "oostrand"
-     ],
      "images": [
       "turkey-pannen.jpg"
-     ],
-     "also": [
-      "zuidkust"
      ]
     },
     {
      "id": "plat",
      "name": "Platte daken",
      "zones": [
-      "zuidoost"
-     ],
-     "light": [
       "zuidkust",
       "zuidwestkust"
      ],
@@ -338,9 +310,6 @@
      "zones": [
       "van"
      ],
-     "light": [
-      "vanrand"
-     ],
      "images": [
       "turkey-piramide.jpg"
      ]
@@ -351,11 +320,10 @@
    "id": "metaal",
    "name": "Daken: metaal",
    "ask": "Waar zie je dit dak vooral?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "noordoost",
-     "name": "Noordoosten",
+     "name": "Oosten en noordoosten",
      "provinces": [
       "TR-75",
       "TR-36",
@@ -374,13 +342,7 @@
       "TR-49",
       "TR-12",
       "TR-13",
-      "TR-62"
-     ]
-    },
-    {
-     "id": "band",
-     "name": "Band rond het noordoosten",
-     "provinces": [
+      "TR-62",
       "TR-52",
       "TR-58",
       "TR-44",
@@ -471,9 +433,6 @@
      "name": "Metalen daken",
      "zones": [
       "noordoost"
-     ],
-     "light": [
-      "band"
      ],
      "images": [
       "turkey-metaal.jpg"

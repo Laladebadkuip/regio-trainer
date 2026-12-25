@@ -474,19 +474,28 @@
    ]
   }
  ],
- "tips": ["Bijna heel Botswana is plat. Zie je heuvels, dan zit je meestal in een van de heuvelgebieden in het oosten.", "Ook in de heuvelgebieden zijn grote stukken plat, en een losse heuvel kan ver daarbuiten staan.", "Rode grond: stevig en rotsachtig, niet zanderig of stoffig. Je ziet er gele bladeren, kale bomen en soms gevallen blad."],
-  "metas": [
+ "tips": [
+  "Bijna heel Botswana is plat. Zie je heuvels, dan zit je meestal in een van de heuvelgebieden in het oosten.",
+  "Ook in de heuvelgebieden zijn grote stukken plat, en een losse heuvel kan ver daarbuiten staan.",
+  "Rode grond: stevig en rotsachtig, niet zanderig of stoffig. Je ziet er gele bladeren, kale bomen en soms gevallen blad."
+ ],
+ "metas": [
   {
    "id": "landschap",
    "name": "Heuvels en rode grond",
    "ask": "Waar zie je dit?",
-   "note": "Klik alle donkerrode gebieden.",
    "zones": [
     {
      "id": "heuvels-oost",
-     "name": "Oostelijke heuvels",
+     "name": "Oostelijke en zuidoostelijke heuvels",
      "provinces": [
-      "BW-CE~h_"
+      "BW-CE~h_",
+      "BW-KL~z",
+      "BW-SE",
+      "BW-SO~z",
+      "BW-KW~z",
+      "BW-GA",
+      "BW-LO"
      ]
     },
     {
@@ -497,30 +506,12 @@
      ]
     },
     {
-     "id": "heuvels-zuid",
-     "name": "Zuidoostelijke heuvels",
-     "provinces": [
-      "BW-KL~z",
-      "BW-SE",
-      "BW-SO~z",
-      "BW-KW~z",
-      "BW-GA",
-      "BW-LO"
-     ]
-    },
-    {
      "id": "rood-noord",
-     "name": "Strook boven Francistown",
+     "name": "Strook boven Francistown en de oostpunt",
      "provinces": [
       "BW-CE_~n",
       "BW-NE~n",
-      "BW-FR~n"
-     ]
-    },
-    {
-     "id": "rood-punt",
-     "name": "Oostpunt",
-     "provinces": [
+      "BW-FR~n",
       "BW-CE__~p",
       "BW-SP"
      ]
@@ -555,8 +546,7 @@
      "name": "Heuvels",
      "zones": [
       "heuvels-oost",
-      "overlap",
-      "heuvels-zuid"
+      "overlap"
      ],
      "images": [
       "botswana-heuvels.jpg"
@@ -567,7 +557,6 @@
      "name": "Rode, stenige grond met herfstkleuren",
      "zones": [
       "rood-noord",
-      "rood-punt",
       "overlap"
      ],
      "images": [

@@ -5,6 +5,8 @@ const pp = (await import(createRequire(process.cwd() + '/').resolve('puppeteer-c
 const C = process.argv[2], site = path.resolve(import.meta.dirname, '../site'), dir = fs.mkdtempSync('/tmp/play-'), port = 8200 + Math.floor(Math.random() * 700);
 fs.cpSync(site, dir, { recursive: true }); fs.writeFileSync(dir + '/countries/index.json', JSON.stringify([{ id: C, name: C }]));
 const D = JSON.parse(fs.readFileSync(`${dir}/countries/${C}.json`)); let bad = 0; const fail = t => { bad++; console.log('PROBLEEM', t) };
+// one answer is one area, cut up only where another answer overlaps it
+for (const m of D.metas) { const seen = {}; for (const z of m.zones) { const by = (m.questions ?? []).filter(q => q.zones.includes(z.id) || q.light?.includes(z.id)).map(q => q.id).join(' + '); if (by && seen[by]) fail(`${m.id}: ${seen[by]} and ${z.id} should be one area (${by})`); seen[by] = z.id } }
 for (const m of D.metas) for (const q of m.questions ?? []) { if (q.zones.length + (q.light?.length ?? 0) > 3) fail(`${q.id}: more than 3 areas`); if (!q.name) fail(`${q.id}: no name`); if (!q.cue && !q.images?.length) fail(`${q.id}: no picture and no cue`);
   for (const i of q.images ?? []) if (!fs.existsSync(`${dir}/countries/${i}`)) fail('missing picture ' + i) }
 const srv = spawn('node_modules/.bin/http-server', [dir, '-p', port, '-s', '-c-1'], { stdio: 'ignore' }); await new Promise(r => setTimeout(r, 1500));

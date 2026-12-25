@@ -35,17 +35,19 @@
   "w": 2000,
   "h": 1200
  },
- "tips": ["Overhangende daken op houten palen zie je vooral in het noorden. De huizen zijn soms fel gekleurd.", "Tuktuks met een open voorkant rijden vooral in de noordelijke helft, het meest bij de Amazone in het noorden."],
-  "metas": [
+ "tips": [
+  "Overhangende daken op houten palen zie je vooral in het noorden. De huizen zijn soms fel gekleurd.",
+  "Tuktuks met een open voorkant rijden vooral in de noordelijke helft, het meest bij de Amazone in het noorden."
+ ],
+ "metas": [
   {
    "id": "noorden",
    "name": "Gebouwen en tuktuks",
    "ask": "Waar zie je dit?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "noordwest",
-     "name": "Noordwesten",
+     "name": "Noorden, tot en met Lima",
      "provinces": [
       "PE-TUM",
       "PE-PIU",
@@ -53,21 +55,9 @@
       "PE-LAL",
       "PE-CAJ",
       "PE-AMA",
-      "PE-SAM"
-     ]
-    },
-    {
-     "id": "amazone",
-     "name": "Loreto en Ucayali",
-     "provinces": [
+      "PE-SAM",
       "PE-LOR",
-      "PE-UCA"
-     ]
-    },
-    {
-     "id": "midden",
-     "name": "Áncash tot Lima en Junín",
-     "provinces": [
+      "PE-UCA",
       "PE-ANC",
       "PE-HUC",
       "PE-LIM",
@@ -114,24 +104,16 @@
      ],
      "images": [
       "peru-gebouwen.jpg"
-     ],
-     "light": [
-      "amazone",
-      "midden"
      ]
     },
     {
      "id": "tuktuk",
      "name": "Tuktuks met open voorkant",
      "zones": [
-      "noordwest",
-      "amazone"
+      "noordwest"
      ],
      "images": [
       "peru-tuktuk.jpg"
-     ],
-     "light": [
-      "midden"
      ]
     }
    ]

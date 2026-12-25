@@ -62,9 +62,13 @@ const metas = def.metas.map(expand).map(m => {
   const used = m.zones.flatMap(z => z.provinces);
   const missing = home.map(g => g.properties.id).filter(i => names[i] && !used.includes(i)); // Natural Earth has a few unnamed islets
   if (missing.length || new Set(used).size !== used.length || used.some(u => !(u in names))) throw Error(`${m.id}: missing ${missing}, or a duplicate/unknown province`);
+  // Lala's rule: an answer is one area and takes one click. It is only cut up where another answer of the same meta overlaps it
+  const covers = {}; for (const z of m.zones) { const by = (m.questions ?? []).filter(q => q.zones.includes(z.id)).map(q => q.id).sort().join(' + '); if (by) (covers[by] ??= []).push(z.id); }
+  for (const [by, ids] of Object.entries(covers)) if (ids.length > 1) throw Error(`${m.id}: merge ${ids.join(' and ')} into one zone, nothing else overlaps there (${by})`);
+  if (m.questions?.some(q => q.light)) throw Error(`${m.id}: "light" is gone, put those areas in zones`);
   for (const q of m.questions ?? []) {
-    for (const z of [...q.zones, ...q.light ?? [], ...q.also ?? []]) if (!m.zones.some(x => x.id === z)) throw Error(`${q.id}: unknown zone ${z}`);
-    if (q.zones.length + (q.light?.length ?? 0) > 3) throw Error(`${q.id}: more than 3 areas to click`);
+    for (const z of [...q.zones, ...q.also ?? []]) if (!m.zones.some(x => x.id === z)) throw Error(`${q.id}: unknown zone ${z}`);
+    if (q.zones.length > 3) throw Error(`${q.id}: more than 3 areas to click`);
   }
   return { ...m, zones: m.zones.map(z => {
     const g = merge(topo, home.filter(x => z.provinces.includes(x.properties.id)));

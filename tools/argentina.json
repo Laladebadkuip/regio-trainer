@@ -44,13 +44,17 @@
   "w": 1800,
   "h": 1200
  },
- "tips": ["Maïs groeit in bijna het hele noorden, maar het meest in Córdoba, Santa Fe en Santiago del Estero.", "Sorghum zie je vooral in Santa Fe, en minder in Córdoba en Buenos Aires.", "Kleine meertjes langs de weg wijzen op Buenos Aires.", "Vlak en kaal landschap ligt in het midden van het zuiden."],
-  "metas": [
+ "tips": [
+  "Maïs groeit in bijna het hele noorden, maar het meest in Córdoba, Santa Fe en Santiago del Estero.",
+  "Sorghum zie je vooral in Santa Fe, en minder in Córdoba en Buenos Aires.",
+  "Kleine meertjes langs de weg wijzen op Buenos Aires.",
+  "Vlak en kaal landschap ligt in het midden van het zuiden."
+ ],
+ "metas": [
   {
    "id": "landschap",
    "name": "Landschappen",
    "ask": "Waar zie je dit?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "noordwest",
@@ -170,14 +174,11 @@
      "id": "sorghum",
      "name": "Sorghumvelden",
      "zones": [
-      "santafe"
+      "santafe",
+      "buenosaires"
      ],
      "images": [
       "argentina-sorghum.jpg"
-     ],
-     "light": [
-      "cordoba",
-      "buenosaires"
      ],
      "also": [
       "entrerios"
@@ -187,7 +188,6 @@
      "id": "mais",
      "name": "Maïsvelden",
      "zones": [
-      "cordoba",
       "santafe",
       "santiago"
      ],
@@ -195,9 +195,9 @@
       "argentina-mais.jpg"
      ],
      "also": [
-      "buenosaires",
       "noordwest",
-      "cuyo"
+      "cuyo",
+      "buenosaires"
      ]
     }
    ],
@@ -238,15 +238,9 @@
     },
     {
      "id": "santafe",
-     "name": "Santa Fe",
+     "name": "Córdoba en Santa Fe",
      "provinces": [
-      "AR-S"
-     ]
-    },
-    {
-     "id": "cordoba",
-     "name": "Córdoba",
-     "provinces": [
+      "AR-S",
       "AR-X"
      ]
     },
@@ -280,8 +274,7 @@
       "AR-V"
      ]
     }
-   ],
-   "note": "Klik eerst het hoofdgebied (donkerrood)."
+   ]
   }
  ]
 }

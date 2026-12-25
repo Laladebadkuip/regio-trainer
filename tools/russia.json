@@ -89,11 +89,10 @@
    "id": "boom",
    "name": "Bomen",
    "ask": "Waar zie je dit vooral?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "rood",
-     "name": "Oosten",
+     "name": "Oosten en midden",
      "provinces": [
       "KYA-n",
       "KYA-s",
@@ -110,13 +109,7 @@
       "RU-CHU",
       "RU-KAM",
       "RU-KK",
-      "RU-TY"
-     ]
-    },
-    {
-     "id": "licht",
-     "name": "Overgang",
-     "provinces": [
+      "RU-TY",
       "RU-YAN",
       "RU-TOM",
       "RU-NVS",
@@ -202,9 +195,6 @@
      "zones": [
       "rood"
      ],
-     "light": [
-      "licht"
-     ],
      "images": [
       "russia-lariks.jpg"
      ]
@@ -215,7 +205,6 @@
    "id": "bloem",
    "name": "Bloemen",
    "ask": "Waar zie je dit vooral?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "rood",
@@ -231,13 +220,7 @@
       "RU-KHM",
       "RU-X01~",
       "RU-SA",
-      "KYA-n"
-     ]
-    },
-    {
-     "id": "licht",
-     "name": "Strook eronder",
-     "provinces": [
+      "KYA-n",
       "RU-KR",
       "RU-NGR",
       "RU-PSK",
@@ -332,9 +315,6 @@
      "zones": [
       "rood"
      ],
-     "light": [
-      "licht"
-     ],
      "images": [
       "russia-wilgenroosje.jpg"
      ]
@@ -345,11 +325,10 @@
    "id": "paal",
    "name": "Paaltjes",
    "ask": "Waar zie je dit vooral?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "rood",
-     "name": "Oosten",
+     "name": "Oosten, vanaf Koergan",
      "provinces": [
       "KYA-n",
       "KYA-s",
@@ -372,13 +351,7 @@
       "RU-TOM",
       "RU-ALT",
       "RU-AL",
-      "RU-KEM"
-     ]
-    },
-    {
-     "id": "licht",
-     "name": "Rond Koergan",
-     "provinces": [
+      "RU-KEM",
       "RU-TYU",
       "RU-KGN"
      ]
@@ -457,9 +430,6 @@
      "name": "Heel dun paaltje op een stok",
      "zones": [
       "rood"
-     ],
-     "light": [
-      "licht"
      ],
      "images": [
       "russia-dun-paaltje.jpg"

@@ -24,13 +24,17 @@
   "y": -300,
   "h": 1600
  },
- "tips": ["Altiplano: de weg zelf is meestal vlak, ook als je heuvels en bergen om je heen ziet.", "Altiplano: gras in losse pollen komt veel voor. De kleur loopt van groen tot dor.", "Andes: hoge bergen aan alle kanten. Ze lopen van noordwest naar zuidoost, tussen de Altiplano en de Amazone.", "Pas op: ook op de Altiplano staan losse, kleinere bergen."],
-  "metas": [
+ "tips": [
+  "Altiplano: de weg zelf is meestal vlak, ook als je heuvels en bergen om je heen ziet.",
+  "Altiplano: gras in losse pollen komt veel voor. De kleur loopt van groen tot dor.",
+  "Andes: hoge bergen aan alle kanten. Ze lopen van noordwest naar zuidoost, tussen de Altiplano en de Amazone.",
+  "Pas op: ook op de Altiplano staan losse, kleinere bergen."
+ ],
+ "metas": [
   {
    "id": "landschap",
    "name": "Landschappen",
    "ask": "Waar zie je dit?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "altiplano",

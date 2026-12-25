@@ -28,13 +28,17 @@
   22
  ],
  "detail": 0.012,
- "tips": ["Het noorden heeft witte, zanderige grond en een droog landschap.", "De Llanos is een groot laagland ten oosten van de Andes.", "Aan de Pacifische kust wonen vooral Afro-Colombianen.", "Palen: een korte zwarte band boven en onder met een lang geel stuk ertussen wijst op Antioquia. Soms zie je ze ook in Córdoba."],
-  "metas": [
+ "tips": [
+  "Het noorden heeft witte, zanderige grond en een droog landschap.",
+  "De Llanos is een groot laagland ten oosten van de Andes.",
+  "Aan de Pacifische kust wonen vooral Afro-Colombianen.",
+  "Palen: een korte zwarte band boven en onder met een lang geel stuk ertussen wijst op Antioquia. Soms zie je ze ook in Córdoba."
+ ],
+ "metas": [
   {
    "id": "landschap",
    "name": "Landschappen, mensen en palen",
    "ask": "Waar zie je dit?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "noorden",
@@ -52,15 +56,9 @@
     },
     {
      "id": "cordoba",
-     "name": "Córdoba",
+     "name": "Antioquia en Córdoba",
      "provinces": [
-      "CO-COR"
-     ]
-    },
-    {
-     "id": "antioquia",
-     "name": "Antioquia",
-     "provinces": [
+      "CO-COR",
       "CO-ANT"
      ]
     },
@@ -151,13 +149,10 @@
      "id": "paal",
      "name": "Paalmarkering met lang geel middenstuk",
      "zones": [
-      "antioquia"
+      "cordoba"
      ],
      "images": [
       "colombia-paal.jpg"
-     ],
-     "light": [
-      "cordoba"
      ]
     }
    ]

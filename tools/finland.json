@@ -127,7 +127,6 @@
    "id": "landschap",
    "name": "Landschap en palen",
    "ask": "Waar zie je dit?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "lapland",
@@ -138,25 +137,13 @@
     },
     {
      "id": "zuidwest",
-     "name": "Zuidwesten",
+     "name": "Westen en zuidwesten",
      "provinces": [
       "FI-19",
       "FI-18",
-      "FI-06"
-     ]
-    },
-    {
-     "id": "osterbotten",
-     "name": "Österbotten",
-     "provinces": [
+      "FI-06",
       "FI-12",
-      "FI-03"
-     ]
-    },
-    {
-     "id": "rest-zuid",
-     "name": "Rest van het zuidwesten",
-     "provinces": [
+      "FI-03",
       "FI-17",
       "FI-11",
       "FI-16",
@@ -199,11 +186,7 @@
      "id": "boerenland",
      "name": "Veel boerenland",
      "zones": [
-      "zuidwest",
-      "osterbotten"
-     ],
-     "light": [
-      "rest-zuid"
+      "zuidwest"
      ],
      "images": [
       "finland-boerenland.jpg"
@@ -215,7 +198,6 @@
    "id": "auto",
    "name": "Google-auto",
    "ask": "Waar rijdt deze auto?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "westen",

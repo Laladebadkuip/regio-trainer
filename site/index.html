@@ -161,7 +161,8 @@ function answer(id){if(!round||round.over)return;const[m,z]=cur(),good=z.zones.i
   round=advance(round);next();if(!round.over){el(id)?.classList.add('hit');say((z.cue?`Goed: ${z.cue} is ${z.name}.`:`Goed: ${z.name} (${where(m,z)}).`)+more(),'ok')}}
  else{prog[k]={...p,lv:0,bad:p.bad+1,t:Date.now()};save(k);if(first)round.missed.push(pair);
   const w=zone(m,id);el(id).classList.add('bad');tag(w,true);z.zones.forEach(i=>{el(i).classList.add(found.includes(i)?'ok':'todo');tag(zone(m,i),true)});
-  say(z.cue?`Dat is ${w.cue||w.names.join(', ')}. ${z.cue} ligt in het lichtgroen. Klik alles aan wat lichtgroen is om door te gaan; deze komt aan het einde terug.`:`${z.light?.includes(id)?`${w.names.join(', ')} is lichtrood en komt pas daarna`:`Dat is ${w.names.join(', ')}`}. ${z.name}: ${where(m,z)}. Klik alle lichtgroene gebieden aan om door te gaan; deze komt aan het einde terug.`,'bad');wait='show';
+  const todo=`Klik ${z.zones.length-found.length===1?'het lichtgroene gebied':'alle lichtgroene gebieden'} aan om door te gaan; deze komt aan het einde terug.`;
+  say(z.cue?`Dat is ${w.cue||w.names.join(', ')}. ${z.cue} ligt in het lichtgroen. ${todo}`:`${z.light?.includes(id)?`${w.names.join(', ')} is lichtrood en komt pas daarna`:`Dat is ${w.names.join(', ')}`}. ${z.name}: ${where(m,z)}. ${todo}`,'bad');wait='show';
   store.set(rk(),{...round,q:[...round.q.slice(1),pair]})}}
 
 function save(k){store.set('rt-progress',prog);dirty.add(k);push()}

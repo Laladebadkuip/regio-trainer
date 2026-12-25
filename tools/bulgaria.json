@@ -23,8 +23,13 @@
   "w": 1800,
   "h": 1400
  },
- "tips": ["Netnummers: een nummer uit de buurprovincie komt vaak net over de grens voor.", "Google-auto: tape op een korte antenne hoort bij generatie 3 en zie je vooral in het oosten.", "Google-auto: de onzichtbare auto van generatie 4 rijdt langs de noord- en westgrens en op de noordelijke helft van de kust.", "In het noordoosten komen beide auto's voor."],
-  "metas": [
+ "tips": [
+  "Netnummers: een nummer uit de buurprovincie komt vaak net over de grens voor.",
+  "Google-auto: tape op een korte antenne hoort bij generatie 3 en zie je vooral in het oosten.",
+  "Google-auto: de onzichtbare auto van generatie 4 rijdt langs de noord- en westgrens en op de noordelijke helft van de kust.",
+  "In het noordoosten komen beide auto's voor."
+ ],
+ "metas": [
   {
    "id": "area-1",
    "name": "Netnummers, eerste cijfer",
@@ -115,7 +120,6 @@
    "id": "auto",
    "name": "Google-auto",
    "ask": "Waar rijdt deze auto?",
-   "note": "Klik eerst het hoofdgebied (donkerrood).",
    "zones": [
     {
      "id": "westen",
@@ -156,13 +160,7 @@
       "BG-20",
       "BG-28",
       "BG-02",
-      "BG-26"
-     ]
-    },
-    {
-     "id": "overgang",
-     "name": "Stara Zagora en Kardzhali",
-     "provinces": [
+      "BG-26",
       "BG-24",
       "BG-09"
      ]
@@ -184,9 +182,6 @@
      "zones": [
       "oosten",
       "noordrand"
-     ],
-     "light": [
-      "overgang"
      ],
      "images": [
       "bulgaria-tape.jpg"
