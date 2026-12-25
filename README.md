@@ -7,6 +7,8 @@ Oefen per land welke regio bij een GeoGuessr-meta hoort, zoals netnummers, wegnu
 - `concept/`: de versie met de zoomanimatie, nog niet in gebruik
 - `voorbeeld/`: voorbeeldkaartjes van gebieden
 
+Online oefenen: https://laladebadkuip.github.io/regio-trainer/ (wordt bij elke push naar `main` met wijzigingen in `site/` bijgewerkt)
+
 Lokaal openen:
 
 ```bash
