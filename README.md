@@ -4,7 +4,6 @@ Oefen per land welke regio bij een GeoGuessr-meta hoort, zoals netnummers, wegnu
 
 - `site/`: de trainer zelf (`index.html`) met de kaarten en foto's per land in `countries/`
 - `tools/`: de definitie per land en de scripts die de kaarten bouwen, zie [tools/README.md](tools/README.md)
-- `concept/`: de versie met de zoomanimatie, nog niet in gebruik
 - `voorbeeld/`: voorbeeldkaartjes van gebieden
 
 Online oefenen: https://laladebadkuip.github.io/regio-trainer/ (wordt bij elke push naar `main` met wijzigingen in `site/` bijgewerkt)
