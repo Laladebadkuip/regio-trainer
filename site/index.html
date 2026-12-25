@@ -49,6 +49,7 @@ main[data-style=flat]{background:light-dark(#90daee,#17435c)}main[data-style=fla
 @keyframes hit{from{fill:var(--ok);fill-opacity:.85}}.flash{fill:var(--ok);fill-opacity:0;pointer-events:none;animation:hit .7s ease-out}
 .pv{fill:none;stroke:var(--edge);stroke-opacity:.28;stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:none}
 text{font:800 46px Overpass,system-ui,sans-serif;text-anchor:middle;dominant-baseline:central;fill:#101c40;stroke:#fff;stroke-width:7;stroke-linejoin:round;paint-order:stroke;pointer-events:none}text.w{fill:#fff;stroke:#101c40}
+#labels{pointer-events:none}/* pointing at a photo makes it bigger */.pinb{pointer-events:all;transform-box:fill-box;transform-origin:center;transition:transform .12s}.pinb:hover{transform:translate(var(--x),var(--y)) scale(var(--k))}.pinw{fill:#fff}.pin{fill:none;stroke:#1d2b3a;stroke-width:1.5}.pinl{fill:none;stroke:#101c40;stroke-width:2.5}.pind{fill:#101c40;stroke:#fff;stroke-width:1.5}:is(.pin,.pinl,.pind){vector-effect:non-scaling-stroke}
 #chip{position:fixed;left:0;top:0;pointer-events:none;background:#101c40;color:#fff;font-weight:800;font-size:34px;line-height:1;padding:10px 14px 6px;border-radius:8px;border:2px solid #fff;z-index:5}
 @media(min-width:761px){body:not(.earth):has(#quiz:not([hidden]) #photo:not([hidden])){grid-template-columns:clamp(340px,56vw,980px) minmax(0,1fr)}}
 @media(max-width:760px){body{height:auto;min-height:100%;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(380px,70vh)}#cue{font-size:72px}#msg{min-height:48px}}
@@ -102,8 +103,24 @@ function draw(m,labels){const K=m.c;
  $('map').innerHTML=`<svg viewBox="${K.view.join(' ')}" role="group" aria-label="Kaart van ${esc(K.name)}">${K.bg?`<defs><clipPath id="land"><path d="${K.around}"/>${m.zones.map(z=>`<path d="${z.d}"/>`).join('')}</clipPath></defs>`:''}<path class="around" d="${K.around}"/>${K.bg?`<g clip-path="url(#land)"><image class="bg" href="countries/${esc(look().src)}" x="${K.bg.x}" y="${K.bg.y}" width="${K.bg.w}" height="${K.bg.h}" preserveAspectRatio="none"/></g><path class="veil" d="${K.around}"/>`:''}<path class="al" d="${K.aroundLines}"/>`+
  m.zones.map(z=>`<path class="z" data-z="${esc(z.id)}" d="${z.d}" ${labels?'':`tabindex="0" role="button" aria-label="${esc(z.names.join(', '))}"`}/>`).join('')+
  `<path class="pv" d="${K.provinces}"/><g id="labels"></g></svg>`;
- if(labels)m.zones.forEach(z=>tag(z));}
+ if(labels){m.zones.forEach(z=>tag(z));pins(m)}}
 function tag(z,w){if(!z.cue)return;$('labels').insertAdjacentHTML('beforeend',`<text class="${w?'w':''}" x="${z.at[0]}" y="${z.at[1]}" style="font-size:${+view.labelSize||46}px">${esc(z.cue)}</text>`)}
+// the photos of a meta, each on the area it belongs to, as big as the area allows. They move aside until none overlap; a line then points to the area
+const shape={};
+async function pins(m){const it=(m.questions||[]).flatMap(q=>q.images?.length?q.zones.map(i=>({src:q.images[0],i,a:zone(m,i).at})):[]),g=$('labels');if(!it.length)return;
+ await Promise.all(it.map(p=>shape[p.src]??=new Promise(r=>{const i=new Image;i.onload=()=>r(Math.min(2.2,Math.max(.6,i.naturalWidth/i.naturalHeight)));i.onerror=()=>r(1.5);i.src='countries/'+p.src})));
+ if(g!==$('labels'))return;const ar=await Promise.all(it.map(p=>shape[p.src]));if(g!==$('labels'))return;
+ const[vx,vy,vw,vh]=m.c.view,W=$('stage').clientWidth||900,H=$('stage').clientHeight||700,u=Math.max(vw/W,vh/H),L=vx+vw/2-W*u/2,R=L+W*u,T=vy+vh/2-H*u/2,D=T+H*u,top=Math.min(H*.12,76)*u;
+ it.forEach((p,n)=>{const[x0,y0,x1,y1]=(zone(m,p.i).d.match(/M[^M]+/g)||[]).map(r=>{const v=r.slice(1).replace('Z','').split('L').map(t=>t.split(',').map(Number)),x=v.map(t=>t[0]),y=v.map(t=>t[1]);return[Math.min(...x),Math.min(...y),Math.max(...x),Math.max(...y)]}).sort((a,b)=>(b[2]-b[0])*(b[3]-b[1])-(a[2]-a[0])*(a[3]-a[1]))[0];
+  p.s=Math.min(Math.min(W,H)*u*.19,Math.max(48*u,.5*Math.sqrt((x1-x0)*(y1-y0)/it.filter(q=>q.i===p.i).length)));p.r=Math.sqrt(ar[n])});
+ for(let f=1;;f*=.92){it.forEach((p,i)=>{p.w=p.s*f*p.r;p.h=p.s*f/p.r;p.x=p.a[0]+Math.cos(i*2.4)*u;p.y=p.a[1]+Math.sin(i*2.4)*u});let hit=0;
+  for(let n=0;n<260;n++){hit=0;if(n<200)for(const p of it){p.x+=(p.a[0]-p.x)*.04;p.y+=(p.a[1]-p.y)*.04}
+   for(let i=0;i<it.length;i++)for(let j=0;j<i;j++){const p=it[i],q=it[j],dx=p.x-q.x,dy=p.y-q.y,ox=(p.w+q.w)/2+6*u-Math.abs(dx),oy=(p.h+q.h)/2+6*u-Math.abs(dy);if(ox<=.01*u||oy<=.01*u)continue;hit++;
+    if(ox<oy){const s=ox/2*(dx<0?-1:1);p.x+=s;q.x-=s}else{const s=oy/2*(dy<0?-1:1);p.y+=s;q.y-=s}}
+   for(const p of it){p.x=Math.min(R-p.w/2-4*u,Math.max(L+p.w/2+4*u,p.x));p.y=Math.min(D-p.h/2-4*u,Math.max(T+p.h/2+(p.x-p.w/2<L+150*u||p.x+p.w/2>R-250*u?top:4*u),p.y))}}
+  if(!hit&&it.every(p=>Math.abs(p.x-p.a[0])<p.w*.6&&Math.abs(p.y-p.a[1])<p.h*.6)||f<.62)break}
+ g.insertAdjacentHTML('beforeend',it.map(p=>Math.abs(p.x-p.a[0])<p.w*.45&&Math.abs(p.y-p.a[1])<p.h*.45?'':`<path class="pinl" d="M${p.x} ${p.y}L${p.a}"/><circle class="pind" cx="${p.a[0]}" cy="${p.a[1]}" r="${4*u}"/>`).join('')+
+  it.map(p=>{const k=Math.max(1.25,Math.min(W,H)*u*.36/Math.max(p.w,p.h)),o=(c,s,a,b)=>Math.min(Math.max(c,a+s*k/2),b-s*k/2)-c;return`<g class="pinb" style="--k:${k.toFixed(2)};--x:${o(p.x,p.w,L,R).toFixed(1)}px;--y:${o(p.y,p.h,T,D).toFixed(1)}px"><rect class="pinw" x="${p.x-p.w/2}" y="${p.y-p.h/2}" width="${p.w}" height="${p.h}"/><image href="countries/${esc(p.src)}" x="${p.x-p.w/2}" y="${p.y-p.h/2}" width="${p.w}" height="${p.h}" preserveAspectRatio="xMidYMid slice"/><rect class="pin" x="${p.x-p.w/2}" y="${p.y-p.h/2}" width="${p.w}" height="${p.h}" rx="${3*u}"/></g>`}).join(''))}
 const bg=()=>(view||C.metas[0]).c.bg;
 function look(b=bg()){return b.styles.find(s=>s.id===store.get('rt-map',''))||b.styles[0]}
 function styles(){$('style').hidden=!bg();if(!bg())return;$('stage').dataset.style=look().id;
@@ -197,6 +214,7 @@ $('rows').addEventListener('pointerover',show);$('rows').addEventListener('focus
 $('metas').addEventListener('change',()=>{tick([...document.querySelectorAll('[data-m]:checked')].map(i=>i.dataset.m));panel()});
 // square and tall photos, such as road signs, are shown whole
 $('photo').onload=e=>{const i=e.target;i.style.objectFit=square(i)?'contain':''};
+$('map').addEventListener('pointerover',e=>{const p=e.target.closest?.('.pinb');if(p&&p!==p.parentNode.lastChild)p.parentNode.append(p)});
 $('style').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;const id=b.dataset.s;store.set('rt-map',id);styles();$('style-'+id).focus();document.querySelector('#map .bg')?.setAttribute('href','countries/'+look().src);repaint()};
 $('help').ontoggle=e=>{if(e.target.open)e.target.scrollIntoView({block:'nearest'})};
 $('start').onclick=()=>{tick(C.metas.map(m=>m.id));begin(false)};$('sel').onclick=()=>begin(false);$('again').onclick=()=>play(round.all);$('weak').onclick=()=>begin(true);$('stop').onclick=home;
