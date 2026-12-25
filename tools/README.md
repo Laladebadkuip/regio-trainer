@@ -58,6 +58,7 @@ Verander een `id` van een meta, zone of vraag niet meer als het land online staa
 - De vraag (`cue`) blijft leesbaar tot ongeveer 5 tekens. Bij langere labels op de kaart helpt een kleinere `labelSize`.
 - Laat verre eilanden (Canarische Eilanden, Azoren, Franse overzeese gebieden) weg via `bounds`, tenzij ze een vraag zijn.
 - Kleine eilandjes en splinters onder 2 vierkante eenheden vallen vanzelf weg. Grote meren worden vanzelf blauw.
+- Heeft een gebied meerdere ontwerpen (oud en nieuw kenteken, vier bushalteborden), zet ze dan allemaal in `images`. Het overzicht laat ze allemaal op de kaart zien, de quiz toont ze om de beurt.
 - Een foto mag liggend of staand zijn. Snijd kaartje, tekst en watermerk met plaatsnamen eraf.
 - `metas` over cijfers hebben geen foto's nodig: vraag Lala er dan ook niet om.
 

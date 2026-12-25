@@ -105,22 +105,30 @@ function draw(m,labels){const K=m.c;
  `<path class="pv" d="${K.provinces}"/><g id="labels"></g></svg>`;
  if(labels){m.zones.forEach(z=>tag(z));pins(m)}}
 function tag(z,w){if(!z.cue)return;$('labels').insertAdjacentHTML('beforeend',`<text class="${w?'w':''}" x="${z.at[0]}" y="${z.at[1]}" style="font-size:${+view.labelSize||46}px">${esc(z.cue)}</text>`)}
-// the photos of a meta, each on the area it belongs to, as big as the area allows. They move aside until none overlap; a line then points to the area
-const shape={};
-async function pins(m){const it=(m.questions||[]).flatMap(q=>q.images?.length?q.zones.map(i=>({src:q.images[0],i,a:zone(m,i).at})):[]),g=$('labels');if(!it.length)return;
- await Promise.all(it.map(p=>shape[p.src]??=new Promise(r=>{const i=new Image;i.onload=()=>r(Math.min(2.2,Math.max(.6,i.naturalWidth/i.naturalHeight)));i.onerror=()=>r(1.5);i.src='countries/'+p.src})));
- if(g!==$('labels'))return;const ar=await Promise.all(it.map(p=>shape[p.src]));if(g!==$('labels'))return;
+// the photos of a meta, all of them, each on the area it belongs to: one card per question, as big as the area allows.
+// Cards move aside until none overlap. Where that leaves them too small, they stand beside the country with a line to the area
+const shape={},span=d=>(d.match(/M[^M]+/g)||[]).map(r=>{const v=r.slice(1).replace('Z','').split('L').map(t=>t.split(',').map(Number)),x=v.map(t=>t[0]),y=v.map(t=>t[1]);return[Math.min(...x),Math.min(...y),Math.max(...x),Math.max(...y)]});
+async function pins(m){const it=(m.questions||[]).flatMap(q=>q.images?.length?q.zones.map(i=>({src:q.images,i,a:zone(m,i).at})):[]),g=$('labels');if(!it.length)return;
+ const ar=await Promise.all(it.map(p=>Promise.all(p.src.map(s=>shape[s]??=new Promise(r=>{const i=new Image;i.onload=()=>r(Math.min(2.2,Math.max(.6,i.naturalWidth/i.naturalHeight)));i.onerror=()=>r(1.5);i.src='countries/'+s})))));if(g!==$('labels'))return;
  const[vx,vy,vw,vh]=m.c.view,W=$('stage').clientWidth||900,H=$('stage').clientHeight||700,u=Math.max(vw/W,vh/H),L=vx+vw/2-W*u/2,R=L+W*u,T=vy+vh/2-H*u/2,D=T+H*u,top=Math.min(H*.12,76)*u;
- it.forEach((p,n)=>{const[x0,y0,x1,y1]=(zone(m,p.i).d.match(/M[^M]+/g)||[]).map(r=>{const v=r.slice(1).replace('Z','').split('L').map(t=>t.split(',').map(Number)),x=v.map(t=>t[0]),y=v.map(t=>t[1]);return[Math.min(...x),Math.min(...y),Math.max(...x),Math.max(...y)]}).sort((a,b)=>(b[2]-b[0])*(b[3]-b[1])-(a[2]-a[0])*(a[3]-a[1]))[0];
-  p.s=Math.min(Math.min(W,H)*u*.19,Math.max(48*u,.5*Math.sqrt((x1-x0)*(y1-y0)/it.filter(q=>q.i===p.i).length)));p.r=Math.sqrt(ar[n])});
+ it.forEach((p,k)=>{const[x0,y0,x1,y1]=span(zone(m,p.i).d).sort((a,b)=>(b[2]-b[0])*(b[3]-b[1])-(a[2]-a[0])*(a[3]-a[1]))[0],n=p.n=p.src.length;p.one=ar[k].reduce((a,b)=>a+b)/n;
+  // as many columns as make the card closest to a normal photo
+  p.c=[...Array(n)].map((_,i)=>i+1).sort((a,b)=>Math.abs(Math.log(a*p.one/Math.ceil(n/a)/1.3))-Math.abs(Math.log(b*p.one/Math.ceil(n/b)/1.3)))[0];p.r=Math.sqrt(p.c*p.one/Math.ceil(n/p.c));
+  p.s=Math.min(Math.min(W,H)*u*.19*Math.min(1.5,Math.sqrt(n)),Math.max(48*u*Math.sqrt(n),.5*Math.min(1.5,n**.35)*Math.sqrt((x1-x0)*(y1-y0)/it.filter(q=>q.i===p.i).length)))});
  for(let f=1;;f*=.92){it.forEach((p,i)=>{p.w=p.s*f*p.r;p.h=p.s*f/p.r;p.x=p.a[0]+Math.cos(i*2.4)*u;p.y=p.a[1]+Math.sin(i*2.4)*u});let hit=0;
   for(let n=0;n<260;n++){hit=0;if(n<200)for(const p of it){p.x+=(p.a[0]-p.x)*.04;p.y+=(p.a[1]-p.y)*.04}
    for(let i=0;i<it.length;i++)for(let j=0;j<i;j++){const p=it[i],q=it[j],dx=p.x-q.x,dy=p.y-q.y,ox=(p.w+q.w)/2+6*u-Math.abs(dx),oy=(p.h+q.h)/2+6*u-Math.abs(dy);if(ox<=.01*u||oy<=.01*u)continue;hit++;
     if(ox<oy){const s=ox/2*(dx<0?-1:1);p.x+=s;q.x-=s}else{const s=oy/2*(dy<0?-1:1);p.y+=s;q.y-=s}}
    for(const p of it){p.x=Math.min(R-p.w/2-4*u,Math.max(L+p.w/2+4*u,p.x));p.y=Math.min(D-p.h/2-4*u,Math.max(T+p.h/2+(p.x-p.w/2<L+150*u||p.x+p.w/2>R-250*u?top:4*u),p.y))}}
   if(!hit&&it.every(p=>Math.abs(p.x-p.a[0])<p.w*.6&&Math.abs(p.y-p.a[1])<p.h*.6)||f<.62)break}
+ const small=Math.min(...it.map(p=>p.w*p.h/p.n))**.5;if(small<46*u&&it.length>4)beside(it,m,{L,R,T:T+top,D,u,small});
  g.insertAdjacentHTML('beforeend',it.map(p=>Math.abs(p.x-p.a[0])<p.w*.45&&Math.abs(p.y-p.a[1])<p.h*.45?'':`<path class="pinl" d="M${p.x} ${p.y}L${p.a}"/><circle class="pind" cx="${p.a[0]}" cy="${p.a[1]}" r="${4*u}"/>`).join('')+
-  it.map(p=>{const k=Math.max(1.25,Math.min(W,H)*u*.36/Math.max(p.w,p.h)),o=(c,s,a,b)=>Math.min(Math.max(c,a+s*k/2),b-s*k/2)-c;return`<g class="pinb" style="--k:${k.toFixed(2)};--x:${o(p.x,p.w,L,R).toFixed(1)}px;--y:${o(p.y,p.h,T,D).toFixed(1)}px"><rect class="pinw" x="${p.x-p.w/2}" y="${p.y-p.h/2}" width="${p.w}" height="${p.h}"/><image href="countries/${esc(p.src)}" x="${p.x-p.w/2}" y="${p.y-p.h/2}" width="${p.w}" height="${p.h}" preserveAspectRatio="xMidYMid slice"/><rect class="pin" x="${p.x-p.w/2}" y="${p.y-p.h/2}" width="${p.w}" height="${p.h}" rx="${3*u}"/></g>`}).join(''))}
+  it.map(p=>{const k=Math.max(1.25,Math.min(W,H)*u*.36*Math.min(1.7,Math.sqrt(p.n))/Math.max(p.w,p.h)),o=(c,s,a,b)=>Math.min(Math.max(c,a+s*k/2),b-s*k/2)-c,x=p.x-p.w/2,y=p.y-p.h/2,box=`x="${x}" y="${y}" width="${p.w}" height="${p.h}"`,e=p.n>1?1.5*u:0,rows=Math.ceil(p.n/p.c),cw=p.w/p.c,ch=p.h/rows;
+   return`<g class="pinb" style="--k:${k.toFixed(2)};--x:${o(p.x,p.w,L,R).toFixed(1)}px;--y:${o(p.y,p.h,T,D).toFixed(1)}px"><rect class="pinw" ${box}/>${p.src.map((s,i)=>{const r=Math.floor(i/p.c),here=r===rows-1?p.n-r*p.c:p.c;return`<image href="countries/${esc(s)}" x="${x+(i%p.c+(p.c-here)/2)*cw+e}" y="${y+r*ch+e}" width="${cw-2*e}" height="${ch-2*e}" preserveAspectRatio="xMidYMid ${p.n>1?'meet':'slice'}"/>`}).join('')}<rect class="pin" ${box} rx="${3*u}"/></g>`}).join(''))}
+// two columns beside the country, in the order of the areas from top to bottom. Does nothing if there is no room for bigger photos
+function beside(it,m,{L,R,T,D,u,small}){const s=m.zones.flatMap(z=>span(z.d)),x0=Math.min(...s.map(b=>b[0]))-28*u,x1=Math.max(...s.map(b=>b[2]))+28*u,by=[...it].sort((a,b)=>a.a[0]-b.a[0]),half=Math.ceil(by.length/2),cols=[by.slice(0,half),by.slice(half)].map(c=>c.sort((a,b)=>a.a[1]-b.a[1]));
+ const row=p=>p.n*p.one,h=Math.min(100*u,...cols.map((c,i)=>Math.min((D-T-8*u)/c.length-7*u,((i?R-x1:x0-L)-8*u)/Math.max(...c.map(row)))));if(h*Math.min(...it.map(p=>Math.sqrt(p.one)))<small*1.15)return;
+ cols.forEach((c,i)=>{const g=h+7*u;c.forEach((p,k)=>{p.c=p.n;p.h=h;p.w=h*row(p);p.x=i?x1+p.w/2:x0-p.w/2;p.y=Math.max(p.a[1],k?c[k-1].y+g:T+h/2)});for(let k=c.length-1,y=D-4*u-h/2;k>=0;k--,y-=g){if(c[k].y<=y)y=c[k].y;else c[k].y=y}})}
 const bg=()=>(view||C.metas[0]).c.bg;
 function look(b=bg()){return b.styles.find(s=>s.id===store.get('rt-map',''))||b.styles[0]}
 function styles(){$('style').hidden=!bg();if(!bg())return;$('stage').dataset.style=look().id;
@@ -157,7 +165,9 @@ function next(){wait=null;store.set(rk(),round);if(!round.q.length)return finish
  // load the next photo early, so it is there without a wait
  if(round.q[1])(cur(round.q[1])[1].images||[]).forEach(i=>new Image().src='countries/'+i);
  $('chip').hidden=!moved;say(z.light?.length?'Klik op het hoofdgebied, waar het het meest voorkomt.':'Klik op het goede gebied.','');$('stop').textContent='Stoppen';count()}
-function ask(q){const i=q.images?.length?q.images[Math.floor(Math.random()*q.images.length)]:null;$('photo').hidden=!i;$('cue').hidden=!!i;$('chip').className=i?'pic':'';
+// a question with more photos shows them in turn
+const turn=new Map;
+function ask(q){const n0=q.images?.length,i=n0?q.images[(turn.set(q,(turn.get(q)??Math.floor(Math.random()*n0))+1).get(q))%n0]:null;$('photo').hidden=!i;$('cue').hidden=!!i;$('chip').className=i?'pic':'';
  if(i){const u='countries/'+i;$('photo').removeAttribute('src');$('photo').src=u;const t=new Image;t.onload=()=>{if(square(t))t.style.width='auto'};t.src=u;t.alt='';$('chip').replaceChildren(t)}else $('cue').textContent=$('chip').textContent=q.cue||q.name;const n=(q.cue||q.name).length;$('cue').style.fontSize=n>4?'56px':n>3?'88px':''}
 function count(){const n=round.q.length;$('left').textContent=(round.base?'Herhaling: nog ':'Nog ')+n+' te gaan';$('done').style.width=(1-n/round.total)*100+'%'}
 const edge=c=>$('map').className='play '+c;

@@ -23,8 +23,11 @@
   22
  ],
  "detail": 0.012,
- "tips": ["Het noorden is vooral islamitisch. Daar zie je vaker hijabs en andere moslimkleding.", "Het zuiden is vooral christelijk."],
-  "metas": [
+ "tips": [
+  "Het noorden is vooral islamitisch. Daar zie je vaker hijabs en andere moslimkleding.",
+  "Het zuiden is vooral christelijk."
+ ],
+ "metas": [
   {
    "id": "geloof",
    "name": "Kleding en gebouwen",
@@ -90,7 +93,8 @@
      ],
      "images": [
       "nigeria-moslim.jpg",
-      "nigeria-moskee.jpg"
+      "nigeria-moskee.jpg",
+      "nigeria-moslim-man.jpg"
      ]
     },
     {
