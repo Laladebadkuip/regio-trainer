@@ -1,0 +1,304 @@
+{
+ "id": "colombia",
+ "name": "Colombia",
+ "iso": "COL",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "VEN",
+  "BRA",
+  "PER",
+  "ECU",
+  "PAN",
+  "CRI",
+  "NIC",
+  "HND",
+  "GUY",
+  "SUR",
+  "BOL",
+  "JAM",
+  "ABW",
+  "CUW",
+  "DOM",
+  "HTI"
+ ],
+ "bounds": [
+  -90,
+  -22,
+  -52,
+  22
+ ],
+ "detail": 0.012,
+ "tips": ["Het noorden heeft witte, zanderige grond en een droog landschap.", "De Llanos is een groot laagland ten oosten van de Andes.", "Aan de Pacifische kust wonen vooral Afro-Colombianen.", "Palen: een korte zwarte band boven en onder met een lang geel stuk ertussen wijst op Antioquia. Soms zie je ze ook in Córdoba."],
+  "metas": [
+  {
+   "id": "landschap",
+   "name": "Landschappen, mensen en palen",
+   "ask": "Waar zie je dit?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noorden",
+     "name": "Caribisch noorden",
+     "provinces": [
+      "CO-LAG",
+      "CO-ATL",
+      "CO-MAG",
+      "CO-CES",
+      "CO-BOL",
+      "CO-SUC",
+      "CO-SAP",
+      "CO-X01~"
+     ]
+    },
+    {
+     "id": "cordoba",
+     "name": "Córdoba",
+     "provinces": [
+      "CO-COR"
+     ]
+    },
+    {
+     "id": "antioquia",
+     "name": "Antioquia",
+     "provinces": [
+      "CO-ANT"
+     ]
+    },
+    {
+     "id": "andes",
+     "name": "Andes",
+     "provinces": [
+      "CO-NSA",
+      "CO-SAN",
+      "CO-BOY",
+      "CO-CUN",
+      "CO-BOL-zuid",
+      "CO-CAL",
+      "CO-RIS",
+      "CO-QUI",
+      "CO-TOL",
+      "CO-HUI",
+      "CO-VAC",
+      "CO-CAU",
+      "CO-NAR"
+     ]
+    },
+    {
+     "id": "pacific",
+     "name": "Pacifische kust",
+     "provinces": [
+      "CO-CHO",
+      "CO-VAC-kust",
+      "CO-CAU-kust",
+      "CO-NAR-kust"
+     ]
+    },
+    {
+     "id": "llanos",
+     "name": "Arauca, Casanare en Meta",
+     "provinces": [
+      "CO-ARA",
+      "CO-CAS",
+      "CO-MET"
+     ]
+    },
+    {
+     "id": "amazone",
+     "name": "Vichada en Amazonegebied",
+     "provinces": [
+      "CO-CAQ",
+      "CO-PUT",
+      "CO-GUV",
+      "CO-GUA",
+      "CO-VAU",
+      "CO-AMA",
+      "CO-VID"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "droog",
+     "name": "Droog noorden met wit zand",
+     "zones": [
+      "noorden"
+     ],
+     "images": [
+      "colombia-droog.jpg"
+     ]
+    },
+    {
+     "id": "llanos",
+     "name": "Llanos",
+     "zones": [
+      "llanos"
+     ],
+     "images": [
+      "colombia-llanos.jpg"
+     ]
+    },
+    {
+     "id": "kust",
+     "name": "Pacifische kust",
+     "zones": [
+      "pacific"
+     ],
+     "images": [
+      "colombia-kust.jpg"
+     ]
+    },
+    {
+     "id": "paal",
+     "name": "Paalmarkering met lang geel middenstuk",
+     "zones": [
+      "antioquia"
+     ],
+     "images": [
+      "colombia-paal.jpg"
+     ],
+     "light": [
+      "cordoba"
+     ]
+    }
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "province": "CO-VAC",
+   "into": [
+    "CO-VAC-kust",
+    "CO-VAC"
+   ],
+   "polygon": [
+    [
+     -82,
+     5.2
+    ],
+    [
+     -76.05,
+     5.2
+    ],
+    [
+     -76.2,
+     4.0
+    ],
+    [
+     -76.55,
+     2.7
+    ],
+    [
+     -76.85,
+     1.5
+    ],
+    [
+     -77.15,
+     0.1
+    ],
+    [
+     -82,
+     0.1
+    ]
+   ]
+  },
+  {
+   "province": "CO-CAU",
+   "into": [
+    "CO-CAU-kust",
+    "CO-CAU"
+   ],
+   "polygon": [
+    [
+     -82,
+     5.2
+    ],
+    [
+     -76.05,
+     5.2
+    ],
+    [
+     -76.2,
+     4.0
+    ],
+    [
+     -76.55,
+     2.7
+    ],
+    [
+     -76.85,
+     1.5
+    ],
+    [
+     -77.15,
+     0.1
+    ],
+    [
+     -82,
+     0.1
+    ]
+   ]
+  },
+  {
+   "province": "CO-NAR",
+   "into": [
+    "CO-NAR-kust",
+    "CO-NAR"
+   ],
+   "polygon": [
+    [
+     -82,
+     5.2
+    ],
+    [
+     -76.05,
+     5.2
+    ],
+    [
+     -76.2,
+     4.0
+    ],
+    [
+     -76.55,
+     2.7
+    ],
+    [
+     -76.85,
+     1.5
+    ],
+    [
+     -77.15,
+     0.1
+    ],
+    [
+     -82,
+     0.1
+    ]
+   ]
+  },
+  {
+   "province": "CO-BOL",
+   "into": [
+    "CO-BOL",
+    "CO-BOL-zuid"
+   ],
+   "polygon": [
+    [
+     -77,
+     11.5
+    ],
+    [
+     -73,
+     11.5
+    ],
+    [
+     -73,
+     8.4
+    ],
+    [
+     -77,
+     8.4
+    ]
+   ]
+  }
+ ]
+}

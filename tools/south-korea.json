@@ -1,0 +1,8 @@
+{"id":"south-korea","name":"Zuid-Korea","iso":"KOR","idField":"iso_3166_2","neighbours":["PRK","CHN","JPN"],"bounds":[124.8,33,130.6,38.7],"detail":0.002,
+"tips":["Netnummers lopen op van noord naar zuid: 02 bovenaan, 064 op Jeju.","Seoul (02) is het enige netnummer van 2 cijfers. Alle andere hebben er 3.","02 geldt ook in Gwacheon en Gwangmyeong, vlak onder Seoul."],
+"metas":[{"id":"area-2","labelSize":30,"name":"Netnummers, eerste 2 cijfers","ask":"Waar begint het vaste nummer met","note":"Kijk alleen naar de eerste 2 cijfers, met de 0 erbij: 051 telt als 05.","zones":[
+{"id":"02","cue":"02","provinces":["KR-11"],"name":"Seoul"},
+{"id":"03","cue":"03","provinces":["KR-41","KR-28","KR-42"],"name":"Gyeonggi, Incheon en Gangwon"},
+{"id":"04","cue":"04","provinces":["KR-44","KR-30","KR-50","KR-43"],"name":"Chungcheong, Daejeon en Sejong"},
+{"id":"05","cue":"05","provinces":["KR-48","KR-26","KR-31","KR-47","KR-27"],"name":"Gyeongsang, Busan, Daegu en Ulsan"},
+{"id":"06","cue":"06","provinces":["KR-45","KR-46","KR-29","KR-49"],"name":"Jeolla, Gwangju en Jeju"}]}]}

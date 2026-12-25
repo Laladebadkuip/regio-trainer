@@ -1,0 +1,110 @@
+{
+ "id": "nigeria",
+ "name": "Nigeria",
+ "iso": "NGA",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "BEN",
+  "TGO",
+  "GHA",
+  "BFA",
+  "MLI",
+  "NER",
+  "TCD",
+  "CMR",
+  "CAF",
+  "GNQ",
+  "GAB"
+ ],
+ "bounds": [
+  -8,
+  -3,
+  25,
+  22
+ ],
+ "detail": 0.012,
+ "tips": ["Het noorden is vooral islamitisch. Daar zie je vaker hijabs en andere moslimkleding.", "Het zuiden is vooral christelijk."],
+  "metas": [
+  {
+   "id": "geloof",
+   "name": "Kleding en gebouwen",
+   "ask": "Waar zie je dit vooral?",
+   "note": "Kijk naar de kleding van mensen en naar de gebouwen.",
+   "zones": [
+    {
+     "id": "noord",
+     "name": "Noorden",
+     "provinces": [
+      "NG-SO",
+      "NG-ZA",
+      "NG-KE",
+      "NG-KT",
+      "NG-KN",
+      "NG-JI",
+      "NG-YO",
+      "NG-BO",
+      "NG-KD",
+      "NG-BA",
+      "NG-GO",
+      "NG-NI"
+     ]
+    },
+    {
+     "id": "zuid",
+     "name": "Zuiden",
+     "provinces": [
+      "NG-AD",
+      "NG-TA",
+      "NG-PL",
+      "NG-NA",
+      "NG-KW",
+      "NG-KO",
+      "NG-BE",
+      "NG-FC",
+      "NG-LA",
+      "NG-OG",
+      "NG-OY",
+      "NG-OS",
+      "NG-EK",
+      "NG-ON",
+      "NG-ED",
+      "NG-DE",
+      "NG-BY",
+      "NG-RI",
+      "NG-AK",
+      "NG-CR",
+      "NG-AB",
+      "NG-IM",
+      "NG-AN",
+      "NG-EN",
+      "NG-EB"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "moslim",
+     "name": "Hijabs, moslimkleding en moskeeën",
+     "zones": [
+      "noord"
+     ],
+     "images": [
+      "nigeria-moslim.jpg",
+      "nigeria-moskee.jpg"
+     ]
+    },
+    {
+     "id": "christelijk",
+     "name": "Kerken en christelijke borden",
+     "zones": [
+      "zuid"
+     ],
+     "images": [
+      "nigeria-christelijk.jpg",
+      "nigeria-kerk.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "uganda",
+ "name": "Uganda",
+ "iso": "UGA",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "KEN",
+  "TZA",
+  "RWA",
+  "COD",
+  "SDS"
+ ],
+ "bounds": [
+  24,
+  -8,
+  42,
+  9
+ ],
+ "detail": 0.006,
+ "tips": ["De witte, hoekige auto met vierkante zijspiegels rijdt alleen in Kampala en de buitenwijken. Je ziet hem in geen enkel ander land.", "In Kampala zie je altijd deze auto."],
+  "metas": [
+  {
+   "id": "auto",
+   "name": "Google-auto",
+   "ask": "Waar zie je dit?",
+   "note": "",
+   "zones": [
+    {
+     "id": "kampala",
+     "name": "Kampala en omgeving",
+     "provinces": [
+      "UG-102",
+      "UG-113"
+     ]
+    },
+    {
+     "id": "gulu",
+     "name": "Gulu",
+     "provinces": [
+      "UG-304"
+     ]
+    },
+    {
+     "id": "mbale",
+     "name": "Mbale en omgeving",
+     "provinces": [
+      "UG-209",
+      "UG-217",
+      "UG-215",
+      "UG-221",
+      "UG-223"
+     ]
+    },
+    {
+     "id": "mbarara",
+     "name": "Mbarara",
+     "provinces": [
+      "UG-410"
+     ]
+    },
+    {
+     "id": "noord",
+     "name": "Noorden",
+     "provinces": [
+      "UG-315",
+      "UG-305",
+      "UG-327",
+      "UG-319",
+      "UG-301",
+      "UG-309",
+      "UG-313",
+      "UG-316",
+      "UG-308",
+      "UG-324",
+      "UG-320",
+      "UG-303",
+      "UG-329",
+      "UG-331",
+      "UG-310",
+      "UG-302",
+      "UG-314",
+      "UG-321",
+      "UG-307",
+      "UG-326",
+      "UG-312",
+      "UG-420",
+      "UG-322",
+      "UG-306",
+      "UG-317",
+      "UG-330",
+      "UG-323",
+      "UG-318",
+      "UG-328",
+      "UG-311"
+     ]
+    },
+    {
+     "id": "oost",
+     "name": "Oosten",
+     "provinces": [
+      "UG-120",
+      "UG-214",
+      "UG-230",
+      "UG-206",
+      "UG-218",
+      "UG-202",
+      "UG-212",
+      "UG-205",
+      "UG-229",
+      "UG-226",
+      "UG-204",
+      "UG-213",
+      "UG-203",
+      "UG-220",
+      "UG-216",
+      "UG-207",
+      "UG-232",
+      "UG-211",
+      "UG-210",
+      "UG-228",
+      "UG-225",
+      "UG-201",
+      "UG-219",
+      "UG-227",
+      "UG-208",
+      "UG-231",
+      "UG-224",
+      "UG-222"
+     ]
+    },
+    {
+     "id": "midden",
+     "name": "Midden",
+     "provinces": [
+      "UG-101",
+      "UG-109",
+      "UG-112",
+      "UG-104",
+      "UG-114",
+      "UG-103",
+      "UG-106",
+      "UG-119",
+      "UG-121",
+      "UG-115",
+      "UG-123",
+      "UG-111",
+      "UG-124",
+      "UG-118",
+      "UG-122",
+      "UG-105",
+      "UG-108",
+      "UG-117",
+      "UG-110",
+      "UG-116",
+      "UG-107"
+     ]
+    },
+    {
+     "id": "west",
+     "name": "Westen",
+     "provinces": [
+      "UG-325",
+      "UG-401",
+      "UG-402",
+      "UG-403",
+      "UG-404",
+      "UG-405",
+      "UG-406",
+      "UG-407",
+      "UG-408",
+      "UG-409",
+      "UG-411",
+      "UG-412",
+      "UG-413",
+      "UG-414",
+      "UG-415",
+      "UG-416",
+      "UG-417",
+      "UG-419",
+      "UG-421",
+      "UG-422",
+      "UG-423",
+      "UG-424",
+      "UG-425"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "kampala",
+     "name": "Witte, hoekige auto met vierkante zijspiegels",
+     "zones": [
+      "kampala"
+     ],
+     "images": [
+      "uganda-kampala.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

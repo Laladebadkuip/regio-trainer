@@ -1,0 +1,14 @@
+{"id":"south-africa","name":"Zuid-Afrika","iso":"ZAF","idField":"iso_3166_2","neighbours":["NAM","BWA","ZWE","MOZ","SWZ","LSO"],"bounds":[14,-37,35,-21],"detail":0.01,"bg":{"x":-400,"y":-200,"w":1800,"h":1400},
+"tips": ["Vaste nummers beginnen altijd met een 0. Het tweede en derde cijfer geven het gebied, en het tweede is al genoeg voor een grote regio.", "Nummers met 06, 07 of 08 zijn mobiel en zeggen niets over de regio."], "metas":[{"id":"area-1","name":"Netnummers, eerste cijfer na de 0","ask":"Waar begint het vaste nummer met","note":"Vaste nummers hebben 10 cijfers. Het netnummer staat vooraan, bijvoorbeeld 021.","zones":[
+{"id":"1","cue":"01","provinces":["ZA-GT","ZA-MP","ZA-LP","NW-oost","FS-vaal"],"name":"Gauteng, Mpumalanga, Limpopo en het grootste deel van North West"},
+{"id":"2","cue":"02","provinces":["WC-rest","NC-west"],"name":"West-Kaap en Namaqualand"},
+{"id":"3","cue":"03","provinces":["ZA-NL","EC-pondo"],"name":"KwaZulu-Natal"},
+{"id":"4","cue":"04","provinces":["EC-rest","WC-tuinroute"],"name":"Oost-Kaap en de Tuinroute"},
+{"id":"5","cue":"05","provinces":["FS-rest","NC-rest","NW-west","EC-noord"],"name":"Vrijstaat, het grootste deel van de Noord-Kaap en het westen van North West"}]}],
+"splits":[
+{"province":"ZA-NC","into":["NC-west","NC-rest"],"polygon":[[15.5,-28.0],[18.6,-28.8],[19.0,-30.0],[20.3,-30.8],[20.4,-31.8],[21.2,-32.2],[21.2,-33.5],[15.5,-33.5]]},
+{"province":"ZA-WC","into":["WC-tuinroute","WC-rest"],"polygon":[[21.75,-35.0],[21.55,-33.45],[22.4,-33.2],[24.6,-33.2],[24.6,-35.0]]},
+{"province":"ZA-NW","into":["NW-west","NW-oost"],"polygon":[[22.0,-24.5],[24.9,-24.5],[25.0,-25.9],[25.5,-26.9],[25.5,-28.3],[22.0,-28.3]]},
+{"province":"ZA-FS","into":["FS-vaal","FS-rest"],"polygon":[[27.4,-26.4],[28.35,-26.4],[28.35,-27.05],[27.4,-27.05]]},
+{"province":"ZA-EC","into":["EC-pondo","EC-over"],"polygon":[[28.0,-29.8],[30.6,-29.8],[30.6,-31.2],[29.6,-31.55],[29.1,-31.0],[28.0,-30.6]]},
+{"province":"EC-over","into":["EC-noord","EC-rest"],"polygon":[[25.6,-30.0],[27.6,-30.0],[27.6,-30.9],[25.6,-31.0]]}]}

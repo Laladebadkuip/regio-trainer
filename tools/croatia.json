@@ -1,0 +1,232 @@
+{
+ "id": "croatia",
+ "name": "Kroatië",
+ "iso": "HRV",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "SVN",
+  "HUN",
+  "SRB",
+  "BIH",
+  "MNE",
+  "ITA",
+  "AUT"
+ ],
+ "bounds": [
+  6,
+  37,
+  26,
+  50
+ ],
+ "detail": 0.002,
+ "bg": {"x": -500, "y": -400, "w": 2000, "h": 1800},
+ "tips": ["Vaste nummers beginnen met een 0. Het cijfer daarna geeft het gebied.", "Huizen en muren van beige steen horen bij de Adriatische kust. Vaak hebben ze groene luiken."],
+  "metas": [
+  {
+   "id": "area",
+   "name": "Netnummers, eerste cijfer",
+   "ask": "Waar begint het netnummer met een",
+   "note": "Vaste nummers beginnen met een 0. Kijk naar het cijfer daarna: 021 begint met een 2.",
+   "zones": [
+    {
+     "id": "1",
+     "cue": "1",
+     "name": "Zagreb en omgeving",
+     "provinces": [
+      "HR-21",
+      "HR-01"
+     ]
+    },
+    {
+     "id": "2",
+     "cue": "2",
+     "name": "Dalmatië: Zadar, Šibenik, Split en Dubrovnik",
+     "provinces": [
+      "HR-13",
+      "HR-15",
+      "HR-17",
+      "HR-19"
+     ]
+    },
+    {
+     "id": "3",
+     "cue": "3",
+     "name": "Slavonië (het oosten) en Virovitica",
+     "provinces": [
+      "HR-10",
+      "HR-12",
+      "HR-14",
+      "HR-16"
+     ]
+    },
+    {
+     "id": "4",
+     "cue": "4",
+     "name": "Het noorden en midden rond Zagreb, van Varaždin tot Karlovac",
+     "labelAt": [
+      16.1,
+      45.35
+     ],
+     "provinces": [
+      "HR-20",
+      "HR-05",
+      "HR-02",
+      "HR-06",
+      "HR-07",
+      "HR-03",
+      "HR-04"
+     ]
+    },
+    {
+     "id": "5",
+     "cue": "5",
+     "name": "Istrië, Rijeka (Primorje-Gorski Kotar) en Lika-Senj",
+     "provinces": [
+      "HR-18",
+      "HR-08-kust",
+      "HR-08-binnen",
+      "HR-09-kust",
+      "HR-09-binnen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huizen",
+   "name": "Gebouwen",
+   "ask": "Waar zie je dit?",
+   "zones": [
+    {
+     "id": "kust",
+     "name": "Adriatische kust",
+     "provinces": [
+      "HR-18",
+      "HR-08-kust",
+      "HR-09-kust",
+      "HR-13",
+      "HR-15",
+      "HR-17",
+      "HR-19"
+     ]
+    },
+    {
+     "id": "binnenland",
+     "name": "Binnenland",
+     "provinces": [
+      "HR-21",
+      "HR-01",
+      "HR-20",
+      "HR-05",
+      "HR-02",
+      "HR-06",
+      "HR-07",
+      "HR-03",
+      "HR-04",
+      "HR-10",
+      "HR-12",
+      "HR-14",
+      "HR-16",
+      "HR-08-binnen",
+      "HR-09-binnen"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "bakstenen",
+     "name": "Beige bakstenen huizen met groene luiken",
+     "zones": [
+      "kust"
+     ],
+     "images": [
+      "croatia-bakstenen.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "province": "HR-08",
+   "into": [
+    "HR-08-kust",
+    "HR-08-binnen"
+   ],
+   "polygon": [
+    [
+     14.25,
+     45.6
+    ],
+    [
+     14.75,
+     45.3
+    ],
+    [
+     15.3,
+     44.8
+    ],
+    [
+     15.9,
+     44.3
+    ],
+    [
+     16.3,
+     44.05
+    ],
+    [
+     16.0,
+     43.8
+    ],
+    [
+     13,
+     44
+    ],
+    [
+     13,
+     45.6
+    ]
+   ]
+  },
+  {
+   "province": "HR-09",
+   "into": [
+    "HR-09-kust",
+    "HR-09-binnen"
+   ],
+   "polygon": [
+    [
+     14.25,
+     45.6
+    ],
+    [
+     14.75,
+     45.3
+    ],
+    [
+     15.3,
+     44.8
+    ],
+    [
+     15.9,
+     44.3
+    ],
+    [
+     16.3,
+     44.05
+    ],
+    [
+     16.0,
+     43.8
+    ],
+    [
+     13,
+     44
+    ],
+    [
+     13,
+     45.6
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "senegal",
+ "name": "Senegal",
+ "iso": "SEN",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "MRT",
+  "MLI",
+  "GIN",
+  "GNB",
+  "GMB"
+ ],
+ "bounds": [
+  -22,
+  8,
+  -7,
+  20
+ ],
+ "detail": 0.004,
+ "tips": ["Boven Gambia is het vlak en droog, met weinig bomen. Ze zijn vrij laag en hebben vale bladeren.", "Onder Gambia is het veel groener. Dichter bij de kust staan palmen.", "Pas op bij Dakar: daar kan het ook groen zijn, maar de planten zijn laag en horen bij de kust."],
+  "metas": [
+  {
+   "id": "landschap",
+   "name": "Landschap",
+   "ask": "Waar zie je dit?",
+   "note": "Noord of zuid van Gambia?",
+   "zones": [
+    {
+     "id": "noorden",
+     "name": "Noorden (boven en rond Gambia)",
+     "provinces": [
+      "SN-SL",
+      "SN-MT",
+      "SN-LG",
+      "SN-DK",
+      "SN-TH",
+      "SN-DB",
+      "SN-FK",
+      "SN-KL",
+      "SN-KA",
+      "SN-TC"
+     ]
+    },
+    {
+     "id": "zuiden",
+     "name": "Zuiden (onder Gambia)",
+     "provinces": [
+      "SN-ZG",
+      "SN-SE",
+      "SN-KD",
+      "SN-KE"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "droog",
+     "name": "Droge, vlakke savanne met weinig, vale bomen",
+     "zones": [
+      "noorden"
+     ],
+     "images": [
+      "senegal-droog.jpg"
+     ]
+    },
+    {
+     "id": "groen",
+     "name": "Groen en weelderig, met palmen richting de kust",
+     "zones": [
+      "zuiden"
+     ],
+     "images": [
+      "senegal-groen.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

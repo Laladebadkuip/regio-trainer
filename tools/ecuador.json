@@ -1,0 +1,180 @@
+{
+ "id": "ecuador",
+ "name": "Ecuador",
+ "iso": "ECU",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "COL",
+  "PER",
+  "BRA"
+ ],
+ "bounds": [
+  -81.6,
+  -5.5,
+  -74.5,
+  2
+ ],
+ "detail": 0.004,
+ "bg": {
+  "styles": [
+   {
+    "id": "relief",
+    "name": "Reliëf",
+    "src": "ecuador.jpg"
+   },
+   {
+    "id": "flat",
+    "name": "Google-stijl",
+    "src": "ecuador-flat.jpg"
+   }
+  ],
+  "x": -400,
+  "y": -300,
+  "w": 1800,
+  "h": 1600
+ },
+ "tips": ["Hoge antenne: de draad zit helemaal boven het midden. Die zie je alleen in de noordelijke helft, dus dit is de nuttigste van de twee.", "Lage antenne: de meeste draad zit onder het midden, soms met een klein stukje bovenaan.", "Het vlakste gebied ligt rond Guayaquil, vooral langs de E-25 en de E-48.", "Pas op: de Amazone is ook heel vlak."],
+  "metas": [
+  {
+   "id": "antenne",
+   "name": "Antenne van de Google-auto",
+   "ask": "Waar zie je dit?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noord",
+     "name": "Noorden",
+     "provinces": [
+      "EC-E",
+      "EC-M",
+      "EC-SD",
+      "EC-C",
+      "EC-I",
+      "EC-P",
+      "EC-X",
+      "EC-T",
+      "EC-H",
+      "EC-B",
+      "EC-U",
+      "EC-D",
+      "EC-N",
+      "EC-Y"
+     ]
+    },
+    {
+     "id": "zuid",
+     "name": "Zuiden",
+     "provinces": [
+      "EC-G",
+      "EC-R",
+      "EC-SE",
+      "EC-O",
+      "EC-F",
+      "EC-A",
+      "EC-L",
+      "EC-S",
+      "EC-Z"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "hoog",
+     "name": "Hoge antenne",
+     "zones": [
+      "noord"
+     ],
+     "images": [
+      "ecuador-antenne-hoog.jpg"
+     ]
+    },
+    {
+     "id": "laag",
+     "name": "Lage antenne",
+     "zones": [
+      "zuid"
+     ],
+     "images": [
+      "ecuador-antenne-laag.jpg"
+     ],
+     "light": [
+      "noord"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vlak",
+   "name": "Vlakke gebieden",
+   "ask": "Waar zie je dit?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noordkust",
+     "name": "Noordelijke kust",
+     "provinces": [
+      "EC-E",
+      "EC-M",
+      "EC-SD"
+     ]
+    },
+    {
+     "id": "guayas",
+     "name": "Guayas, Los Ríos en El Oro",
+     "provinces": [
+      "EC-G",
+      "EC-R",
+      "EC-O"
+     ]
+    },
+    {
+     "id": "santaelena",
+     "name": "Santa Elena",
+     "provinces": [
+      "EC-SE"
+     ]
+    },
+    {
+     "id": "andes",
+     "name": "Andes",
+     "provinces": [
+      "EC-C",
+      "EC-I",
+      "EC-P",
+      "EC-X",
+      "EC-T",
+      "EC-H",
+      "EC-B",
+      "EC-F",
+      "EC-A",
+      "EC-L"
+     ]
+    },
+    {
+     "id": "amazone",
+     "name": "Amazone",
+     "provinces": [
+      "EC-U",
+      "EC-D",
+      "EC-N",
+      "EC-Y",
+      "EC-S",
+      "EC-Z"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "guayaquil",
+     "name": "Vlak rond Guayaquil",
+     "zones": [
+      "guayas"
+     ],
+     "images": [
+      "ecuador-vlak-guayaquil.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

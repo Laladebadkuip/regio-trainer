@@ -1,0 +1,108 @@
+{
+ "id": "norway",
+ "name": "Noorwegen",
+ "iso": "NOR",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "SWE",
+  "FIN",
+  "RUS",
+  "DNK",
+  "GBR",
+  "EST",
+  "LVA"
+ ],
+ "bounds": [
+  -2,
+  54,
+  40,
+  73
+ ],
+ "detail": 0.006,
+ "tips": [
+  "Wegnummers: het eerste cijfer zegt de regio, maar er zijn uitzonderingen bij wegen met 1 of 2 cijfers.",
+  "Wegen met een 9 zijn zeldzaam: weg 9 loopt ten noorden van Kristiansand, en een paar wegen met 2 cijfers liggen in het verre noorden.",
+  "Regionale wegen die met Fv beginnen volgen dit patroon niet."
+ ],
+ "metas": [
+  {
+   "id": "wegen", "labelSize": 30,
+   "name": "Wegnummers",
+   "ask": "Waar ligt een weg met nummer",
+   "note": "Let op het eerste cijfer, vooral bij nummers met 3 cijfers.",
+   "zones": [
+    {
+     "id": "wegen-1",
+     "cue": "1xx",
+     "provinces": [
+      "NO-01",
+      "NO-02",
+      "NO-03"
+     ]
+    },
+    {
+     "id": "wegen-2",
+     "cue": "2xx",
+     "provinces": [
+      "NO-04",
+      "NO-05",
+      "NO-06"
+     ]
+    },
+    {
+     "id": "wegen-3",
+     "cue": "3xx",
+     "provinces": [
+      "NO-07",
+      "NO-08"
+     ]
+    },
+    {
+     "id": "wegen-4",
+     "cue": "4xx",
+     "provinces": [
+      "NO-09",
+      "NO-10"
+     ]
+    },
+    {
+     "id": "wegen-5",
+     "cue": "5xx",
+     "provinces": [
+      "NO-11",
+      "NO-12"
+     ]
+    },
+    {
+     "id": "wegen-6",
+     "cue": "6xx",
+     "provinces": [
+      "NO-14",
+      "NO-15"
+     ]
+    },
+    {
+     "id": "wegen-7",
+     "cue": "7xx",
+     "provinces": [
+      "NO-16",
+      "NO-17"
+     ]
+    },
+    {
+     "id": "wegen-8",
+     "cue": "8xx",
+     "provinces": [
+      "NO-18",
+      "NO-19",
+      "NO-20"
+     ],
+     "labelAt": [
+      17.3,
+      68.3
+     ]
+    }
+   ]
+  }
+ ]
+}

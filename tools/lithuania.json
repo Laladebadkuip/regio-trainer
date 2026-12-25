@@ -1,0 +1,84 @@
+{
+ "id": "lithuania",
+ "name": "Litouwen",
+ "iso": "LTU",
+ "idField": "iso_3166_2",
+ "_bron": "Plonk It, kaartje bij Metal pole tags (van Lala): donkerrood Utena, Vilnius, Alytus, Panevezys, Marijampole; lichtrood Kaunas.",
+ "neighbours": [
+  "LVA",
+  "EST",
+  "BLR",
+  "POL",
+  "RUS",
+  "UKR",
+  "SWE",
+  "FIN",
+  "DEU",
+  "CZE",
+  "SVK",
+  "DNK"
+ ],
+ "bounds": [
+  8,
+  46,
+  42,
+  64
+ ],
+ "detail": 0.004,
+ "tips": [
+  "Palen: metalen plaatjes zie je vooral in het oosten en zuiden van Litouwen."
+ ],
+ "metas": [
+  {
+   "id": "paalplaatjes",
+   "name": "Palen",
+   "ask": "Waar zie je dit vooral?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "oost",
+     "name": "Oosten en zuiden",
+     "provinces": [
+      "LT-UT",
+      "LT-VL",
+      "LT-AL",
+      "LT-PN",
+      "LT-MR"
+     ]
+    },
+    {
+     "id": "midden",
+     "name": "Kaunas",
+     "provinces": [
+      "LT-KU"
+     ]
+    },
+    {
+     "id": "west",
+     "name": "Westen",
+     "provinces": [
+      "LT-KL",
+      "LT-TE",
+      "LT-SA",
+      "LT-TA"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "metaal",
+     "name": "Metalen plaatjes op de paal",
+     "zones": [
+      "oost"
+     ],
+     "images": [
+      "lithuania-metaal.jpg"
+     ],
+     "light": [
+      "midden"
+     ]
+    }
+   ]
+  }
+ ]
+}

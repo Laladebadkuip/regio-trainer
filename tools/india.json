@@ -1,0 +1,270 @@
+{
+ "id": "india",
+ "name": "India",
+ "iso": "IND",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "PAK",
+  "CHN",
+  "NPL",
+  "BTN",
+  "BGD",
+  "MMR",
+  "LKA",
+  "AFG",
+  "TJK",
+  "KGZ",
+  "UZB",
+  "TKM",
+  "IRN",
+  "OMN",
+  "THA",
+  "LAO",
+  "VNM",
+  "KHM",
+  "MDV",
+  "KAS"
+ ],
+ "bounds": [
+  60,
+  4,
+  100,
+  39
+ ],
+ "detail": 0.012,
+ "tips": [
+  "Paaltoppen: de omgekeerde driehoek zit onder de top van de paal, niet erbovenop.",
+  "Paaltoppen: in Madhya Pradesh zie je ze minder vaak dan in Maharashtra en Chhattisgarh.",
+  "Dakpannen: let op feloranje, platte, netjes gelegde pannen met een richel in het midden.",
+  "Dakpannen: donkerbruine pannen met dezelfde vorm komen juist vaker verder naar het noorden voor."
+ ],
+ "metas": [
+  {
+   "id": "straat",
+   "name": "Tuktuks en palen",
+   "ask": "Waar zie je dit vooral?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noorden",
+     "name": "Noorden",
+     "provinces": [
+      "IN-LA",
+      "IN-JK",
+      "IN-HP",
+      "IN-PB",
+      "IN-CH",
+      "IN-HR",
+      "IN-DL",
+      "IN-UT",
+      "IN-UP"
+     ]
+    },
+    {
+     "id": "westen",
+     "name": "Westen",
+     "provinces": [
+      "IN-RJ",
+      "IN-GJ",
+      "IN-DH"
+     ]
+    },
+    {
+     "id": "oosten",
+     "name": "Oosten",
+     "provinces": [
+      "IN-BR",
+      "IN-JH",
+      "IN-WB",
+      "IN-OR",
+      "IN-SK",
+      "IN-AR",
+      "IN-AS",
+      "IN-NL",
+      "IN-MN",
+      "IN-MZ",
+      "IN-TR",
+      "IN-ML",
+      "IN-AN"
+     ]
+    },
+    {
+     "id": "madhya",
+     "name": "Madhya Pradesh",
+     "provinces": [
+      "IN-MP"
+     ]
+    },
+    {
+     "id": "chhattisgarh",
+     "name": "Chhattisgarh",
+     "provinces": [
+      "IN-CT"
+     ]
+    },
+    {
+     "id": "maharashtra",
+     "name": "Maharashtra",
+     "provinces": [
+      "IN-MH"
+     ]
+    },
+    {
+     "id": "telangana",
+     "name": "Telangana",
+     "provinces": [
+      "IN-TG"
+     ]
+    },
+    {
+     "id": "andhra",
+     "name": "Andhra Pradesh",
+     "provinces": [
+      "IN-AP"
+     ]
+    },
+    {
+     "id": "tamil",
+     "name": "Tamil Nadu",
+     "provinces": [
+      "IN-TN",
+      "IN-PY"
+     ]
+    },
+    {
+     "id": "zuidwest",
+     "name": "Karnataka, Kerala en Goa",
+     "provinces": [
+      "IN-KA",
+      "IN-KL",
+      "IN-GA",
+      "IN-LD"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "tuktuk",
+     "name": "Gele tuktuks met een zwart dak",
+     "zones": [
+      "telangana",
+      "andhra",
+      "tamil"
+     ],
+     "images": [
+      "india-tuktuk.jpg"
+     ]
+    },
+    {
+     "id": "paaltop",
+     "name": "Omgekeerde driehoek onder de paaltop",
+     "zones": [
+      "maharashtra",
+      "chhattisgarh"
+     ],
+     "light": [
+      "madhya"
+     ],
+     "images": [
+      "india-paaltop.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daken",
+   "name": "Dakpannen",
+   "ask": "Waar zie je dit vooral?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noorden",
+     "name": "Noorden",
+     "provinces": [
+      "IN-LA",
+      "IN-JK",
+      "IN-HP",
+      "IN-PB",
+      "IN-CH",
+      "IN-HR",
+      "IN-DL",
+      "IN-UT",
+      "IN-UP"
+     ]
+    },
+    {
+     "id": "westen",
+     "name": "Westen",
+     "provinces": [
+      "IN-RJ",
+      "IN-GJ",
+      "IN-DH"
+     ]
+    },
+    {
+     "id": "midden",
+     "name": "Midden",
+     "provinces": [
+      "IN-MP",
+      "IN-CT",
+      "IN-MH"
+     ]
+    },
+    {
+     "id": "oosten",
+     "name": "Oosten",
+     "provinces": [
+      "IN-BR",
+      "IN-JH",
+      "IN-WB",
+      "IN-OR",
+      "IN-SK",
+      "IN-AR",
+      "IN-AS",
+      "IN-NL",
+      "IN-MN",
+      "IN-MZ",
+      "IN-TR",
+      "IN-ML",
+      "IN-AN"
+     ]
+    },
+    {
+     "id": "goa",
+     "name": "Goa",
+     "provinces": [
+      "IN-GA"
+     ]
+    },
+    {
+     "id": "zuiden",
+     "name": "Zuiden",
+     "provinces": [
+      "IN-TG",
+      "IN-AP",
+      "IN-KA",
+      "IN-KL",
+      "IN-TN",
+      "IN-PY",
+      "IN-LD"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "dakpannen",
+     "name": "Feloranje platte dakpannen met een richel",
+     "zones": [
+      "zuiden"
+     ],
+     "light": [
+      "goa"
+     ],
+     "images": [
+      "india-dakpannen.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

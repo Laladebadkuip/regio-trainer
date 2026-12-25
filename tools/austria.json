@@ -1,0 +1,302 @@
+{
+ "id": "austria",
+ "name": "Oostenrijk",
+ "iso": "AUT",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "DEU",
+  "CZE",
+  "SVK",
+  "HUN",
+  "SVN",
+  "ITA",
+  "CHE",
+  "LIE",
+  "FRA",
+  "POL",
+  "HRV",
+  "BIH",
+  "SRB"
+ ],
+ "bounds": [
+  2,
+  40,
+  25,
+  54
+ ],
+ "detail": 0.001,
+ "tips": ["Elke deelstaat heeft een eigen vlag en een eigen busbedrijf. Het logo staat op de zijkant van de bus.", "Vlag met alleen rood en wit: Tirol, Vorarlberg of Wenen.", "Vlag met rood en wit en ook zwart en geel in het wapen: Salzburg of Opper-Oostenrijk."],
+  "metas": [
+  {
+   "id": "vlag",
+   "name": "Vlaggen",
+   "ask": "Waar hangt deze vlag?",
+   "note": "",
+   "zones": [
+    {
+     "id": "burgenland",
+     "name": "Burgenland",
+     "provinces": [
+      "AT-1"
+     ]
+    },
+    {
+     "id": "karinthie",
+     "name": "Karinthië",
+     "provinces": [
+      "AT-2"
+     ]
+    },
+    {
+     "id": "neder",
+     "name": "Neder-Oostenrijk",
+     "provinces": [
+      "AT-3"
+     ]
+    },
+    {
+     "id": "stiermarken",
+     "name": "Stiermarken",
+     "provinces": [
+      "AT-6"
+     ]
+    },
+    {
+     "id": "rood-wit",
+     "name": "Tirol, Vorarlberg en Wenen",
+     "provinces": [
+      "AT-7",
+      "AT-8",
+      "AT-9"
+     ]
+    },
+    {
+     "id": "zwart-geel",
+     "name": "Salzburg en Opper-Oostenrijk",
+     "provinces": [
+      "AT-5",
+      "AT-4"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "burgenland",
+     "name": "Rood boven geel",
+     "zones": [
+      "burgenland"
+     ],
+     "images": [
+      "austria-vlag-rood-geel.jpg",
+      "austria-vlag-schild-burgenland.jpg"
+     ]
+    },
+    {
+     "id": "karinthie",
+     "name": "Geel, rood, wit",
+     "zones": [
+      "karinthie"
+     ],
+     "images": [
+      "austria-vlag-geel-rood-wit.jpg",
+      "austria-vlag-schild-karinthie.jpg"
+     ]
+    },
+    {
+     "id": "neder",
+     "name": "Blauw boven geel",
+     "zones": [
+      "neder"
+     ],
+     "images": [
+      "austria-vlag-blauw-geel.jpg",
+      "austria-vlag-schild-neder.jpg"
+     ]
+    },
+    {
+     "id": "stiermarken",
+     "name": "Wit boven groen",
+     "zones": [
+      "stiermarken"
+     ],
+     "images": [
+      "austria-vlag-wit-groen.jpg",
+      "austria-vlag-schild-stiermarken.jpg"
+     ]
+    },
+    {
+     "id": "rood-wit",
+     "name": "Alleen rood en wit",
+     "zones": [
+      "rood-wit"
+     ],
+     "images": [
+      "austria-vlag-rood-wit.jpg",
+      "austria-vlag-wit-rood.jpg",
+      "austria-vlag-rood-wit-kruis.jpg",
+      "austria-vlag-schild-tirol.jpg",
+      "austria-vlag-schild-vorarlberg.jpg"
+     ]
+    },
+    {
+     "id": "zwart-geel",
+     "name": "Rood-wit met zwart en geel",
+     "zones": [
+      "zwart-geel"
+     ],
+     "images": [
+      "austria-vlag-schild-salzburg.jpg",
+      "austria-vlag-schild-ooe.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bus",
+   "name": "Busbedrijven",
+   "ask": "Waar rijdt deze bus?",
+   "note": "",
+   "zones": [
+    {
+     "id": "vorarlberg",
+     "name": "Vorarlberg",
+     "provinces": [
+      "AT-8"
+     ]
+    },
+    {
+     "id": "tirol",
+     "name": "Tirol",
+     "provinces": [
+      "AT-7"
+     ]
+    },
+    {
+     "id": "salzburg",
+     "name": "Salzburg",
+     "provinces": [
+      "AT-5"
+     ]
+    },
+    {
+     "id": "ooe",
+     "name": "Opper-Oostenrijk",
+     "provinces": [
+      "AT-4"
+     ]
+    },
+    {
+     "id": "vor",
+     "name": "Neder-Oostenrijk en Burgenland",
+     "provinces": [
+      "AT-3",
+      "AT-1"
+     ]
+    },
+    {
+     "id": "wenen",
+     "name": "Wenen",
+     "provinces": [
+      "AT-9"
+     ]
+    },
+    {
+     "id": "stiermarken",
+     "name": "Stiermarken",
+     "provinces": [
+      "AT-6"
+     ]
+    },
+    {
+     "id": "karinthie",
+     "name": "Karinthië",
+     "provinces": [
+      "AT-2"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "vorarlberg",
+     "name": "Landbus",
+     "zones": [
+      "vorarlberg"
+     ],
+     "images": [
+      "austria-bus-vorarlberg.jpg"
+     ]
+    },
+    {
+     "id": "tirol",
+     "name": "Regiobus, goud met rood",
+     "zones": [
+      "tirol"
+     ],
+     "images": [
+      "austria-bus-tirol.jpg"
+     ]
+    },
+    {
+     "id": "salzburg",
+     "name": "Gekleurde ster",
+     "zones": [
+      "salzburg"
+     ],
+     "images": [
+      "austria-bus-salzburg.jpg"
+     ]
+    },
+    {
+     "id": "ooe",
+     "name": "OÖVV",
+     "zones": [
+      "ooe"
+     ],
+     "images": [
+      "austria-bus-ooe.jpg"
+     ]
+    },
+    {
+     "id": "vor",
+     "name": "VOR Regio",
+     "zones": [
+      "vor"
+     ],
+     "images": [
+      "austria-bus-vor.jpg"
+     ]
+    },
+    {
+     "id": "wenen",
+     "name": "Wiener Linien",
+     "zones": [
+      "wenen"
+     ],
+     "images": [
+      "austria-bus-wenen.jpg"
+     ]
+    },
+    {
+     "id": "stiermarken",
+     "name": "RegioBus, groene B",
+     "zones": [
+      "stiermarken"
+     ],
+     "images": [
+      "austria-bus-stiermarken.jpg"
+     ]
+    },
+    {
+     "id": "karinthie",
+     "name": "Groen blad met KB",
+     "zones": [
+      "karinthie"
+     ],
+     "images": [
+      "austria-bus-karinthie.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

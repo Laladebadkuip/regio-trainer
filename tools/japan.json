@@ -1,0 +1,483 @@
+{
+ "id": "japan",
+ "name": "Japan",
+ "iso": "JPN",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "KOR",
+  "PRK",
+  "RUS",
+  "CHN",
+  "TWN"
+ ],
+ "bounds": [
+  126.5,
+  24,
+  146.5,
+  45.7
+ ],
+ "detail": 0.006,
+ "hideProvinces": true,
+ "drop": [
+  [
+   140,
+   23,
+   146,
+   30
+  ]
+ ],
+ "move": [
+  {
+   "province": "JP-47",
+   "by": [
+    9.2,
+    5.2
+   ]
+  }
+ ],
+ "tips": [
+  "Elke regio heeft een eigen plaatje op de elektriciteitspalen. NTT-plaatjes zijn algemeen en zeggen meestal niets over de regio.",
+  "Niigata en Nagano hebben vaak liggende NTT-plaatjes.",
+  "De reflectorstickers verschillen per regio, maar het neutrale ontwerp met 4 gele strepen vind je door het hele land.",
+  "Reflectors: Hokkaido en Tokyo (Kanto) hebben hier geen eigen ontwerp.",
+  "Okinawa staat op de kaart dichter bij het vasteland dan in het echt."
+ ],
+ "metas": [
+  {
+   "id": "plaatje",
+   "name": "Plaatjes op palen",
+   "ask": "Waar staat deze paal?",
+   "note": "",
+   "labelSize": 26,
+   "zones": [
+    {
+     "id": "hokkaido",
+     "name": "Hokkaido",
+     "provinces": [
+      "JP-01"
+     ]
+    },
+    {
+     "id": "tohoku",
+     "name": "Tohoku",
+     "provinces": [
+      "JP-02",
+      "JP-03",
+      "JP-04",
+      "JP-05",
+      "JP-06",
+      "JP-07",
+      "JP-15"
+     ]
+    },
+    {
+     "id": "tokyo",
+     "name": "Tokyo (Kanto)",
+     "provinces": [
+      "JP-08",
+      "JP-09",
+      "JP-10",
+      "JP-11",
+      "JP-12",
+      "JP-13",
+      "JP-14",
+      "JP-19",
+      "JP-22o"
+     ]
+    },
+    {
+     "id": "chubu",
+     "name": "Chubu",
+     "provinces": [
+      "JP-20",
+      "JP-21",
+      "JP-22w",
+      "JP-23",
+      "JP-24"
+     ]
+    },
+    {
+     "id": "hokuriku",
+     "name": "Hokuriku",
+     "provinces": [
+      "JP-16",
+      "JP-17",
+      "JP-18"
+     ]
+    },
+    {
+     "id": "kansai",
+     "name": "Kansai",
+     "provinces": [
+      "JP-25",
+      "JP-26",
+      "JP-27",
+      "JP-28",
+      "JP-29",
+      "JP-30"
+     ]
+    },
+    {
+     "id": "chugoku",
+     "name": "Chugoku",
+     "provinces": [
+      "JP-31",
+      "JP-32",
+      "JP-33",
+      "JP-34",
+      "JP-35"
+     ]
+    },
+    {
+     "id": "shikoku",
+     "name": "Shikoku",
+     "provinces": [
+      "JP-36",
+      "JP-37",
+      "JP-38",
+      "JP-39"
+     ]
+    },
+    {
+     "id": "kyushu",
+     "name": "Kyushu",
+     "provinces": [
+      "JP-40",
+      "JP-41",
+      "JP-42",
+      "JP-43",
+      "JP-44",
+      "JP-45",
+      "JP-46"
+     ]
+    },
+    {
+     "id": "okinawa",
+     "name": "Okinawa",
+     "provinces": [
+      "JP-47"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "hokkaido",
+     "name": "Staand, veel tekens, soms geel",
+     "zones": [
+      "hokkaido"
+     ],
+     "images": [
+      "japan-plaatje-hokkaido.jpg"
+     ]
+    },
+    {
+     "id": "tohoku",
+     "name": "Liggend en zilverkleurig",
+     "zones": [
+      "tohoku"
+     ],
+     "images": [
+      "japan-plaatje-tohoku.jpg"
+     ]
+    },
+    {
+     "id": "tokyo",
+     "name": "Vaak zilver, handgeschreven tekens",
+     "zones": [
+      "tokyo"
+     ],
+     "images": [
+      "japan-plaatje-tokyo.jpg"
+     ]
+    },
+    {
+     "id": "chubu",
+     "name": "Afgeronde vorm, soms geel",
+     "zones": [
+      "chubu"
+     ],
+     "images": [
+      "japan-plaatje-chubu.jpg"
+     ]
+    },
+    {
+     "id": "hokuriku",
+     "name": "Meerdere liggende plaatjes",
+     "zones": [
+      "hokuriku"
+     ],
+     "images": [
+      "japan-plaatje-hokuriku.jpg"
+     ]
+    },
+    {
+     "id": "kansai",
+     "name": "Verticale tekst met rijen van 2 eronder",
+     "zones": [
+      "kansai"
+     ],
+     "images": [
+      "japan-plaatje-kansai.jpg"
+     ]
+    },
+    {
+     "id": "chugoku",
+     "name": "Energia, soms een oranje pijl",
+     "zones": [
+      "chugoku"
+     ],
+     "images": [
+      "japan-plaatje-chugoku.jpg"
+     ]
+    },
+    {
+     "id": "shikoku",
+     "name": "Rijen van links naar rechts",
+     "zones": [
+      "shikoku"
+     ],
+     "images": [
+      "japan-plaatje-shikoku.jpg"
+     ]
+    },
+    {
+     "id": "kyushu",
+     "name": "3 cijfers boven, tekens eronder",
+     "zones": [
+      "kyushu"
+     ],
+     "images": [
+      "japan-plaatje-kyushu.jpg"
+     ]
+    },
+    {
+     "id": "okinawa",
+     "name": "Streepjes tussen de tekens",
+     "zones": [
+      "okinawa"
+     ],
+     "images": [
+      "japan-plaatje-okinawa.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reflector",
+   "name": "Reflectorstickers op palen",
+   "ask": "Waar zit deze reflector?",
+   "note": "Sommige ontwerpen gelden voor 2 gebieden: klik ze dan allebei.",
+   "labelSize": 26,
+   "zones": [
+    {
+     "id": "hokkaido",
+     "name": "Hokkaido",
+     "provinces": [
+      "JP-01"
+     ]
+    },
+    {
+     "id": "tohoku",
+     "name": "Tohoku",
+     "provinces": [
+      "JP-02",
+      "JP-03",
+      "JP-04",
+      "JP-05",
+      "JP-06",
+      "JP-07",
+      "JP-15"
+     ]
+    },
+    {
+     "id": "tokyo",
+     "name": "Tokyo (Kanto)",
+     "provinces": [
+      "JP-08",
+      "JP-09",
+      "JP-10",
+      "JP-11",
+      "JP-12",
+      "JP-13",
+      "JP-14",
+      "JP-19",
+      "JP-22o"
+     ]
+    },
+    {
+     "id": "chubu",
+     "name": "Chubu",
+     "provinces": [
+      "JP-20",
+      "JP-21",
+      "JP-22w",
+      "JP-23",
+      "JP-24"
+     ]
+    },
+    {
+     "id": "hokuriku",
+     "name": "Hokuriku",
+     "provinces": [
+      "JP-16",
+      "JP-17",
+      "JP-18"
+     ]
+    },
+    {
+     "id": "kansai",
+     "name": "Kansai",
+     "provinces": [
+      "JP-25",
+      "JP-26",
+      "JP-27",
+      "JP-28",
+      "JP-29",
+      "JP-30"
+     ]
+    },
+    {
+     "id": "chugoku",
+     "name": "Chugoku",
+     "provinces": [
+      "JP-31",
+      "JP-32",
+      "JP-33",
+      "JP-34",
+      "JP-35"
+     ]
+    },
+    {
+     "id": "shikoku",
+     "name": "Shikoku",
+     "provinces": [
+      "JP-36",
+      "JP-37",
+      "JP-38",
+      "JP-39"
+     ]
+    },
+    {
+     "id": "kyushu",
+     "name": "Kyushu",
+     "provinces": [
+      "JP-40",
+      "JP-41",
+      "JP-42",
+      "JP-43",
+      "JP-44",
+      "JP-45",
+      "JP-46"
+     ]
+    },
+    {
+     "id": "okinawa",
+     "name": "Okinawa",
+     "provinces": [
+      "JP-47"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "tohoku",
+     "name": "Grijs met wit, soms geel",
+     "zones": [
+      "tohoku"
+     ],
+     "images": [
+      "japan-reflector-tohoku.jpg"
+     ]
+    },
+    {
+     "id": "chubu",
+     "name": "Schuine strepen, gele tekst boven en onder",
+     "zones": [
+      "chubu"
+     ],
+     "images": [
+      "japan-reflector-chubu.jpg"
+     ]
+    },
+    {
+     "id": "shikoku",
+     "name": "6 reflectoren, klein",
+     "zones": [
+      "shikoku"
+     ],
+     "images": [
+      "japan-reflector-shikoku.jpg"
+     ]
+    },
+    {
+     "id": "kyushu",
+     "name": "Donkerder middendeel met bobbels",
+     "zones": [
+      "kyushu",
+      "okinawa"
+     ],
+     "images": [
+      "japan-reflector-kyushu.jpg"
+     ]
+    },
+    {
+     "id": "chugoku",
+     "name": "4 reflectoren, gele tekst erboven",
+     "zones": [
+      "chugoku"
+     ],
+     "images": [
+      "japan-reflector-chugoku.jpg"
+     ]
+    },
+    {
+     "id": "kansai",
+     "name": "Hoog, fletse kleuren",
+     "zones": [
+      "kansai"
+     ],
+     "images": [
+      "japan-reflector-kansai.jpg"
+     ]
+    },
+    {
+     "id": "hokuriku",
+     "name": "Gebogen banden",
+     "zones": [
+      "hokuriku"
+     ],
+     "images": [
+      "japan-reflector-hokuriku.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "province": "JP-22",
+   "into": [
+    "JP-22w",
+    "JP-22o"
+   ],
+   "polygon": [
+    [
+     136,
+     34
+    ],
+    [
+     138.6,
+     34
+    ],
+    [
+     138.6,
+     36
+    ],
+    [
+     136,
+     36
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"id": "mexico", "name": "Mexico", "iso": "MEX", "idField": "iso_3166_2", "neighbours": ["USA", "GTM", "BLZ", "HND", "SLV", "NIC", "CUB"], "bounds": [-120, 7, -80, 38], "detail": 0.012, "bg": {"x": -400, "y": -200, "w": 1800, "h": 1400}, "tips": ["Het netnummer staat vooraan en heeft 2 of 3 cijfers. Het eerste cijfer geeft het gebied."], "metas": [{"id": "area-1", "name": "Netnummers, eerste cijfer", "ask": "Waar begint het netnummer met een", "note": "Mexicaanse nummers hebben 10 cijfers, het netnummer staat vooraan, bijvoorbeeld (33) of (998).", "zones": [
+ {"id": "2", "cue": "2", "provinces": ["MX-PUE", "MX-TLA", "VER-m"], "name": "Puebla, Tlaxcala en midden-Veracruz"}, 
+ {"id": "3", "cue": "3", "provinces": ["MX-JAL", "MX-COL", "MX-NAY"]}, 
+ {"id": "4", "cue": "4", "provinces": ["MX-GUA", "MX-QUE", "MX-MIC", "MX-SLP", "MX-ZAC", "MX-AGU"]}, 
+ {"id": "5", "cue": "5", "name": "Mexico-Stad en voorsteden", "provinces": ["MX-DIF", "MEX-zmvm"]}, 
+ {"id": "6", "cue": "6", "provinces": ["MX-BCN", "MX-BCS", "MX-SON", "MX-CHH", "MX-SIN", "DUR-rest"], "name": "Baja California, Baja California Sur, Sonora, Chihuahua, Sinaloa en Durango"}, 
+ {"id": "7", "cue": "7", "provinces": ["MX-HID", "MX-MOR", "MX-GRO", "MEX-rest", "VER-n"], "name": "Estado de México, Hidalgo, Morelos, Guerrero en noord-Veracruz", "labelAt": [-100.1, 18.3]}, 
+ {"id": "8", "cue": "8", "provinces": ["MX-NLE", "MX-TAM", "MX-COA", "DUR-laguna"], "name": "Nuevo León, Tamaulipas, Coahuila en de Laguna"}, 
+ {"id": "9", "cue": "9", "name": "Oaxaca, Chiapas, Tabasco, Campeche, Yucatán, Quintana Roo en zuid-Veracruz", "provinces": ["MX-OAX", "MX-CHP", "MX-TAB", "MX-CAM", "MX-YUC", "MX-ROO", "VER-z"]}]}], 
+"splits": [
+ {"province": "MX-MEX", "into": ["MEX-zmvm", "MEX-rest"], "polygon": [[-99.35, 19.15], [-98.6, 19.15], [-98.6, 19.85], [-99.35, 19.85]]}, 
+ {"province": "MX-DUR", "into": ["DUR-laguna", "DUR-rest"], "polygon": [[-104.1, 24.3], [-102.0, 24.3], [-102.0, 27.0], [-104.1, 27.0]]}, 
+ {"province": "MX-VER", "into": ["VER-n", "VER-rest"], "polygon": [[-99.5, 20.15], [-96.0, 20.15], [-96.0, 23.0], [-99.5, 23.0]]}, 
+ {"province": "VER-rest", "into": ["VER-z", "VER-m"], "polygon": [[-95.1, 16.5], [-93.0, 16.5], [-93.0, 19.5], [-95.1, 19.5]]}]}

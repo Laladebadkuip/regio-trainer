@@ -1,0 +1,177 @@
+{
+ "id": "malaysia",
+ "name": "Maleisië",
+ "iso": "MYS",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "THA",
+  "SGP",
+  "BRN",
+  "IDN",
+  "PHL",
+  "VNM",
+  "KHM",
+  "MMR"
+ ],
+ "bounds": [
+  95,
+  -6,
+  124,
+  14
+ ],
+ "detail": 0.003,
+ "bg": {
+  "x": -400,
+  "y": -200,
+  "w": 1800,
+  "h": 1400
+ },
+ "tips": [
+  "Wegnummers: elke staat heeft een eigen letter aan het begin, behalve de drie federale territoria.",
+  "Wegnummers: Sabah heeft ook A-wegen, maar alleen de A2 en de A7."
+ ],
+ "metas": [
+  {
+   "id": "wegletters",
+   "name": "Letters van wegnummers",
+   "ask": "Waar begint het wegnummer met",
+   "note": "De letter staat vooraan in het wegnummer, voor de cijfers.",
+   "zones": [
+    {
+     "id": "schiereiland",
+     "name": "Schiereiland (vasteland)",
+     "provinces": [
+      "MY-01",
+      "MY-02",
+      "MY-03",
+      "MY-04",
+      "MY-05",
+      "MY-06",
+      "MY-07",
+      "MY-08",
+      "MY-09",
+      "MY-10",
+      "MY-11",
+      "MY-14",
+      "MY-16"
+     ]
+    },
+    {
+     "id": "sarawak",
+     "name": "Sarawak",
+     "cue": "Q",
+     "provinces": [
+      "MY-13"
+     ]
+    },
+    {
+     "id": "sabah",
+     "name": "Sabah",
+     "cue": "SA",
+     "provinces": [
+      "MY-12",
+      "MY-15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palen",
+   "name": "Palen en lantaarnpalen",
+   "ask": "Waar zie je dit?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "schiereiland",
+     "name": "Schiereiland (vasteland)",
+     "provinces": [
+      "MY-01",
+      "MY-02",
+      "MY-03",
+      "MY-04",
+      "MY-05",
+      "MY-06",
+      "MY-07",
+      "MY-08",
+      "MY-09",
+      "MY-10",
+      "MY-11",
+      "MY-14",
+      "MY-16"
+     ]
+    },
+    {
+     "id": "sarawak",
+     "name": "Sarawak",
+     "provinces": [
+      "MY-13"
+     ]
+    },
+    {
+     "id": "sabah",
+     "name": "Sabah",
+     "provinces": [
+      "MY-12",
+      "MY-15"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "zwart",
+     "name": "Zwarte stickers op palen",
+     "zones": [
+      "schiereiland"
+     ],
+     "images": [
+      "malaysia-zwart.jpg"
+     ],
+     "light": [
+      "sarawak",
+      "sabah"
+     ]
+    },
+    {
+     "id": "wit",
+     "name": "Witte stickers op elektriciteitspalen",
+     "zones": [
+      "sarawak"
+     ],
+     "images": [
+      "malaysia-wit.jpg"
+     ]
+    },
+    {
+     "id": "rondjes",
+     "name": "Lantaarnpaal met twee kleine rondjes op de steun",
+     "zones": [
+      "schiereiland"
+     ],
+     "images": [
+      "malaysia-rondjes.jpg"
+     ]
+    },
+    {
+     "id": "driehoek",
+     "name": "Lantaarnpaal met een driehoekige metalen steun",
+     "zones": [
+      "schiereiland"
+     ],
+     "images": [
+      "malaysia-driehoek.jpg"
+     ]
+    },
+    {
+     "id": "dubbel",
+     "name": "Dunne metalen paal met twee evenwijdige toppen",
+     "zones": [
+      "sabah"
+     ],
+     "images": [
+      "malaysia-dubbel.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

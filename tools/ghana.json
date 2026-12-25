@@ -1,0 +1,346 @@
+{
+ "id": "ghana",
+ "name": "Ghana",
+ "iso": "GHA",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "BEN",
+  "BFA",
+  "CIV",
+  "GIN",
+  "LBR",
+  "MLI",
+  "NER",
+  "NGA",
+  "TGO"
+ ],
+ "bounds": [
+  -14,
+  1,
+  12,
+  18
+ ],
+ "detail": 0.003,
+ "bg": {
+  "styles": [
+   {
+    "id": "relief",
+    "name": "Reliëf",
+    "src": "ghana.jpg"
+   },
+   {
+    "id": "flat",
+    "name": "Google-stijl",
+    "src": "ghana-flat.jpg"
+   }
+  ],
+  "x": -400,
+  "y": -100,
+  "w": 1800,
+  "h": 1200
+ },
+ "splits": [
+  {
+   "province": "GH-NP",
+   "into": [
+    "GH-NP-w",
+    "GH-NP-o"
+   ],
+   "polygon": [
+    [
+     -3.2,
+     7.8
+    ],
+    [
+     -1.25,
+     7.8
+    ],
+    [
+     -1.25,
+     9.2
+    ],
+    [
+     -1.25,
+     10.5
+    ],
+    [
+     -3.2,
+     10.5
+    ]
+   ]
+  },
+  {
+   "province": "GH-NP-w",
+   "into": [
+    "GH-NP-zw",
+    "GH-NP-nw"
+   ],
+   "polygon": [
+    [
+     -3.5,
+     7
+    ],
+    [
+     1.5,
+     7
+    ],
+    [
+     1.5,
+     9.2
+    ],
+    [
+     -1.25,
+     9.2
+    ],
+    [
+     -3.5,
+     9.2
+    ]
+   ]
+  },
+  {
+   "province": "GH-NP-o",
+   "into": [
+    "GH-NP-zo",
+    "GH-NP-no"
+   ],
+   "polygon": [
+    [
+     -3.5,
+     7
+    ],
+    [
+     1.5,
+     7
+    ],
+    [
+     1.5,
+     9.2
+    ],
+    [
+     -1.25,
+     9.2
+    ],
+    [
+     -3.5,
+     9.2
+    ]
+   ]
+  },
+  {
+   "province": "GH-BA",
+   "into": [
+    "GH-BA-z",
+    "GH-BA-n"
+   ],
+   "polygon": [
+    [
+     -3.5,
+     6
+    ],
+    [
+     1.5,
+     6
+    ],
+    [
+     1.5,
+     7.4
+    ],
+    [
+     -3.5,
+     7.4
+    ]
+   ]
+  },
+  {
+   "province": "GH-TV",
+   "into": [
+    "GH-TV-z",
+    "GH-TV-n"
+   ],
+   "polygon": [
+    [
+     -1,
+     5
+    ],
+    [
+     1.5,
+     5
+    ],
+    [
+     1.5,
+     6.3
+    ],
+    [
+     -1,
+     6.3
+    ]
+   ]
+  }
+ ],
+ "tips": ["Tape: helemaal vast is het zuidwesten. Een beetje los is het oosten of noorden.", "Tape: twee witte plekken aan de linkerkant is ten noorden van Kumasi en ten westen van Tamale.", "Savanne met droge grond en weinig planten wijst op het noorden.", "Dicht bos met veel wilde palmen ligt in het zuidwesten en het oosten."],
+  "metas": [
+  {
+   "id": "tape",
+   "name": "Tape op de Google-auto",
+   "ask": "Waar zie je deze tape?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noorden",
+     "name": "Noorden",
+     "provinces": [
+      "GH-UW",
+      "GH-UE",
+      "GH-NP-no",
+      "GH-NP-zo"
+     ]
+    },
+    {
+     "id": "middenwest",
+     "name": "Boven Kumasi, links van Tamale",
+     "provinces": [
+      "GH-BA-n",
+      "GH-BA-z",
+      "GH-NP-nw",
+      "GH-NP-zw"
+     ]
+    },
+    {
+     "id": "zuidwest",
+     "name": "Zuidwesten",
+     "provinces": [
+      "GH-WP",
+      "GH-CP",
+      "GH-AH"
+     ]
+    },
+    {
+     "id": "oosten",
+     "name": "Oosten",
+     "provinces": [
+      "GH-TV-n",
+      "GH-TV-z",
+      "GH-EP",
+      "GH-AA"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "tape-heel",
+     "name": "Tape zit nog helemaal vast",
+     "zones": [
+      "zuidwest"
+     ],
+     "images": [
+      "ghana-tape-heel.jpg"
+     ],
+     "also": [
+      "oosten"
+     ]
+    },
+    {
+     "id": "tape-los",
+     "name": "Tape laat een beetje los",
+     "zones": [
+      "oosten",
+      "noorden"
+     ],
+     "images": [
+      "ghana-tape-los.jpg"
+     ]
+    },
+    {
+     "id": "tape-plakband",
+     "name": "Tape met twee witte plekken links",
+     "zones": [
+      "middenwest"
+     ],
+     "images": [
+      "ghana-tape-plakband.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "landschap",
+   "name": "Landschap",
+   "ask": "Waar zie je dit?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noorden",
+     "name": "Noorden",
+     "provinces": [
+      "GH-UW",
+      "GH-UE",
+      "GH-NP-nw",
+      "GH-NP-no"
+     ]
+    },
+    {
+     "id": "overgang",
+     "name": "Overgang",
+     "provinces": [
+      "GH-NP-zw",
+      "GH-NP-zo",
+      "GH-BA-n"
+     ]
+    },
+    {
+     "id": "zuidwest",
+     "name": "Zuidwesten",
+     "provinces": [
+      "GH-WP",
+      "GH-CP",
+      "GH-AH",
+      "GH-EP",
+      "GH-BA-z"
+     ]
+    },
+    {
+     "id": "oosten",
+     "name": "Oostrand (Volta)",
+     "provinces": [
+      "GH-TV-n"
+     ]
+    },
+    {
+     "id": "kust",
+     "name": "Zuidoostkust",
+     "provinces": [
+      "GH-AA",
+      "GH-TV-z"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "savanne",
+     "name": "Savanne met droge grond",
+     "zones": [
+      "noorden"
+     ],
+     "images": [
+      "ghana-savanne.jpg"
+     ],
+     "light": [
+      "overgang"
+     ]
+    },
+    {
+     "id": "bos",
+     "name": "Dicht bos met palmen",
+     "zones": [
+      "zuidwest",
+      "oosten"
+     ],
+     "images": [
+      "ghana-bos.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

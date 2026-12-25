@@ -1,0 +1,14 @@
+{"id":"kenya","name":"Kenia","iso":"KEN","idField":"iso_3166_2","neighbours":["ETH","SOM","SOL","SSD","UGA","TZA"],"bounds":[28,-12,48,11],"detail":0.01,
+ "_let_op":"Niet met alleen build.sh te bouwen: Natural Earth heeft voor Kenia 8 oude provincies. In de werkmap zijn de KEN-vlakken van admin1.geojson vervangen door de 47 countygrenzen uit npm kenya-regions 2.2.0 (dist/outlines.js, MIT, OCHA; iso_3166_2 = slug, adm0_a3 = KEN, ringen met de klok mee, hoekpunten binnen 0.025 graad samengetrokken). Daarna build.sh kenya <werkmap>.",
+ "tips": ["Achter PO BOX staan twee getallen. Het tweede, na het streepje, is de postcode.", "Vaak staat de naam van de plaats achter de postcode."], "metas":[{"id":"post-1","name":"Postcodes, eerste cijfer","ask":"Waar begint de postcode met een","note":"Kijk naar PO BOX 123-40100: het getal na het streepje is de postcode, hier begint die met een 4.","zones":[
+ {"id":"0","cue":"0","provinces":["nairobi","kiambu","kajiado"],"name":"Nairobi, Kiambu en Kajiado"},
+ {"id":"1","cue":"1","provinces":["nyeri","muranga","kirinyaga","LAI-oost"],"name":"Nyeri, Murang'a, Kirinyaga en oost-Laikipia"},
+ {"id":"2","cue":"2","provinces":["nakuru","kericho","bomet","narok","nyandarua","samburu","LAI-west"],"name":"Nakuru, Kericho, Bomet, Narok, Nyandarua, Samburu en west-Laikipia"},
+ {"id":"3","cue":"3","provinces":["uasin-gishu","trans-nzoia","nandi","baringo","turkana","west-pokot","elgeyo-marakwet"]},
+ {"id":"4","cue":"4","provinces":["kisumu","kisii","homa-bay","migori","nyamira","siaya"]},
+ {"id":"5","cue":"5","provinces":["kakamega","bungoma","busia","vihiga"]},
+ {"id":"6","cue":"6","provinces":["embu","meru","tharaka-nithi","isiolo","marsabit"]},
+ {"id":"7","cue":"7","provinces":["garissa","wajir","mandera","tana-river"]},
+ {"id":"8","cue":"8","provinces":["mombasa","kwale","kilifi","taita-taveta","lamu"]},
+ {"id":"9","cue":"9","provinces":["machakos","kitui","makueni"]}]}],
+ "splits":[{"province":"laikipia","into":["LAI-oost","LAI-west"],"polygon":[[36.75,-0.4],[37.5,-0.4],[37.5,0.9],[36.75,0.9]]}]}

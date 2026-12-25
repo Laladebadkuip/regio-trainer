@@ -1,0 +1,173 @@
+{
+ "id": "slovakia",
+ "name": "Slowakije",
+ "iso": "SVK",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "CZE",
+  "AUT",
+  "HUN",
+  "UKR",
+  "POL"
+ ],
+ "bounds": [
+  11,
+  45,
+  28,
+  52
+ ],
+ "detail": 0.004,
+ "splits": [
+  {
+   "province": "SK-TC",
+   "into": [
+    "SK-TC.ne",
+    "SK-TC.sw"
+   ],
+   "polygon": [
+    [
+     18.05,
+     49.6
+    ],
+    [
+     18.08,
+     49.08
+    ],
+    [
+     18.19,
+     48.93
+    ],
+    [
+     18.4,
+     48.85
+    ],
+    [
+     18.42,
+     48.4
+    ],
+    [
+     20,
+     48.4
+    ],
+    [
+     20,
+     49.6
+    ]
+   ]
+  }
+ ],
+ "tips": ["Telefoon: het netnummer is 2 of 3 cijfers. Het eerste cijfer na de 0 geeft het gebied.", "Wegen met 3 cijfers: alleen 500 tot 560 loopt op van west naar oost. Veel andere volgen geen patroon.", "Wegen met 4 cijfers: de nummers lopen op naar het oosten.", "De nummers van grote snelwegen volgen geen patroon."],
+  "metas": [
+  {
+   "id": "telefoon",
+   "name": "Telefoonnummers",
+   "ask": "Waar bel je met een nummer dat begint met",
+   "note": "Kijk naar het eerste cijfer na de 0: 041 is een 4.",
+   "zones": [
+    {
+     "id": "z2",
+     "cue": "02",
+     "provinces": [
+      "SK-BL"
+     ]
+    },
+    {
+     "id": "z3",
+     "cue": "03",
+     "provinces": [
+      "SK-TA",
+      "SK-NI",
+      "SK-TC.sw"
+     ]
+    },
+    {
+     "id": "z4",
+     "cue": "04",
+     "provinces": [
+      "SK-TC.ne",
+      "SK-ZI",
+      "SK-BC"
+     ]
+    },
+    {
+     "id": "z5",
+     "cue": "05",
+     "provinces": [
+      "SK-PV",
+      "SK-KI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wegen3",
+   "name": "Wegnummers, 3 cijfers",
+   "ask": "Waar rijd je op weg",
+   "note": "Een weg met 3 cijfers.",
+   "zones": [
+    {
+     "id": "west",
+     "cue": "500–519",
+     "provinces": [
+      "SK-BL",
+      "SK-TA",
+      "SK-TC.sw",
+      "SK-TC.ne",
+      "SK-NI"
+     ]
+    },
+    {
+     "id": "midden",
+     "cue": "520–529",
+     "provinces": [
+      "SK-ZI",
+      "SK-BC"
+     ]
+    },
+    {
+     "id": "oost",
+     "cue": "530–560",
+     "provinces": [
+      "SK-PV",
+      "SK-KI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wegen4",
+   "name": "Wegnummers, 4 cijfers",
+   "ask": "Waar rijd je op een weg die begint met",
+   "note": "Een weg met 4 cijfers. Kijk naar het eerste cijfer.",
+   "zones": [
+    {
+     "id": "west",
+     "cue": "1…",
+     "provinces": [
+      "SK-BL",
+      "SK-TA",
+      "SK-TC.sw",
+      "SK-TC.ne",
+      "SK-NI"
+     ]
+    },
+    {
+     "id": "midden",
+     "cue": "2…",
+     "provinces": [
+      "SK-ZI",
+      "SK-BC"
+     ]
+    },
+    {
+     "id": "oost",
+     "cue": "3…",
+     "provinces": [
+      "SK-PV",
+      "SK-KI"
+     ]
+    }
+   ]
+  }
+ ]
+}

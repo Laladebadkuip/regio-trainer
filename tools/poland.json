@@ -1,0 +1,256 @@
+{
+ "id": "poland",
+ "name": "Polen",
+ "iso": "POL",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "DEU",
+  "CZE",
+  "SVK",
+  "UKR",
+  "BLR",
+  "LTU",
+  "RUS",
+  "DNK",
+  "SWE",
+  "LVA",
+  "AUT",
+  "HUN",
+  "ROU"
+ ],
+ "bounds": [
+  9,
+  46,
+  29,
+  57
+ ],
+ "detail": 0.003,
+ "borders": "nuts3",
+ "hideProvinces": true,
+ "tips": ["Wegen: dit werkt alleen bij nummers met 3 cijfers. Grote wegen met 2 cijfers volgen het patroon meestal niet.", "Wegen: aan de randen van de gebieden is er overlap, en er zijn uitzonderingen.", "Netnummers: 8 ligt in twee stukken, noordoost en zuidoost.", "Mobiele nummers hebben ook 9 cijfers, maar beginnen nooit met dezelfde 2 cijfers als een vast nummer."],
+  "metas": [
+  {
+   "id": "wegen",
+   "name": "Wegnummers",
+   "ask": "Waar ligt een weg met nummer",
+   "note": "Regionale wegen hebben 3 cijfers, vaak op een geel vlak. Kijk naar het eerste cijfer.",
+   "zones": [
+    {
+     "id": "wegen-1",
+     "cue": "1xx",
+     "provinces": [
+      "PL431",
+      "PL427",
+      "PL428",
+      "PL424",
+      "PL426",
+      "PL411",
+      "PL418",
+      "PL415"
+     ]
+    },
+    {
+     "id": "wegen-2",
+     "cue": "2xx",
+     "provinces": [
+      "PL414",
+      "PL617",
+      "PL613",
+      "PL618",
+      "PL619",
+      "PL637",
+      "PL636",
+      "PL634"
+     ]
+    },
+    {
+     "id": "wegen-3",
+     "cue": "3xx",
+     "provinces": [
+      "PL515",
+      "PL516",
+      "PL517",
+      "PL518",
+      "PL514",
+      "PL417",
+      "PL432"
+     ]
+    },
+    {
+     "id": "wegen-4",
+     "cue": "4xx",
+     "provinces": [
+      "PL416",
+      "PL523",
+      "PL524",
+      "PL714"
+     ]
+    },
+    {
+     "id": "wegen-5",
+     "cue": "5xx",
+     "provinces": [
+      "PL616",
+      "PL638",
+      "PL633",
+      "PL621",
+      "PL622",
+      "PL923",
+      "PL922"
+     ]
+    },
+    {
+     "id": "wegen-6",
+     "cue": "6xx",
+     "provinces": [
+      "PL842",
+      "PL841",
+      "PL843",
+      "PL623",
+      "PL911",
+      "PL912",
+      "PL924",
+      "PL925"
+     ]
+    },
+    {
+     "id": "wegen-7",
+     "cue": "7xx",
+     "provinces": [
+      "PL213",
+      "PL214",
+      "PL21A",
+      "PL22B",
+      "PL224",
+      "PL722",
+      "PL721",
+      "PL713",
+      "PL712",
+      "PL711",
+      "PL926",
+      "PL715",
+      "PL921",
+      "PL913"
+     ]
+    },
+    {
+     "id": "wegen-8",
+     "cue": "8xx",
+     "provinces": [
+      "PL821",
+      "PL822",
+      "PL823",
+      "PL824",
+      "PL81*"
+     ]
+    },
+    {
+     "id": "wegen-9",
+     "cue": "9xx",
+     "provinces": [
+      "PL225",
+      "PL219",
+      "PL218",
+      "PL217",
+      "PL227",
+      "PL228",
+      "PL229",
+      "PL22A",
+      "PL22C"
+     ],
+     "labelAt": [
+      18.8,
+      50.25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "netnummers",
+   "name": "Netnummers",
+   "ask": "Waar begint het netnummer met",
+   "note": "Vaste nummers hebben 9 cijfers. Kijk naar het eerste cijfer.",
+   "zones": [
+    {
+     "id": "netnummers-1",
+     "cue": "1x",
+     "provinces": [
+      "PL21*",
+      "PL82*"
+     ]
+    },
+    {
+     "id": "netnummers-2",
+     "cue": "2x",
+     "provinces": [
+      "PL91*",
+      "PL922",
+      "PL923",
+      "PL924",
+      "PL925",
+      "PL926"
+     ]
+    },
+    {
+     "id": "netnummers-3",
+     "cue": "3x",
+     "provinces": [
+      "PL22*"
+     ]
+    },
+    {
+     "id": "netnummers-4",
+     "cue": "4x",
+     "provinces": [
+      "PL71*",
+      "PL72*",
+      "PL921"
+     ]
+    },
+    {
+     "id": "netnummers-5",
+     "cue": "5x",
+     "provinces": [
+      "PL61*",
+      "PL63*",
+      "PL621"
+     ]
+    },
+    {
+     "id": "netnummers-6",
+     "cue": "6x",
+     "provinces": [
+      "PL41*",
+      "PL432"
+     ]
+    },
+    {
+     "id": "netnummers-7",
+     "cue": "7x",
+     "provinces": [
+      "PL51*",
+      "PL52*"
+     ]
+    },
+    {
+     "id": "netnummers-8",
+     "cue": "8x",
+     "provinces": [
+      "PL81*",
+      "PL84*",
+      "PL622",
+      "PL623"
+     ]
+    },
+    {
+     "id": "netnummers-9",
+     "cue": "9x",
+     "provinces": [
+      "PL42*",
+      "PL431"
+     ]
+    }
+   ]
+  }
+ ]
+}

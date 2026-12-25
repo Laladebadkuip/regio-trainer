@@ -1,0 +1,227 @@
+{
+ "id": "qatar",
+ "name": "Qatar",
+ "iso": "QAT",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "SAU",
+  "BHR",
+  "ARE",
+  "IRN"
+ ],
+ "bounds": [
+  47,
+  22,
+  56,
+  29
+ ],
+ "detail": 0.0003,
+ "splits": [
+  {
+   "province": "QA-RA",
+   "into": [
+    "RA-n",
+    "RA-r"
+   ],
+   "polygon": [
+    [
+     50,
+     25.42
+    ],
+    [
+     52,
+     25.42
+    ],
+    [
+     52,
+     27
+    ],
+    [
+     50,
+     27
+    ]
+   ]
+  },
+  {
+   "province": "RA-r",
+   "into": [
+    "RA-z",
+    "RA-m"
+   ],
+   "polygon": [
+    [
+     50,
+     23
+    ],
+    [
+     52,
+     23
+    ],
+    [
+     52,
+     24.85
+    ],
+    [
+     50,
+     24.85
+    ]
+   ]
+  },
+  {
+   "province": "RA-m",
+   "into": [
+    "RA-d",
+    "RA-w"
+   ],
+   "polygon": [
+    [
+     51.35,
+     25.08
+    ],
+    [
+     52,
+     25.08
+    ],
+    [
+     52,
+     25.6
+    ],
+    [
+     51.35,
+     25.6
+    ]
+   ]
+  },
+  {
+   "province": "QA-WA",
+   "into": [
+    "WA-z",
+    "WA-r"
+   ],
+   "polygon": [
+    [
+     50,
+     23
+    ],
+    [
+     52,
+     23
+    ],
+    [
+     52,
+     24.85
+    ],
+    [
+     50,
+     24.85
+    ]
+   ]
+  },
+  {
+   "province": "WA-r",
+   "into": [
+    "WA-d",
+    "WA-w"
+   ],
+   "polygon": [
+    [
+     51.35,
+     25.08
+    ],
+    [
+     52,
+     25.08
+    ],
+    [
+     52,
+     25.6
+    ],
+    [
+     51.35,
+     25.6
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  "Antennes: de gebieden overlappen een beetje, vooral rond Doha."
+ ],
+ "metas": [
+  {
+   "id": "antenne",
+   "name": "Antenne op de auto",
+   "ask": "Waar zie je deze antenne?",
+   "note": "Let op de lengte van de antenne.",
+   "zones": [
+    {
+     "id": "noorden",
+     "name": "Noorden",
+     "provinces": [
+      "QA-MS",
+      "QA-KH",
+      "QA-ZA",
+      "QA-US",
+      "RA-n"
+     ]
+    },
+    {
+     "id": "doha",
+     "name": "Doha en omgeving",
+     "provinces": [
+      "QA-DA",
+      "RA-d",
+      "WA-d"
+     ]
+    },
+    {
+     "id": "zuidwest",
+     "name": "Midden en zuidwesten",
+     "provinces": [
+      "RA-w",
+      "WA-w"
+     ]
+    },
+    {
+     "id": "zuiden",
+     "name": "Uiterste zuiden",
+     "provinces": [
+      "RA-z",
+      "WA-z"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "antenne-kort",
+     "name": "Heel korte antenne",
+     "zones": [
+      "noorden"
+     ],
+     "images": [
+      "qatar-antenne-kort.jpg"
+     ]
+    },
+    {
+     "id": "antenne-middel",
+     "name": "Vrij lange antenne",
+     "zones": [
+      "doha"
+     ],
+     "images": [
+      "qatar-antenne-middel.jpg"
+     ]
+    },
+    {
+     "id": "antenne-lang",
+     "name": "Lange antenne",
+     "zones": [
+      "zuidwest"
+     ],
+     "images": [
+      "qatar-antenne-lang.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

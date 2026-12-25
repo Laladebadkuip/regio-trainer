@@ -1,0 +1,207 @@
+{
+ "id": "guatemala",
+ "name": "Guatemala",
+ "iso": "GTM",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "MEX",
+  "BLZ",
+  "HND",
+  "SLV",
+  "NIC"
+ ],
+ "bounds": [
+  -100,
+  9,
+  -82,
+  23
+ ],
+ "detail": 0.001,
+ "bg": {
+  "styles": [
+   {
+    "id": "relief",
+    "name": "Reliëf",
+    "src": "guatemala.jpg"
+   },
+   {
+    "id": "flat",
+    "name": "Google-stijl",
+    "src": "guatemala-flat.jpg"
+   }
+  ],
+  "x": -400,
+  "y": -100,
+  "w": 1800,
+  "h": 1200
+ },
+ "tips": ["Het midden is bergachtig en het noorden is meestal vrij vlak.", "Google-auto: de balk rechtsboven wijst bijna overal naar voren. In het zuidoosten wijst hij juist naar achteren.", "Blauw touw aan de balk rechtsonder hoort bij de auto met de balk naar achteren."],
+  "metas": [
+  {
+   "id": "landschap",
+   "name": "Landschap",
+   "ask": "Waar zie je dit?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noorden",
+     "name": "Noorden (Petén en Izabal)",
+     "provinces": [
+      "GT-PE",
+      "GT-IZ"
+     ]
+    },
+    {
+     "id": "midden",
+     "name": "Midden",
+     "provinces": [
+      "GT-HU",
+      "GT-QC",
+      "GT-AV",
+      "GT-BV",
+      "GT-SM",
+      "GT-QZ",
+      "GT-TO",
+      "GT-SO",
+      "GT-GU",
+      "GT-SA",
+      "GT-CM",
+      "GT-SR",
+      "GT-JU",
+      "GT-JA",
+      "GT-CQ",
+      "GT-PR",
+      "GT-ZA"
+     ]
+    },
+    {
+     "id": "zuidkust",
+     "name": "Zuidkust",
+     "provinces": [
+      "GT-RE",
+      "GT-SU",
+      "GT-ES"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "bergen",
+     "name": "Bergachtig midden",
+     "zones": [
+      "midden"
+     ],
+     "images": [
+      "guatemala-bergen.jpg"
+     ]
+    },
+    {
+     "id": "noorden",
+     "name": "Vlak, licht glooiend noorden",
+     "zones": [
+      "noorden"
+     ],
+     "images": [
+      "guatemala-noorden.jpg"
+     ]
+    },
+    {
+     "id": "vlak-zuiden",
+     "name": "Helemaal vlakke zuidkust",
+     "zones": [
+      "zuidkust"
+     ],
+     "images": [
+      "guatemala-vlak-zuiden.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "name": "Google-auto",
+   "ask": "Waar rijdt deze auto?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noorden",
+     "name": "Noorden",
+     "provinces": [
+      "GT-PE",
+      "GT-IZ",
+      "GT-AV",
+      "GT-BV"
+     ]
+    },
+    {
+     "id": "westen",
+     "name": "Westen",
+     "provinces": [
+      "GT-HU",
+      "GT-QC",
+      "GT-SM",
+      "GT-QZ",
+      "GT-TO",
+      "GT-SO",
+      "GT-RE",
+      "GT-SU",
+      "GT-CM",
+      "GT-SA"
+     ]
+    },
+    {
+     "id": "zuidoosten",
+     "name": "Zuidoosten met Guatemala-Stad",
+     "provinces": [
+      "GT-GU",
+      "GT-ES",
+      "GT-SR",
+      "GT-JU",
+      "GT-JA",
+      "GT-CQ",
+      "GT-PR",
+      "GT-ZA"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "balk-vooruit",
+     "name": "Balk rechtsboven naar voren",
+     "zones": [
+      "westen",
+      "noorden"
+     ],
+     "images": [
+      "guatemala-balk-vooruit.jpg"
+     ],
+     "also": [
+      "zuidoosten"
+     ]
+    },
+    {
+     "id": "balk-achteruit",
+     "name": "Balk naar achteren",
+     "zones": [
+      "zuidoosten",
+      "noorden"
+     ],
+     "images": [
+      "guatemala-balk-achteruit.jpg"
+     ]
+    },
+    {
+     "id": "blauw-touw",
+     "name": "Blauw touw aan de balk",
+     "zones": [
+      "noorden",
+      "zuidoosten"
+     ],
+     "images": [
+      "guatemala-blauw-touw.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

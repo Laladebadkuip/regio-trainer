@@ -1,0 +1,236 @@
+{
+ "id": "bulgaria",
+ "name": "Bulgarije",
+ "iso": "BGR",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "ROU",
+  "SRB",
+  "MKD",
+  "GRC",
+  "TUR"
+ ],
+ "bounds": [
+  15,
+  35,
+  36,
+  50
+ ],
+ "detail": 0.001,
+ "bg": {
+  "x": -400,
+  "y": -200,
+  "w": 1800,
+  "h": 1400
+ },
+ "tips": ["Netnummers: een nummer uit de buurprovincie komt vaak net over de grens voor.", "Google-auto: tape op een korte antenne hoort bij generatie 3 en zie je vooral in het oosten.", "Google-auto: de onzichtbare auto van generatie 4 rijdt langs de noord- en westgrens en op de noordelijke helft van de kust.", "In het noordoosten komen beide auto's voor."],
+  "metas": [
+  {
+   "id": "area-1",
+   "name": "Netnummers, eerste cijfer",
+   "ask": "Waar begint het netnummer (na de 0) met een",
+   "note": "Vaste nummers beginnen met een 0, daarna komt het netnummer. Kijk naar het cijfer na de 0: 052 is een 5.",
+   "zones": [
+    {
+     "id": "2",
+     "provinces": [
+      "BG-22"
+     ],
+     "cue": "2",
+     "name": "Sofia-stad"
+    },
+    {
+     "id": "3",
+     "provinces": [
+      "BG-16",
+      "BG-13",
+      "BG-21",
+      "BG-09",
+      "BG-26"
+     ],
+     "cue": "3"
+    },
+    {
+     "id": "4",
+     "provinces": [
+      "BG-24",
+      "BG-20",
+      "BG-28"
+     ],
+     "cue": "4"
+    },
+    {
+     "id": "5",
+     "provinces": [
+      "BG-02",
+      "BG-03",
+      "BG-27",
+      "DO-kust",
+      "DO-rest"
+     ],
+     "cue": "5"
+    },
+    {
+     "id": "6",
+     "provinces": [
+      "BG-04",
+      "BG-07",
+      "BG-11",
+      "BG-15",
+      "BG-25"
+     ],
+     "cue": "6"
+    },
+    {
+     "id": "7",
+     "provinces": [
+      "BG-23",
+      "BG-14",
+      "BG-10",
+      "BG-01"
+     ],
+     "cue": "7"
+    },
+    {
+     "id": "8",
+     "provinces": [
+      "BG-18",
+      "BG-17",
+      "BG-19"
+     ],
+     "cue": "8"
+    },
+    {
+     "id": "9",
+     "provinces": [
+      "BG-05",
+      "BG-12",
+      "BG-06"
+     ],
+     "cue": "9"
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "name": "Google-auto",
+   "ask": "Waar rijdt deze auto?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "westen",
+     "name": "Westen en midden-noorden",
+     "provinces": [
+      "BG-05",
+      "BG-12",
+      "BG-06",
+      "BG-15",
+      "BG-11",
+      "BG-07",
+      "BG-04",
+      "BG-23",
+      "BG-22",
+      "BG-14",
+      "BG-10",
+      "BG-01"
+     ]
+    },
+    {
+     "id": "noordrand",
+     "name": "Noordoostrand (Ruse, Razgrad, Silistra, kust van Dobrich)",
+     "provinces": [
+      "BG-18",
+      "BG-17",
+      "BG-19",
+      "DO-kust"
+     ]
+    },
+    {
+     "id": "oosten",
+     "name": "Oosten",
+     "provinces": [
+      "DO-rest",
+      "BG-03",
+      "BG-27",
+      "BG-25",
+      "BG-20",
+      "BG-28",
+      "BG-02",
+      "BG-26"
+     ]
+    },
+    {
+     "id": "overgang",
+     "name": "Stara Zagora en Kardzhali",
+     "provinces": [
+      "BG-24",
+      "BG-09"
+     ]
+    },
+    {
+     "id": "zuiden",
+     "name": "Plovdiv, Pazardzhik en Smolyan",
+     "provinces": [
+      "BG-16",
+      "BG-13",
+      "BG-21"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "tape",
+     "name": "Tape op een korte antenne",
+     "zones": [
+      "oosten",
+      "noordrand"
+     ],
+     "light": [
+      "overgang"
+     ],
+     "images": [
+      "bulgaria-tape.jpg"
+     ]
+    },
+    {
+     "id": "onzichtbaar",
+     "name": "Onzichtbare auto (generatie 4)",
+     "zones": [
+      "westen",
+      "noordrand"
+     ],
+     "images": [
+      "bulgaria-onzichtbaar.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "province": "BG-08",
+   "into": [
+    "DO-kust",
+    "DO-rest"
+   ],
+   "polygon": [
+    [
+     28.05,
+     43.2
+    ],
+    [
+     29.2,
+     43.2
+    ],
+    [
+     29.2,
+     44.1
+    ],
+    [
+     28.05,
+     44.1
+    ]
+   ]
+  }
+ ]
+}

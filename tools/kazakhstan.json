@@ -1,0 +1,132 @@
+{
+ "id": "kazakhstan",
+ "name": "Kazachstan",
+ "iso": [
+  "KAZ",
+  "KAB"
+ ],
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "RUS",
+  "CHN",
+  "KGZ",
+  "UZB",
+  "TKM",
+  "TJK",
+  "AFG",
+  "MNG",
+  "IRN",
+  "AZE",
+  "GEO",
+  "ARM",
+  "TUR"
+ ],
+ "bounds": [
+  44,
+  38,
+  90,
+  57
+ ],
+ "detail": 0.012,
+ "tips": [
+  "Het seizoen van de beelden helpt in Kazachstan bij het raden van de regio."
+ ],
+ "metas": [
+  {
+   "id": "seizoen",
+   "name": "Seizoen van de beelden",
+   "ask": "Waar zijn de beelden in dit seizoen gemaakt?",
+   "note": "Kies het gebied dat bij het seizoen past.",
+   "zones": [
+    {
+     "id": "westmidden",
+     "name": "Westen en midden",
+     "provinces": [
+      "KZ-ZAP",
+      "KZ-ATY",
+      "KZ-MAN",
+      "KZ-AKT",
+      "KZ-KUS",
+      "KZ-SEV",
+      "KZ-AKM",
+      "KZ-AST",
+      "KZ-KZY",
+      "KZ-YUZ",
+      "KAR-rest",
+      "-99-X05~"
+     ]
+    },
+    {
+     "id": "noordoost",
+     "name": "Noordoosten",
+     "provinces": [
+      "KZ-PAV",
+      "KZ-VOS"
+     ]
+    },
+    {
+     "id": "zuidoost",
+     "name": "Zuidoosten",
+     "provinces": [
+      "KZ-ALA",
+      "KZ-ZHA",
+      "KAR-zo"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "zomer",
+     "name": "Zomer",
+     "zones": [
+      "westmidden"
+     ],
+     "cue": "Zomer"
+    },
+    {
+     "id": "herfst",
+     "name": "Herfst",
+     "zones": [
+      "noordoost"
+     ],
+     "cue": "Herfst"
+    },
+    {
+     "id": "winter",
+     "name": "Winter",
+     "zones": [
+      "zuidoost"
+     ],
+     "cue": "Winter"
+    }
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "province": "KZ-KAR",
+   "into": [
+    "KAR-zo",
+    "KAR-rest"
+   ],
+   "polygon": [
+    [
+     72,
+     49.3
+    ],
+    [
+     81,
+     49.3
+    ],
+    [
+     81,
+     44
+    ],
+    [
+     72,
+     44
+    ]
+   ]
+  }
+ ]
+}

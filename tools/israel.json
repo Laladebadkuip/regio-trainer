@@ -1,0 +1,402 @@
+{
+ "id": "israel",
+ "name": "Israël en Westelijke Jordaanoever",
+ "iso": [
+  "ISR",
+  "PSX"
+ ],
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "LBN",
+  "SYR",
+  "JOR",
+  "EGY",
+  "SAU",
+  "IRQ",
+  "CYP",
+  "CYN",
+  "TUR"
+ ],
+ "bounds": [
+  28,
+  26,
+  42,
+  37
+ ],
+ "detail": 0.001,
+ "tips": [
+  "Alleen 02, 03, 04, 08 en 09 horen bij een gebied. Andere beginnummers zeggen niets over de regio.",
+  "Het noorden is meestal veel bergachtiger en groener dan de rest. Bijna overal zie je daar beboste heuvels en bergen.",
+  "Het midden is meestal vlak en heeft meerdere steden. De snelwegen zijn daar vaak beter dan in het noorden en zuiden.",
+  "Het zuiden en het oosten van de Westelijke Jordaanoever zijn extreem droog en zanderig."
+ ],
+ "metas": [
+  {
+   "id": "area",
+   "name": "Netnummers",
+   "ask": "Waar begint het telefoonnummer met",
+   "note": "Een vast nummer begint met het netnummer van 2 cijfers, bijvoorbeeld 0X-123-4567.",
+   "zones": [
+    {
+     "id": "02",
+     "cue": "02",
+     "name": "Jeruzalem en het zuiden van de Westelijke Jordaanoever",
+     "provinces": [
+      "IL-JM",
+      "WB-02o",
+      "WB-02w"
+     ]
+    },
+    {
+     "id": "03",
+     "cue": "03",
+     "name": "Tel Aviv en omgeving",
+     "provinces": [
+      "TA-03",
+      "M-03"
+     ]
+    },
+    {
+     "id": "04",
+     "cue": "04",
+     "name": "Het noorden, met Haifa en Jenin",
+     "provinces": [
+      "IL-Z",
+      "HA-n",
+      "HA-z",
+      "WB-04"
+     ]
+    },
+    {
+     "id": "08",
+     "cue": "08",
+     "name": "Het zuiden en de streek rond Rehovot en Ramla",
+     "provinces": [
+      "D-n",
+      "D-z",
+      "M-08",
+      "PS-GZZ"
+     ]
+    },
+    {
+     "id": "09",
+     "cue": "09",
+     "name": "De Sharonvlakte en het noorden van de Westelijke Jordaanoever",
+     "provinces": [
+      "M-09",
+      "TA-09",
+      "WB-09o",
+      "WB-09w"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "landschap",
+   "name": "Landschap",
+   "ask": "Waar zie je dit?",
+   "zones": [
+    {
+     "id": "noord",
+     "name": "Galilea en de Golan",
+     "provinces": [
+      "IL-Z"
+     ]
+    },
+    {
+     "id": "midden",
+     "name": "De kustvlakte in het midden",
+     "provinces": [
+      "HA-z",
+      "M-09",
+      "M-03",
+      "M-08",
+      "TA-09",
+      "TA-03",
+      "D-n"
+     ]
+    },
+    {
+     "id": "zuid",
+     "name": "Negev en het oosten van de Westelijke Jordaanoever",
+     "provinces": [
+      "D-z",
+      "WB-02o",
+      "WB-09o"
+     ]
+    },
+    {
+     "id": "rest",
+     "name": "Haifa, Jeruzalem, de rest van de Westelijke Jordaanoever en Gaza",
+     "provinces": [
+      "HA-n",
+      "IL-JM",
+      "WB-02w",
+      "WB-09w",
+      "WB-04",
+      "PS-GZZ"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "groen",
+     "name": "Groene bergen",
+     "zones": [
+      "noord"
+     ],
+     "images": [
+      "israel-groen.jpg"
+     ]
+    },
+    {
+     "id": "vlak",
+     "name": "Vlak met steden",
+     "zones": [
+      "midden"
+     ],
+     "images": [
+      "israel-vlak.jpg"
+     ]
+    },
+    {
+     "id": "droog",
+     "name": "Droog en zanderig",
+     "zones": [
+      "zuid"
+     ],
+     "images": [
+      "israel-droog.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "province": "IL-M",
+   "into": [
+    "M-09",
+    "M-rest"
+   ],
+   "polygon": [
+    [
+     34,
+     32.13
+    ],
+    [
+     36,
+     32.13
+    ],
+    [
+     36,
+     33
+    ],
+    [
+     34,
+     33
+    ]
+   ]
+  },
+  {
+   "province": "M-rest",
+   "into": [
+    "M-08",
+    "M-03"
+   ],
+   "polygon": [
+    [
+     34,
+     31
+    ],
+    [
+     36,
+     31
+    ],
+    [
+     36,
+     31.955
+    ],
+    [
+     34,
+     31.955
+    ]
+   ]
+  },
+  {
+   "province": "IL-TA",
+   "into": [
+    "TA-09",
+    "TA-03"
+   ],
+   "polygon": [
+    [
+     34,
+     32.155
+    ],
+    [
+     36,
+     32.155
+    ],
+    [
+     36,
+     33
+    ],
+    [
+     34,
+     33
+    ]
+   ]
+  },
+  {
+   "province": "PS-WBK",
+   "into": [
+    "WB-04",
+    "WB-rest"
+   ],
+   "polygon": [
+    [
+     34,
+     32.38
+    ],
+    [
+     35.42,
+     32.38
+    ],
+    [
+     35.42,
+     33
+    ],
+    [
+     34,
+     33
+    ]
+   ]
+  },
+  {
+   "province": "WB-rest",
+   "into": [
+    "WB-09",
+    "WB-02"
+   ],
+   "polygon": [
+    [
+     34,
+     32.03
+    ],
+    [
+     36,
+     32.03
+    ],
+    [
+     36,
+     33
+    ],
+    [
+     34,
+     33
+    ]
+   ]
+  },
+  {
+   "province": "WB-09",
+   "into": [
+    "WB-09o",
+    "WB-09w"
+   ],
+   "polygon": [
+    [
+     35.32,
+     31
+    ],
+    [
+     36,
+     31
+    ],
+    [
+     36,
+     33
+    ],
+    [
+     35.32,
+     33
+    ]
+   ]
+  },
+  {
+   "province": "WB-02",
+   "into": [
+    "WB-02o",
+    "WB-02w"
+   ],
+   "polygon": [
+    [
+     35.3,
+     31
+    ],
+    [
+     36,
+     31
+    ],
+    [
+     36,
+     33
+    ],
+    [
+     35.3,
+     33
+    ]
+   ]
+  },
+  {
+   "province": "IL-HA",
+   "into": [
+    "HA-n",
+    "HA-z"
+   ],
+   "polygon": [
+    [
+     34,
+     32.5
+    ],
+    [
+     36,
+     32.5
+    ],
+    [
+     36,
+     34
+    ],
+    [
+     34,
+     34
+    ]
+   ]
+  },
+  {
+   "province": "IL-D",
+   "into": [
+    "D-n",
+    "D-z"
+   ],
+   "polygon": [
+    [
+     34,
+     31.55
+    ],
+    [
+     36,
+     31.55
+    ],
+    [
+     36,
+     33
+    ],
+    [
+     34,
+     33
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "id": "denmark",
+ "name": "Denemarken",
+ "iso": "DNK",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "DEU",
+  "SWE",
+  "NOR",
+  "POL",
+  "NLD"
+ ],
+ "bounds": [
+  6.5,
+  53.6,
+  16,
+  58.3
+ ],
+ "detail": 0.001,
+ "borders": "nuts3",
+ "hideProvinces": true,
+ "tips": [
+  "Wegnummers: 4xx en 5xx lopen in Midden-Jutland door elkaar.",
+  "Wegnummers: de 161 loopt vanaf Funen door tot in Jutland.",
+  "Wegnummers: hoofdwegen met 1 of 2 cijfers volgen dit patroon niet.",
+  "Bussen: elk vervoerbedrijf heeft eigen kleuren en zet zijn naam voorop de bus."
+ ],
+ "metas": [
+  {
+   "id": "wegen",
+   "name": "Wegnummers",
+   "ask": "Waar ligt een weg met nummer",
+   "note": "Regionale wegen hebben 3 cijfers. Let op het eerste cijfer. Liggen er meer gebieden goed, klik ze allemaal.",
+   "zones": [
+    {
+     "id": "wegen-2",
+     "cue": "2xx",
+     "provinces": [
+      "DK011",
+      "DK012",
+      "DK013",
+      "DK021",
+      "DK022"
+     ]
+    },
+    {
+     "id": "wegen-3",
+     "cue": "3xx",
+     "provinces": [
+      "DK031"
+     ]
+    },
+    {
+     "id": "wegen-4",
+     "cue": "4xx",
+     "provinces": [
+      "DK032"
+     ]
+    },
+    {
+     "id": "midden",
+     "cue": "4/5xx",
+     "provinces": [
+      "DK041",
+      "DK042"
+     ]
+    },
+    {
+     "id": "wegen-5",
+     "cue": "5xx",
+     "provinces": [
+      "DK050"
+     ]
+    },
+    {
+     "id": "bornholm",
+     "name": "Bornholm",
+     "provinces": [
+      "DK014"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "wegen-2",
+     "name": "2xx",
+     "cue": "2xx",
+     "zones": [
+      "wegen-2"
+     ]
+    },
+    {
+     "id": "wegen-3",
+     "name": "3xx",
+     "cue": "3xx",
+     "zones": [
+      "wegen-3"
+     ]
+    },
+    {
+     "id": "wegen-4",
+     "name": "4xx",
+     "cue": "4xx",
+     "zones": [
+      "wegen-4",
+      "midden"
+     ]
+    },
+    {
+     "id": "wegen-5",
+     "name": "5xx",
+     "cue": "5xx",
+     "zones": [
+      "wegen-5",
+      "midden"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wegen1",
+   "name": "Wegnummers met 1",
+   "labelSize": 34,
+   "ask": "Waar ligt een weg met nummer",
+   "note": "Nummers die met 1 beginnen: let op het tweede en derde cijfer.",
+   "zones": [
+    {
+     "id": "een-seeland",
+     "cue": "150-157",
+     "provinces": [
+      "DK011",
+      "DK012",
+      "DK013",
+      "DK021",
+      "DK022"
+     ]
+    },
+    {
+     "id": "een-bornholm",
+     "cue": "158-159",
+     "provinces": [
+      "DK014"
+     ]
+    },
+    {
+     "id": "een-fyn",
+     "cue": "16x",
+     "provinces": [
+      "DK031"
+     ]
+    },
+    {
+     "id": "een-jutland",
+     "cue": "170-195",
+     "provinces": [
+      "DK032",
+      "DK041",
+      "DK042",
+      "DK050"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bus",
+   "name": "Busbedrijven",
+   "ask": "Waar rijdt deze bus?",
+   "note": "",
+   "zones": [
+    {
+     "id": "nt",
+     "name": "Noord-Jutland (NT)",
+     "provinces": [
+      "DK050"
+     ]
+    },
+    {
+     "id": "midt",
+     "name": "Midden-Jutland (Midttrafik)",
+     "provinces": [
+      "DK041",
+      "DK042"
+     ]
+    },
+    {
+     "id": "syd",
+     "name": "Zuid-Jutland (Sydtrafik)",
+     "provinces": [
+      "DK032"
+     ]
+    },
+    {
+     "id": "fyn",
+     "name": "Funen (FynBus)",
+     "provinces": [
+      "DK031"
+     ]
+    },
+    {
+     "id": "movia",
+     "name": "Seeland (Movia)",
+     "provinces": [
+      "DK011",
+      "DK012",
+      "DK013",
+      "DK021",
+      "DK022"
+     ]
+    },
+    {
+     "id": "bornholm",
+     "name": "Bornholm",
+     "provinces": [
+      "DK014"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "bus-nt",
+     "name": "Oranje met blauw",
+     "zones": [
+      "nt"
+     ],
+     "images": [
+      "denmark-bus-nt.jpg"
+     ]
+    },
+    {
+     "id": "bus-midt",
+     "name": "Geel met zwart",
+     "zones": [
+      "midt"
+     ],
+     "images": [
+      "denmark-bus-midt.jpg"
+     ]
+    },
+    {
+     "id": "bus-syd",
+     "name": "Lichtoranje met gekleurde letters",
+     "zones": [
+      "syd"
+     ],
+     "images": [
+      "denmark-bus-syd.jpg"
+     ]
+    },
+    {
+     "id": "bus-fyn",
+     "name": "Wit met groen",
+     "zones": [
+      "fyn"
+     ],
+     "images": [
+      "denmark-bus-fyn.jpg"
+     ]
+    },
+    {
+     "id": "bus-movia",
+     "name": "Geel met rood",
+     "zones": [
+      "movia"
+     ],
+     "images": [
+      "denmark-bus-movia.jpg"
+     ]
+    },
+    {
+     "id": "bus-bornholm",
+     "name": "Zandkleurig",
+     "zones": [
+      "bornholm"
+     ],
+     "images": [
+      "denmark-bus-bornholm.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "halte",
+   "name": "Bushaltes",
+   "ask": "Waar staat dit haltebord?",
+   "note": "",
+   "zones": [
+    {
+     "id": "nt",
+     "name": "Noord-Jutland (NT)",
+     "provinces": [
+      "DK050"
+     ]
+    },
+    {
+     "id": "midt",
+     "name": "Midden-Jutland (Midttrafik)",
+     "provinces": [
+      "DK041",
+      "DK042"
+     ]
+    },
+    {
+     "id": "syd",
+     "name": "Zuid-Jutland (Sydtrafik)",
+     "provinces": [
+      "DK032"
+     ]
+    },
+    {
+     "id": "fyn",
+     "name": "Funen (FynBus)",
+     "provinces": [
+      "DK031"
+     ]
+    },
+    {
+     "id": "movia",
+     "name": "Seeland (Movia)",
+     "provinces": [
+      "DK011",
+      "DK012",
+      "DK013",
+      "DK021",
+      "DK022"
+     ]
+    },
+    {
+     "id": "bornholm",
+     "name": "Bornholm",
+     "provinces": [
+      "DK014"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "halte-nt",
+     "name": "Geel, grijs en wit",
+     "zones": [
+      "nt"
+     ],
+     "images": [
+      "denmark-halte-nt.jpg"
+     ]
+    },
+    {
+     "id": "halte-syd",
+     "name": "Geel bord met lange bus",
+     "zones": [
+      "syd"
+     ],
+     "images": [
+      "denmark-halte-syd.jpg"
+     ]
+    },
+    {
+     "id": "halte-fyn",
+     "name": "Geel met kleine tekst",
+     "zones": [
+      "fyn"
+     ],
+     "images": [
+      "denmark-halte-fyn.jpg"
+     ]
+    },
+    {
+     "id": "halte-movia",
+     "name": "Zwart aanzetstuk",
+     "zones": [
+      "movia"
+     ],
+     "images": [
+      "denmark-halte-movia.jpg"
+     ]
+    },
+    {
+     "id": "halte-bornholm",
+     "name": "Rol om de paal",
+     "zones": [
+      "bornholm"
+     ],
+     "images": [
+      "denmark-halte-bornholm.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

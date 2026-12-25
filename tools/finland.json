@@ -1,0 +1,287 @@
+{
+ "id": "finland",
+ "name": "Finland",
+ "iso": "FIN",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "SWE",
+  "NOR",
+  "RUS",
+  "EST",
+  "ALD",
+  "LVA",
+  "LTU",
+  "DNK",
+  "BLR"
+ ],
+ "bounds": [
+  4,
+  52,
+  46,
+  73
+ ],
+ "detail": 0.004,
+ "tips": [
+  "Wegnummers: 3 of 4 cijfers, vaak op richtingborden. Het eerste cijfer loopt ruwweg op van 1 in het zuiden naar 9 in het noorden, met overlap aan de randen.",
+  "Grote wegen met 2 cijfers volgen dit patroon niet.",
+  "Sneeuwpalen met 2 lange reflectoren staan langs grotere wegen in Lapland.",
+  "Er is veel boerenland, maar het meeste ligt bij de west- en zuidkust.",
+  "Een iets schuine, lange antenne wijst op het zuidwesten. Verwar hem niet met de rechte lange antenne.",
+  "Generatie 3 zonder antenne kom je tegen in het zuiden van het midden."
+ ],
+ "metas": [
+  {
+   "id": "wegen",
+   "name": "Wegnummers",
+   "ask": "Waar ligt een weg met nummer",
+   "note": "Regionale wegen hebben 3 of 4 cijfers. Let op het eerste cijfer.",
+   "zones": [
+    {
+     "id": "wegen-1",
+     "cue": "1xx",
+     "provinces": [
+      "FI-18"
+     ],
+     "name": "Uusimaa"
+    },
+    {
+     "id": "wegen-2",
+     "cue": "2xx",
+     "provinces": [
+      "FI-19",
+      "FI-17"
+     ],
+     "name": "Varsinais-Suomi en Satakunta"
+    },
+    {
+     "id": "wegen-3",
+     "cue": "3xx",
+     "provinces": [
+      "FI-11",
+      "FI-06",
+      "FI-16",
+      "FI-09"
+     ],
+     "name": "Pirkanmaa, Häme en Kymenlaakso"
+    },
+    {
+     "id": "wegen-4",
+     "cue": "4xx",
+     "provinces": [
+      "FI-02",
+      "FI-04"
+     ],
+     "name": "Zuid-Karelië en Zuid-Savo"
+    },
+    {
+     "id": "wegen-5",
+     "cue": "5xx",
+     "provinces": [
+      "FI-15",
+      "FI-13"
+     ],
+     "name": "Noord-Savo en Noord-Karelië"
+    },
+    {
+     "id": "wegen-6",
+     "cue": "6xx",
+     "provinces": [
+      "FI-08",
+      "FI-03"
+     ],
+     "name": "Centraal-Finland en Zuid-Österbotten"
+    },
+    {
+     "id": "wegen-7",
+     "cue": "7xx",
+     "provinces": [
+      "FI-12",
+      "FI-07"
+     ],
+     "labelAt": [
+      23.6,
+      63.65
+     ],
+     "name": "Österbotten en Centraal-Österbotten"
+    },
+    {
+     "id": "wegen-8",
+     "cue": "8xx",
+     "provinces": [
+      "FI-14",
+      "FI-05"
+     ],
+     "name": "Noord-Österbotten en Kainuu"
+    },
+    {
+     "id": "wegen-9",
+     "cue": "9xx",
+     "provinces": [
+      "FI-10"
+     ],
+     "name": "Lapland"
+    }
+   ]
+  },
+  {
+   "id": "landschap",
+   "name": "Landschap en palen",
+   "ask": "Waar zie je dit?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "lapland",
+     "name": "Lapland",
+     "provinces": [
+      "FI-10"
+     ]
+    },
+    {
+     "id": "zuidwest",
+     "name": "Zuidwesten",
+     "provinces": [
+      "FI-19",
+      "FI-18",
+      "FI-06"
+     ]
+    },
+    {
+     "id": "osterbotten",
+     "name": "Österbotten",
+     "provinces": [
+      "FI-12",
+      "FI-03"
+     ]
+    },
+    {
+     "id": "rest-zuid",
+     "name": "Rest van het zuidwesten",
+     "provinces": [
+      "FI-17",
+      "FI-11",
+      "FI-16",
+      "FI-09",
+      "FI-07"
+     ]
+    },
+    {
+     "id": "oost",
+     "name": "Midden en oosten",
+     "provinces": [
+      "FI-08",
+      "FI-15",
+      "FI-13",
+      "FI-04",
+      "FI-02"
+     ]
+    },
+    {
+     "id": "oulu",
+     "name": "Oulu en Kainuu",
+     "provinces": [
+      "FI-14",
+      "FI-05"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "sneeuwpaal",
+     "name": "Sneeuwpaal met 2 lange reflectoren",
+     "zones": [
+      "lapland"
+     ],
+     "images": [
+      "finland-sneeuwpaal.jpg"
+     ]
+    },
+    {
+     "id": "boerenland",
+     "name": "Veel boerenland",
+     "zones": [
+      "zuidwest",
+      "osterbotten"
+     ],
+     "light": [
+      "rest-zuid"
+     ],
+     "images": [
+      "finland-boerenland.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "name": "Google-auto",
+   "ask": "Waar rijdt deze auto?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "westen",
+     "name": "Westen",
+     "provinces": [
+      "FI-12",
+      "FI-03",
+      "FI-17",
+      "FI-19"
+     ]
+    },
+    {
+     "id": "zuid-midden",
+     "name": "Zuiden van het midden",
+     "provinces": [
+      "FI-08",
+      "FI-11",
+      "FI-06",
+      "FI-16"
+     ]
+    },
+    {
+     "id": "zuidoosten",
+     "name": "Zuiden en oosten",
+     "provinces": [
+      "FI-18",
+      "FI-09",
+      "FI-02",
+      "FI-04",
+      "FI-13",
+      "FI-15"
+     ]
+    },
+    {
+     "id": "noorden",
+     "name": "Noorden",
+     "provinces": [
+      "FI-07",
+      "FI-14",
+      "FI-05",
+      "FI-10"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "antenne-schuin",
+     "name": "Iets schuine, lange antenne",
+     "zones": [
+      "westen"
+     ],
+     "images": [
+      "finland-antenne-schuin.jpg"
+     ]
+    },
+    {
+     "id": "geen-antenne",
+     "name": "Generatie 3 zonder antenne",
+     "zones": [
+      "zuid-midden"
+     ],
+     "images": [
+      "finland-geen-antenne.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

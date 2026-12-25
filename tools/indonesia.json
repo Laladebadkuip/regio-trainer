@@ -1,0 +1,16 @@
+{"id":"indonesia","name":"Indonesië","iso":"IDN","idField":"iso_3166_2","neighbours":["MYS","BRN","SGP","TLS","PNG","PHL","THA","AUS"],"detail":0.002,
+"_let_op":"Niet met build.sh: twee kaartvlakken (heel Indonesië boven, Java vergroot eronder). Bouw met: node indonesia-build.mjs admin1.geojson indonesia.json ../site/countries/indonesia.json && python3 indonesia-background.py ne1/NE1_LR_LC_SR_W.tif flat/NE1_LR_LC.tif ../site/countries/indonesia.json (vanuit de werkmap, met volledige paden). De grens van Jakarta en omgeving is geschat.",
+"panels":[[94.7,-11.2,141.3,6.3],[104.9,-9.0,116.0,-5.35]],
+"splits":[{"province":"ID-JB","into":["JB-jabodetabek","JB-rest"],"polygon":[[106.3,-5.8],[107.28,-5.8],[107.28,-6.2],[107.15,-6.38],[107.23,-6.55],[107.18,-6.67],[106.98,-6.72],[106.7,-6.78],[106.45,-6.75],[106.4,-6.55],[106.45,-6.35],[106.3,-6.2]]},
+{"province":"ID-BT","into":["BT-tangerang","BT-rest"],"polygon":[[106.38,-5.8],[106.9,-5.8],[106.9,-6.5],[106.42,-6.38],[106.36,-6.15]]}],
+"tips":["Op borden staat veel vaker de naam van het kabupaten (regentschap) dan de postcode.","Postcodes hebben 5 cijfers. Alleen het eerste cijfer zegt hier iets over de streek.","Cijfer 1 is niet alleen Jakarta zelf, maar ook de voorsteden eromheen."],
+"metas":[{"id":"post-1","name":"Postcodes, eerste cijfer","ask":"Waar begint de postcode met een","note":"Een postcode heeft 5 cijfers, kijk naar het eerste. Java staat onderaan nog eens vergroot.","zones":[
+{"id":"1","cue":"1","name":"Jakarta en omgeving","provinces":["ID-JK","JB-jabodetabek","BT-tangerang"],"labelAt":[106.85,-6.45]},
+{"id":"2","cue":"2","name":"Noord-Sumatra","provinces":["ID-AC","ID-SU","ID-SB","ID-RI","ID-KR"],"labelAt":[99.5,1.6]},
+{"id":"3","cue":"3","name":"Zuid-Sumatra","provinces":["ID-BE","ID-JA","ID-BB","ID-SS","ID-LA"],"labelAt":[103.4,-3.1]},
+{"id":"4","cue":"4","name":"West-Java en Banten","provinces":["JB-rest","BT-rest"],"labelAt":[107.6,-7.05]},
+{"id":"5","cue":"5","name":"Midden-Java en Yogyakarta","provinces":["ID-JT","ID-YO"],"labelAt":[109.9,-7.3]},
+{"id":"6","cue":"6","name":"Oost-Java","provinces":["ID-JI"],"labelAt":[112.5,-7.8]},
+{"id":"7","cue":"7","name":"Kalimantan","provinces":["ID-KB","ID-KT","ID-KS","ID-KI"],"labelAt":[113.5,-0.7]},
+{"id":"8","cue":"8","name":"Bali en Nusa Tenggara","provinces":["ID-BA","ID-NB","ID-NT"],"labelAt":[121.0,-8.65]},
+{"id":"9","cue":"9","name":"Sulawesi, Maluku en Papua","provinces":["ID-SA","ID-GO","ID-ST","ID-SR","ID-SN","ID-SG","ID-MA","ID-MU","ID-PB","ID-PA"],"labelAt":[138.3,-4.3]}]}]}

@@ -1,0 +1,140 @@
+{
+ "id": "peru",
+ "name": "Peru",
+ "iso": "PER",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "ECU",
+  "COL",
+  "BRA",
+  "BOL",
+  "CHL"
+ ],
+ "bounds": [
+  -100,
+  -27,
+  -50,
+  9
+ ],
+ "detail": 0.012,
+ "bg": {
+  "styles": [
+   {
+    "id": "relief",
+    "name": "Reliëf",
+    "src": "peru.jpg"
+   },
+   {
+    "id": "flat",
+    "name": "Google-stijl",
+    "src": "peru-flat.jpg"
+   }
+  ],
+  "x": -500,
+  "y": -100,
+  "w": 2000,
+  "h": 1200
+ },
+ "tips": ["Overhangende daken op houten palen zie je vooral in het noorden. De huizen zijn soms fel gekleurd.", "Tuktuks met een open voorkant rijden vooral in de noordelijke helft, het meest bij de Amazone in het noorden."],
+  "metas": [
+  {
+   "id": "noorden",
+   "name": "Gebouwen en tuktuks",
+   "ask": "Waar zie je dit?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noordwest",
+     "name": "Noordwesten",
+     "provinces": [
+      "PE-TUM",
+      "PE-PIU",
+      "PE-LAM",
+      "PE-LAL",
+      "PE-CAJ",
+      "PE-AMA",
+      "PE-SAM"
+     ]
+    },
+    {
+     "id": "amazone",
+     "name": "Loreto en Ucayali",
+     "provinces": [
+      "PE-LOR",
+      "PE-UCA"
+     ]
+    },
+    {
+     "id": "midden",
+     "name": "Áncash tot Lima en Junín",
+     "provinces": [
+      "PE-ANC",
+      "PE-HUC",
+      "PE-LIM",
+      "PE-CAL",
+      "PE-PAS",
+      "PE-JUN"
+     ]
+    },
+    {
+     "id": "andes",
+     "name": "Ica tot Cusco",
+     "provinces": [
+      "PE-ICA",
+      "PE-HUV",
+      "PE-AYA",
+      "PE-APU",
+      "PE-CUS"
+     ]
+    },
+    {
+     "id": "madre",
+     "name": "Madre de Dios",
+     "provinces": [
+      "PE-MDD"
+     ]
+    },
+    {
+     "id": "zuiden",
+     "name": "Zuiden",
+     "provinces": [
+      "PE-ARE",
+      "PE-PUN",
+      "PE-MOQ",
+      "PE-TAC"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "gebouwen",
+     "name": "Overhangende daken op houten palen",
+     "zones": [
+      "noordwest"
+     ],
+     "images": [
+      "peru-gebouwen.jpg"
+     ],
+     "light": [
+      "amazone",
+      "midden"
+     ]
+    },
+    {
+     "id": "tuktuk",
+     "name": "Tuktuks met open voorkant",
+     "zones": [
+      "noordwest",
+      "amazone"
+     ],
+     "images": [
+      "peru-tuktuk.jpg"
+     ],
+     "light": [
+      "midden"
+     ]
+    }
+   ]
+  }
+ ]
+}

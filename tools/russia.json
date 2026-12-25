@@ -1,0 +1,471 @@
+{
+ "id": "russia",
+ "name": "Rusland",
+ "iso": "RUS",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "NOR",
+  "SWE",
+  "FIN",
+  "EST",
+  "LVA",
+  "LTU",
+  "POL",
+  "DEU",
+  "DNK",
+  "CZE",
+  "SVK",
+  "HUN",
+  "AUT",
+  "ROU",
+  "MDA",
+  "UKR",
+  "BLR",
+  "BGR",
+  "SRB",
+  "TUR",
+  "SYR",
+  "IRQ",
+  "GEO",
+  "ARM",
+  "AZE",
+  "IRN",
+  "TKM",
+  "UZB",
+  "KAZ",
+  "KGZ",
+  "TJK",
+  "AFG",
+  "PAK",
+  "IND",
+  "NPL",
+  "CHN",
+  "MNG",
+  "PRK",
+  "KOR",
+  "JPN"
+ ],
+ "bounds": [
+  19,
+  38,
+  191,
+  78
+ ],
+ "detail": 0.02,
+ "splits": [
+  {
+   "province": "RU-KYA",
+   "into": [
+    "KYA-n",
+    "KYA-s"
+   ],
+   "polygon": [
+    [
+     70,
+     59.5
+    ],
+    [
+     125,
+     59.5
+    ],
+    [
+     125,
+     85
+    ],
+    [
+     70,
+     85
+    ]
+   ]
+  }
+ ],
+ "tips": [
+  "Siberische lariks: een boom met opvallende naalden. Hoe verder naar het oosten, hoe vaker je hem ziet. Hij staat ook hoog in de bergen.",
+  "Wilgenroosje (fireweed): roze of rode bloemen, vooral als je er veel van ziet. Ten noorden van Moskou staat het bijna overal.",
+  "Paaltjes: in het oosten zie je naast de heel dunne ook nog veel gewone Russische paaltjes. Een gewoon paaltje zegt dus niets."
+ ],
+ "metas": [
+  {
+   "id": "boom",
+   "name": "Bomen",
+   "ask": "Waar zie je dit vooral?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "rood",
+     "name": "Oosten",
+     "provinces": [
+      "KYA-n",
+      "KYA-s",
+      "RU-IRK",
+      "RU-BU",
+      "RU-ZAB",
+      "RU-AMU",
+      "RU-YEV",
+      "RU-KHA",
+      "RU-PRI",
+      "RU-SA",
+      "RU-MAG",
+      "RU-SAK",
+      "RU-CHU",
+      "RU-KAM",
+      "RU-KK",
+      "RU-TY"
+     ]
+    },
+    {
+     "id": "licht",
+     "name": "Overgang",
+     "provinces": [
+      "RU-YAN",
+      "RU-TOM",
+      "RU-NVS",
+      "RU-KEM",
+      "RU-ALT",
+      "RU-AL"
+     ]
+    },
+    {
+     "id": "rest",
+     "name": "Westen",
+     "provinces": [
+      "RU-PSK",
+      "RU-KDA",
+      "RU-KC",
+      "RU-KB",
+      "RU-SE",
+      "RU-IN",
+      "RU-CE",
+      "RU-DA",
+      "RU-MUR",
+      "RU-KR",
+      "RU-LEN",
+      "RU-KGD",
+      "RU-SMO",
+      "RU-BRY",
+      "RU-KRS",
+      "RU-BEL",
+      "RU-VOR",
+      "RU-ROS",
+      "RU-TYU",
+      "RU-KGN",
+      "RU-OMS",
+      "RU-CHE",
+      "RU-ORE",
+      "RU-SAR",
+      "RU-AST",
+      "RU-VGG",
+      "RU-NEN",
+      "RU-SPE",
+      "RU-ARK",
+      "RU-KL",
+      "RU-X01~",
+      "RU-BA",
+      "RU-SVE",
+      "RU-KHM",
+      "RU-LIP",
+      "RU-TAM",
+      "RU-TA",
+      "RU-ULY",
+      "RU-PNZ",
+      "RU-ORL",
+      "RU-MO",
+      "RU-KLU",
+      "RU-KOS",
+      "RU-YAR",
+      "RU-VLA",
+      "RU-RYA",
+      "RU-IVA",
+      "RU-NIZ",
+      "RU-TUL",
+      "RU-CU",
+      "RU-VLG",
+      "RU-NGR",
+      "RU-TVE",
+      "RU-MOW",
+      "RU-MOS",
+      "RU-ME",
+      "RU-KIR",
+      "RU-UD",
+      "RU-KO",
+      "RU-PER",
+      "RU-SAM",
+      "RU-STA",
+      "RU-AD"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "lariks",
+     "name": "Siberische lariks",
+     "zones": [
+      "rood"
+     ],
+     "light": [
+      "licht"
+     ],
+     "images": [
+      "russia-lariks.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bloem",
+   "name": "Bloemen",
+   "ask": "Waar zie je dit vooral?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "rood",
+     "name": "Noorden",
+     "provinces": [
+      "RU-MUR",
+      "RU-LEN",
+      "RU-SPE",
+      "RU-ARK",
+      "RU-NEN",
+      "RU-KO",
+      "RU-YAN",
+      "RU-KHM",
+      "RU-X01~",
+      "RU-SA",
+      "KYA-n"
+     ]
+    },
+    {
+     "id": "licht",
+     "name": "Strook eronder",
+     "provinces": [
+      "RU-KR",
+      "RU-NGR",
+      "RU-PSK",
+      "RU-TVE",
+      "RU-YAR",
+      "RU-KOS",
+      "RU-VLG",
+      "RU-KIR",
+      "RU-PER",
+      "RU-UD",
+      "RU-SVE",
+      "RU-TYU",
+      "RU-TOM",
+      "RU-IRK",
+      "RU-KHA",
+      "RU-MAG",
+      "RU-CHU",
+      "KYA-s"
+     ]
+    },
+    {
+     "id": "rest",
+     "name": "Zuiden",
+     "provinces": [
+      "RU-AL",
+      "RU-KDA",
+      "RU-KC",
+      "RU-KB",
+      "RU-SE",
+      "RU-IN",
+      "RU-CE",
+      "RU-DA",
+      "RU-KGD",
+      "RU-SMO",
+      "RU-BRY",
+      "RU-KRS",
+      "RU-BEL",
+      "RU-VOR",
+      "RU-ROS",
+      "RU-BU",
+      "RU-TY",
+      "RU-ZAB",
+      "RU-AMU",
+      "RU-YEV",
+      "RU-PRI",
+      "RU-KGN",
+      "RU-OMS",
+      "RU-NVS",
+      "RU-CHE",
+      "RU-ALT",
+      "RU-ORE",
+      "RU-SAR",
+      "RU-AST",
+      "RU-VGG",
+      "RU-SAK",
+      "RU-KL",
+      "RU-KAM",
+      "RU-BA",
+      "RU-LIP",
+      "RU-TAM",
+      "RU-TA",
+      "RU-ULY",
+      "RU-PNZ",
+      "RU-KEM",
+      "RU-ORL",
+      "RU-KK",
+      "RU-MO",
+      "RU-KLU",
+      "RU-VLA",
+      "RU-RYA",
+      "RU-IVA",
+      "RU-NIZ",
+      "RU-TUL",
+      "RU-CU",
+      "RU-MOW",
+      "RU-MOS",
+      "RU-ME",
+      "RU-SAM",
+      "RU-STA",
+      "RU-AD"
+     ],
+     "labelAt": [
+      43,
+      50
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "wilgenroosje",
+     "name": "Wilgenroosje (fireweed)",
+     "zones": [
+      "rood"
+     ],
+     "light": [
+      "licht"
+     ],
+     "images": [
+      "russia-wilgenroosje.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paal",
+   "name": "Paaltjes",
+   "ask": "Waar zie je dit vooral?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "rood",
+     "name": "Oosten",
+     "provinces": [
+      "KYA-n",
+      "KYA-s",
+      "RU-IRK",
+      "RU-BU",
+      "RU-ZAB",
+      "RU-AMU",
+      "RU-YEV",
+      "RU-KHA",
+      "RU-PRI",
+      "RU-SA",
+      "RU-MAG",
+      "RU-SAK",
+      "RU-CHU",
+      "RU-KAM",
+      "RU-KK",
+      "RU-TY",
+      "RU-OMS",
+      "RU-NVS",
+      "RU-TOM",
+      "RU-ALT",
+      "RU-AL",
+      "RU-KEM"
+     ]
+    },
+    {
+     "id": "licht",
+     "name": "Rond Koergan",
+     "provinces": [
+      "RU-TYU",
+      "RU-KGN"
+     ]
+    },
+    {
+     "id": "rest",
+     "name": "Westen",
+     "provinces": [
+      "RU-PSK",
+      "RU-KDA",
+      "RU-KC",
+      "RU-KB",
+      "RU-SE",
+      "RU-IN",
+      "RU-CE",
+      "RU-DA",
+      "RU-MUR",
+      "RU-KR",
+      "RU-LEN",
+      "RU-KGD",
+      "RU-SMO",
+      "RU-BRY",
+      "RU-KRS",
+      "RU-BEL",
+      "RU-VOR",
+      "RU-ROS",
+      "RU-CHE",
+      "RU-ORE",
+      "RU-SAR",
+      "RU-AST",
+      "RU-VGG",
+      "RU-YAN",
+      "RU-NEN",
+      "RU-SPE",
+      "RU-ARK",
+      "RU-KL",
+      "RU-X01~",
+      "RU-BA",
+      "RU-SVE",
+      "RU-KHM",
+      "RU-LIP",
+      "RU-TAM",
+      "RU-TA",
+      "RU-ULY",
+      "RU-PNZ",
+      "RU-ORL",
+      "RU-MO",
+      "RU-KLU",
+      "RU-KOS",
+      "RU-YAR",
+      "RU-VLA",
+      "RU-RYA",
+      "RU-IVA",
+      "RU-NIZ",
+      "RU-TUL",
+      "RU-CU",
+      "RU-VLG",
+      "RU-NGR",
+      "RU-TVE",
+      "RU-MOW",
+      "RU-MOS",
+      "RU-ME",
+      "RU-KIR",
+      "RU-UD",
+      "RU-KO",
+      "RU-PER",
+      "RU-SAM",
+      "RU-STA",
+      "RU-AD"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "dun-paaltje",
+     "name": "Heel dun paaltje op een stok",
+     "zones": [
+      "rood"
+     ],
+     "light": [
+      "licht"
+     ],
+     "images": [
+      "russia-dun-paaltje.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

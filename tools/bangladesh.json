@@ -1,0 +1,149 @@
+{
+ "id": "bangladesh",
+ "name": "Bangladesh",
+ "iso": "BGD",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "IND",
+  "MMR",
+  "NPL",
+  "BTN",
+  "CHN"
+ ],
+ "bounds": [
+  82,
+  17,
+  98,
+  30
+ ],
+ "detail": 0.002,
+ "tips": [
+  "Daken: het oosten van Rangpur en het noorden van Dhaka hebben soms ook het driehoekige raampje.",
+  "Camera generatie 4 met 2023 in het copyright: Rangpur, Rajshahi, Khulna, Barishal, Sylhet en minder vaak Chittagong.",
+  "2024 en 2025 zijn samen ongeveer de helft van alle datums en komen overal voor. Daar heb je niets aan voor de regio."
+ ],
+ "splits": [
+  {
+   "province": "BD-C",
+   "into": [
+    "BD-H",
+    "BD-C"
+   ],
+   "polygon": [
+    [
+     89.5,
+     25.4
+    ],
+    [
+     91.3,
+     25.4
+    ],
+    [
+     91.3,
+     24.62
+    ],
+    [
+     90.95,
+     24.6
+    ],
+    [
+     90.6,
+     24.28
+    ],
+    [
+     90.2,
+     24.3
+    ],
+    [
+     90.12,
+     24.75
+    ],
+    [
+     89.5,
+     24.95
+    ]
+   ]
+  }
+ ],
+ "metas": [
+  {
+   "id": "daken",
+   "name": "Daken",
+   "ask": "Waar zie je dit vooral?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "west",
+     "name": "Westen: Rajshahi, Khulna, Dhaka en Barishal",
+     "provinces": [
+      "BD-E",
+      "BD-D",
+      "BD-C",
+      "BD-A"
+     ]
+    },
+    {
+     "id": "rangpur",
+     "name": "Rangpur",
+     "provinces": [
+      "BD-F"
+     ]
+    },
+    {
+     "id": "mymensingh",
+     "name": "Mymensingh",
+     "provinces": [
+      "BD-H"
+     ]
+    },
+    {
+     "id": "sylhet",
+     "name": "Sylhet",
+     "provinces": [
+      "BD-G"
+     ]
+    },
+    {
+     "id": "chittagong",
+     "name": "Chittagong",
+     "provinces": [
+      "BD-B"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "schilddak",
+     "name": "Metalen schilddaken",
+     "zones": [
+      "west"
+     ],
+     "images": [
+      "bangladesh-schilddak.jpg"
+     ],
+     "light": [
+      "rangpur",
+      "chittagong"
+     ]
+    },
+    {
+     "id": "driehoek",
+     "name": "Daken met een driehoekig raampje onder de nok",
+     "zones": [
+      "sylhet"
+     ],
+     "light": [
+      "mymensingh",
+      "chittagong"
+     ],
+     "images": [
+      "bangladesh-driehoek.jpg"
+     ],
+     "also": [
+      "rangpur"
+     ]
+    }
+   ]
+  }
+ ]
+}

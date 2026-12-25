@@ -1,0 +1,31 @@
+{
+ "id": "uae",
+ "name": "Verenigde Arabische Emiraten",
+ "iso": "ARE",
+ "idField": "iso_3166_2",
+ "neighbours": ["OMN", "SAU", "QAT", "BHR", "IRN"],
+ "bounds": [48, 20, 61, 29],
+ "detail": 0.003,
+ "hideProvinces": true,
+ "splits": [
+  {"province": "AE-RK", "into": ["RK-o", "RK-w"], "polygon": [[56.14, 26.3], [56.04, 25.85], [55.97, 25.4], [55.95, 25.0], [55.97, 24.65], [57, 24.65], [57, 26.3]]},
+  {"province": "AE-SH", "into": ["SH-o", "SH-w"], "polygon": [[56.14, 26.3], [56.04, 25.85], [55.97, 25.4], [55.95, 25.0], [55.97, 24.65], [57, 24.65], [57, 26.3]]},
+  {"province": "AE-DU", "into": ["DU-o", "DU-w"], "polygon": [[56.14, 26.3], [56.04, 25.85], [55.97, 25.4], [55.95, 25.0], [55.97, 24.65], [57, 24.65], [57, 26.3]]}
+ ],
+ "tips": ["Bergen zie je alleen in het uiterste oosten."],
+ "metas": [
+  {
+   "id": "landschap",
+   "name": "Landschap",
+   "ask": "Waar zie je dit?",
+   "zones": [
+    {"id": "oost", "name": "Uiterste oosten", "provinces": ["AE-FU", "RK-o", "SH-o", "DU-o", "AE-X01~", "AE-X02~"]},
+    {"id": "rest", "name": "De rest", "provinces": ["AE-AZ", "AE-UQ", "AE-AJ", "RK-w", "SH-w", "DU-w"]}
+   ],
+   "questions": [
+    {"id": "bergen", "name": "Bergen", "zones": ["oost"], "images": ["uae-bergen.jpg"]},
+    {"id": "woestijn", "name": "Vlakke woestijn", "zones": ["rest"], "images": ["uae-woestijn.jpg"]}
+   ]
+  }
+ ]
+}

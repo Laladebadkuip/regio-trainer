@@ -1,0 +1,161 @@
+{
+ "id": "thailand",
+ "name": "Thailand",
+ "iso": "THA",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "MMR",
+  "LAO",
+  "KHM",
+  "VNM",
+  "MYS",
+  "CHN",
+  "IND",
+  "IDN",
+  "BGD",
+  "SGP"
+ ],
+ "bounds": [
+  96,
+  5,
+  107,
+  21
+ ],
+ "detail": 0.006,
+ "hideProvinces": true,
+ "bg": {
+  "x": -400,
+  "y": -200,
+  "w": 1800,
+  "h": 1400
+ },
+ "tips": [
+  "Vaste nummers hebben 9 cijfers en beginnen met het netnummer.",
+  "Bangkok heeft 02. De andere netnummers hebben 3 cijfers.",
+  "De netnummers liggen gegroepeerd, dus de eerste twee cijfers zijn al genoeg voor een grote regio."
+ ],
+ "metas": [
+  {
+   "id": "area-2",
+   "labelSize": 32,
+   "name": "Netnummers, eerste twee cijfers",
+   "ask": "Waar begint het vaste nummer met",
+   "note": "Lees de eerste twee cijfers, inclusief de 0. Bijvoorbeeld 053 telt als 05.",
+   "zones": [
+    {
+     "id": "2",
+     "cue": "02",
+     "name": "Bangkok en de provincies er direct omheen",
+     "provinces": [
+      "TH-10",
+      "TH-11",
+      "TH-12",
+      "TH-13"
+     ]
+    },
+    {
+     "id": "3",
+     "cue": "03",
+     "name": "Midden-, West- en Oost-Thailand",
+     "labelAt": [101.7, 13.5],
+     "provinces": [
+      "TH-70",
+      "TH-76",
+      "TH-77",
+      "TH-71",
+      "TH-73",
+      "TH-74",
+      "TH-75",
+      "TH-15",
+      "TH-14",
+      "TH-72",
+      "TH-16",
+      "TH-19",
+      "TH-17",
+      "TH-26",
+      "TH-25",
+      "TH-27",
+      "TH-24",
+      "TH-20",
+      "TH-21",
+      "TH-22",
+      "TH-23"
+     ]
+    },
+    {
+     "id": "4",
+     "cue": "04",
+     "name": "Het noordoosten (Isan)",
+     "provinces": [
+      "TH-38",
+      "TH-42",
+      "TH-49",
+      "TH-48",
+      "TH-39",
+      "TH-43",
+      "TH-47",
+      "TH-41",
+      "TH-46",
+      "TH-40",
+      "TH-44",
+      "TH-45",
+      "TH-31",
+      "TH-36",
+      "TH-30",
+      "TH-32",
+      "TH-37",
+      "TH-33",
+      "TH-34",
+      "TH-35"
+     ]
+    },
+    {
+     "id": "5",
+     "cue": "05",
+     "name": "Het noorden",
+     "provinces": [
+      "TH-50",
+      "TH-57",
+      "TH-51",
+      "TH-58",
+      "TH-52",
+      "TH-55",
+      "TH-56",
+      "TH-54",
+      "TH-62",
+      "TH-65",
+      "TH-64",
+      "TH-63",
+      "TH-53",
+      "TH-18",
+      "TH-60",
+      "TH-67",
+      "TH-66",
+      "TH-61"
+     ]
+    },
+    {
+     "id": "7",
+     "cue": "07",
+     "name": "Het zuiden",
+     "provinces": [
+      "TH-96",
+      "TH-94",
+      "TH-95",
+      "TH-93",
+      "TH-91",
+      "TH-90",
+      "TH-81",
+      "TH-80",
+      "TH-92",
+      "TH-82",
+      "TH-83",
+      "TH-86",
+      "TH-85",
+      "TH-84"
+     ]
+    }
+   ]
+  }
+ ]
+}

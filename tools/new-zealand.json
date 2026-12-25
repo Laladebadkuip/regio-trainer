@@ -1,0 +1,1352 @@
+{
+ "id": "new-zealand",
+ "name": "Nieuw-Zeeland",
+ "iso": "NZL",
+ "idField": "iso_3166_2",
+ "neighbours": [],
+ "bounds": [
+  165,
+  -47.5,
+  179.5,
+  -34.3
+ ],
+ "detail": 0.003,
+ "tips": [
+  "Telefoonnummers hebben 7 cijfers met een netnummer van 2 cijfers ervoor.",
+  "Nummers die met 02 beginnen zijn mobiel en zeggen niets over de regio.",
+  "Hoge heggen en bomenrijen horen vooral bij Canterbury. Nog hogere heggen zie je veel bij Tauranga.",
+  "Canterbury is heel vlak, met vaak bergen in de verte in het westen.",
+  "Vlakkere delen van Southland en Otago: koud klimaat, glooiende alpiene heuvels en vaak lage begroeiing.",
+  "Zuidelijke Alpen: hoe zuidelijker, hoe minder begroeiing op de bergen."
+ ],
+ "metas": [
+  {
+   "id": "netnummers",
+   "name": "Netnummers",
+   "ask": "Waar is het netnummer",
+   "note": "Het netnummer staat voor het nummer van 7 cijfers, bijvoorbeeld (09) of (03).",
+   "zones": [
+    {
+     "id": "3",
+     "cue": "03",
+     "provinces": [
+      "NZ-STL-alp",
+      "NZ-STL-xalp-zd",
+      "NZ-STL-xalp-xzd",
+      "NZ-MBH-alp",
+      "NZ-MBH-xalp",
+      "NZ-NSN",
+      "NZ-TAS-alp",
+      "NZ-TAS-xalp",
+      "NZ-WTC-alp",
+      "NZ-WTC-xalp",
+      "NZ-OTA-alp",
+      "NZ-OTA-xalp-zd",
+      "NZ-OTA-xalp-xzd",
+      "NZ-CAN-alp",
+      "NZ-CAN-xalp-zd",
+      "NZ-CAN-xalp-xzd"
+     ],
+     "name": "Het Zuidereiland"
+    },
+    {
+     "id": "4",
+     "cue": "04",
+     "provinces": [
+      "NZ-WGN-stad"
+     ],
+     "name": "Wellington, de Hutt Valley en de Kapiti-kust"
+    },
+    {
+     "id": "6",
+     "cue": "06",
+     "provinces": [
+      "NZ-WGN-xstad",
+      "NZ-MWT-xboven-f4",
+      "NZ-MWT-xboven-xf4",
+      "NZ-TKI",
+      "NZ-GIS",
+      "NZ-HKB-f2",
+      "NZ-HKB-xf2-f4",
+      "NZ-HKB-xf2-xf4"
+     ],
+     "name": "Taranaki, Manawatu-Whanganui, Hawke's Bay, Gisborne en de Wairarapa"
+    },
+    {
+     "id": "7",
+     "cue": "07",
+     "provinces": [
+      "NZ-WKO-f2",
+      "NZ-WKO-xf2-f4",
+      "NZ-WKO-xf2-xf4",
+      "NZ-MWT-boven-f4",
+      "NZ-MWT-boven-xf4",
+      "NZ-BOP-f2",
+      "NZ-BOP-xf2"
+     ],
+     "name": "Waikato, Bay of Plenty, Taupo en Taumarunui"
+    },
+    {
+     "id": "9",
+     "cue": "09",
+     "provinces": [
+      "NZ-AUK",
+      "NZ-NTL"
+     ],
+     "name": "Auckland en Northland"
+    }
+   ]
+  },
+  {
+   "id": "fonterra",
+   "name": "Fonterra-borden",
+   "ask": "Waar begint het bordnummer met een",
+   "note": "Het gaat om het eerste cijfer van het nummer op het blauwe Fonterra-bord.",
+   "zones": [
+    {
+     "id": "1",
+     "cue": "1",
+     "provinces": [
+      "NZ-AUK",
+      "NZ-NTL"
+     ]
+    },
+    {
+     "id": "2",
+     "cue": "2",
+     "provinces": [
+      "NZ-WKO-f2",
+      "NZ-BOP-f2",
+      "NZ-GIS",
+      "NZ-HKB-f2"
+     ]
+    },
+    {
+     "id": "3",
+     "cue": "3",
+     "provinces": [
+      "NZ-STL-alp",
+      "NZ-STL-xalp-zd",
+      "NZ-STL-xalp-xzd",
+      "NZ-MBH-alp",
+      "NZ-MBH-xalp",
+      "NZ-NSN",
+      "NZ-TAS-alp",
+      "NZ-TAS-xalp",
+      "NZ-WTC-alp",
+      "NZ-WTC-xalp",
+      "NZ-OTA-alp",
+      "NZ-OTA-xalp-zd",
+      "NZ-OTA-xalp-xzd",
+      "NZ-CAN-alp",
+      "NZ-CAN-xalp-zd",
+      "NZ-CAN-xalp-xzd"
+     ]
+    },
+    {
+     "id": "4",
+     "cue": "4",
+     "provinces": [
+      "NZ-WKO-xf2-f4",
+      "NZ-WGN-stad",
+      "NZ-WGN-xstad",
+      "NZ-MWT-boven-f4",
+      "NZ-MWT-xboven-f4",
+      "NZ-TKI",
+      "NZ-HKB-xf2-f4"
+     ]
+    },
+    {
+     "id": "7",
+     "cue": "7",
+     "provinces": [
+      "NZ-WKO-xf2-xf4",
+      "NZ-MWT-boven-xf4",
+      "NZ-MWT-xboven-xf4",
+      "NZ-BOP-xf2",
+      "NZ-HKB-xf2-xf4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "landschap",
+   "name": "Landschap",
+   "ask": "Waar zie je dit?",
+   "zones": [
+    {
+     "id": "zuid",
+     "name": "Southland en Otago",
+     "provinces": [
+      "NZ-STL-xalp-zd",
+      "NZ-OTA-xalp-zd",
+      "NZ-CAN-xalp-zd"
+     ]
+    },
+    {
+     "id": "alpen",
+     "name": "Zuidelijke Alpen",
+     "provinces": [
+      "NZ-STL-alp",
+      "NZ-MBH-alp",
+      "NZ-TAS-alp",
+      "NZ-WTC-alp",
+      "NZ-OTA-alp"
+     ],
+     "labelAt": [
+      168.9,
+      -44.4
+     ]
+    },
+    {
+     "id": "alpen-canterbury",
+     "name": "Alpen in Canterbury",
+     "provinces": [
+      "NZ-CAN-alp"
+     ]
+    },
+    {
+     "id": "canterbury",
+     "name": "Canterbury-vlakte",
+     "provinces": [
+      "NZ-CAN-xalp-xzd"
+     ]
+    },
+    {
+     "id": "rest-zuid",
+     "name": "Rest van het Zuidereiland",
+     "provinces": [
+      "NZ-STL-xalp-xzd",
+      "NZ-MBH-xalp",
+      "NZ-NSN",
+      "NZ-TAS-xalp",
+      "NZ-WTC-xalp",
+      "NZ-OTA-xalp-xzd"
+     ]
+    },
+    {
+     "id": "noord",
+     "name": "Noordereiland",
+     "provinces": [
+      "NZ-AUK",
+      "NZ-WKO-f2",
+      "NZ-WKO-xf2-f4",
+      "NZ-WKO-xf2-xf4",
+      "NZ-WGN-stad",
+      "NZ-WGN-xstad",
+      "NZ-MWT-boven-f4",
+      "NZ-MWT-boven-xf4",
+      "NZ-MWT-xboven-f4",
+      "NZ-MWT-xboven-xf4",
+      "NZ-TKI",
+      "NZ-NTL",
+      "NZ-BOP-f2",
+      "NZ-BOP-xf2",
+      "NZ-GIS",
+      "NZ-HKB-f2",
+      "NZ-HKB-xf2-f4",
+      "NZ-HKB-xf2-xf4"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "heuvels",
+     "name": "Glooiende alpiene heuvels van Southland en Otago",
+     "zones": [
+      "zuid"
+     ],
+     "images": [
+      "new-zealand-heuvels.jpg"
+     ]
+    },
+    {
+     "id": "alpen",
+     "name": "Zuidelijke Alpen",
+     "zones": [
+      "alpen",
+      "alpen-canterbury"
+     ],
+     "images": [
+      "new-zealand-alpen.jpg"
+     ]
+    },
+    {
+     "id": "heggen",
+     "name": "Hoge heggen van Canterbury",
+     "zones": [
+      "canterbury",
+      "alpen-canterbury"
+     ],
+     "images": [
+      "new-zealand-heggen.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "province": "NZ-WGN",
+   "into": [
+    "NZ-WGN-stad",
+    "NZ-WGN-xstad"
+   ],
+   "polygon": [
+    [
+     174.4,
+     -41.7
+    ],
+    [
+     175.02,
+     -41.7
+    ],
+    [
+     175.4,
+     -40.98
+    ],
+    [
+     175.2,
+     -40.85
+    ],
+    [
+     174.4,
+     -40.85
+    ]
+   ]
+  },
+  {
+   "province": "NZ-MWT",
+   "into": [
+    "NZ-MWT-boven",
+    "NZ-MWT-xboven"
+   ],
+   "polygon": [
+    [
+     174.5,
+     -38.3
+    ],
+    [
+     175.65,
+     -38.3
+    ],
+    [
+     175.65,
+     -39.1
+    ],
+    [
+     174.5,
+     -39.1
+    ]
+   ]
+  },
+  {
+   "province": "NZ-WKO",
+   "into": [
+    "NZ-WKO-f2",
+    "NZ-WKO-xf2"
+   ],
+   "polygon": [
+    [
+     175.79,
+     -37.32
+    ],
+    [
+     175.96,
+     -37.73
+    ],
+    [
+     176.45,
+     -37.87
+    ],
+    [
+     176.81,
+     -38.07
+    ],
+    [
+     176.91,
+     -38.41
+    ],
+    [
+     176.86,
+     -38.59
+    ],
+    [
+     176.53,
+     -38.82
+    ],
+    [
+     176.2,
+     -39
+    ],
+    [
+     176.15,
+     -39.3
+    ],
+    [
+     176.2,
+     -39.54
+    ],
+    [
+     176.61,
+     -39.55
+    ],
+    [
+     176.98,
+     -39.44
+    ],
+    [
+     179.08,
+     -39.3
+    ],
+    [
+     179.08,
+     -37.32
+    ]
+   ]
+  },
+  {
+   "province": "NZ-BOP",
+   "into": [
+    "NZ-BOP-f2",
+    "NZ-BOP-xf2"
+   ],
+   "polygon": [
+    [
+     175.79,
+     -37.32
+    ],
+    [
+     175.96,
+     -37.73
+    ],
+    [
+     176.45,
+     -37.87
+    ],
+    [
+     176.81,
+     -38.07
+    ],
+    [
+     176.91,
+     -38.41
+    ],
+    [
+     176.86,
+     -38.59
+    ],
+    [
+     176.53,
+     -38.82
+    ],
+    [
+     176.2,
+     -39
+    ],
+    [
+     176.15,
+     -39.3
+    ],
+    [
+     176.2,
+     -39.54
+    ],
+    [
+     176.61,
+     -39.55
+    ],
+    [
+     176.98,
+     -39.44
+    ],
+    [
+     179.08,
+     -39.3
+    ],
+    [
+     179.08,
+     -37.32
+    ]
+   ]
+  },
+  {
+   "province": "NZ-HKB",
+   "into": [
+    "NZ-HKB-f2",
+    "NZ-HKB-xf2"
+   ],
+   "polygon": [
+    [
+     175.79,
+     -37.32
+    ],
+    [
+     175.96,
+     -37.73
+    ],
+    [
+     176.45,
+     -37.87
+    ],
+    [
+     176.81,
+     -38.07
+    ],
+    [
+     176.91,
+     -38.41
+    ],
+    [
+     176.86,
+     -38.59
+    ],
+    [
+     176.53,
+     -38.82
+    ],
+    [
+     176.2,
+     -39
+    ],
+    [
+     176.15,
+     -39.3
+    ],
+    [
+     176.2,
+     -39.54
+    ],
+    [
+     176.61,
+     -39.55
+    ],
+    [
+     176.98,
+     -39.44
+    ],
+    [
+     179.08,
+     -39.3
+    ],
+    [
+     179.08,
+     -37.32
+    ]
+   ]
+  },
+  {
+   "province": "NZ-WKO-xf2",
+   "into": [
+    "NZ-WKO-xf2-f4",
+    "NZ-WKO-xf2-xf4"
+   ],
+   "polygon": [
+    [
+     173.32,
+     -38.3
+    ],
+    [
+     174.67,
+     -38.32
+    ],
+    [
+     174.97,
+     -38.69
+    ],
+    [
+     175.17,
+     -38.96
+    ],
+    [
+     175.55,
+     -39.24
+    ],
+    [
+     175.87,
+     -39.4
+    ],
+    [
+     176.2,
+     -39.54
+    ],
+    [
+     176.61,
+     -39.55
+    ],
+    [
+     176.98,
+     -39.44
+    ],
+    [
+     179.08,
+     -39.3
+    ],
+    [
+     179.08,
+     -43
+    ],
+    [
+     173.32,
+     -43
+    ]
+   ]
+  },
+  {
+   "province": "NZ-MWT-boven",
+   "into": [
+    "NZ-MWT-boven-f4",
+    "NZ-MWT-boven-xf4"
+   ],
+   "polygon": [
+    [
+     173.32,
+     -38.3
+    ],
+    [
+     174.67,
+     -38.32
+    ],
+    [
+     174.97,
+     -38.69
+    ],
+    [
+     175.17,
+     -38.96
+    ],
+    [
+     175.55,
+     -39.24
+    ],
+    [
+     175.87,
+     -39.4
+    ],
+    [
+     176.2,
+     -39.54
+    ],
+    [
+     176.61,
+     -39.55
+    ],
+    [
+     176.98,
+     -39.44
+    ],
+    [
+     179.08,
+     -39.3
+    ],
+    [
+     179.08,
+     -43
+    ],
+    [
+     173.32,
+     -43
+    ]
+   ]
+  },
+  {
+   "province": "NZ-MWT-xboven",
+   "into": [
+    "NZ-MWT-xboven-f4",
+    "NZ-MWT-xboven-xf4"
+   ],
+   "polygon": [
+    [
+     173.32,
+     -38.3
+    ],
+    [
+     174.67,
+     -38.32
+    ],
+    [
+     174.97,
+     -38.69
+    ],
+    [
+     175.17,
+     -38.96
+    ],
+    [
+     175.55,
+     -39.24
+    ],
+    [
+     175.87,
+     -39.4
+    ],
+    [
+     176.2,
+     -39.54
+    ],
+    [
+     176.61,
+     -39.55
+    ],
+    [
+     176.98,
+     -39.44
+    ],
+    [
+     179.08,
+     -39.3
+    ],
+    [
+     179.08,
+     -43
+    ],
+    [
+     173.32,
+     -43
+    ]
+   ]
+  },
+  {
+   "province": "NZ-HKB-xf2",
+   "into": [
+    "NZ-HKB-xf2-f4",
+    "NZ-HKB-xf2-xf4"
+   ],
+   "polygon": [
+    [
+     173.32,
+     -38.3
+    ],
+    [
+     174.67,
+     -38.32
+    ],
+    [
+     174.97,
+     -38.69
+    ],
+    [
+     175.17,
+     -38.96
+    ],
+    [
+     175.55,
+     -39.24
+    ],
+    [
+     175.87,
+     -39.4
+    ],
+    [
+     176.2,
+     -39.54
+    ],
+    [
+     176.61,
+     -39.55
+    ],
+    [
+     176.98,
+     -39.44
+    ],
+    [
+     179.08,
+     -39.3
+    ],
+    [
+     179.08,
+     -43
+    ],
+    [
+     173.32,
+     -43
+    ]
+   ]
+  },
+  {
+   "province": "NZ-STL",
+   "into": [
+    "NZ-STL-alp",
+    "NZ-STL-xalp"
+   ],
+   "polygon": [
+    [
+     172.9,
+     -41.84
+    ],
+    [
+     172.71,
+     -42.39
+    ],
+    [
+     171.67,
+     -43.23
+    ],
+    [
+     170.71,
+     -43.97
+    ],
+    [
+     169.94,
+     -44.68
+    ],
+    [
+     168.98,
+     -45.35
+    ],
+    [
+     167.63,
+     -45.74
+    ],
+    [
+     167.13,
+     -45.65
+    ],
+    [
+     167.36,
+     -45.1
+    ],
+    [
+     167.98,
+     -44.68
+    ],
+    [
+     168.9,
+     -44.29
+    ],
+    [
+     169.67,
+     -43.65
+    ],
+    [
+     170.63,
+     -43
+    ],
+    [
+     171.4,
+     -42.45
+    ],
+    [
+     172.25,
+     -41.94
+    ]
+   ]
+  },
+  {
+   "province": "NZ-MBH",
+   "into": [
+    "NZ-MBH-alp",
+    "NZ-MBH-xalp"
+   ],
+   "polygon": [
+    [
+     172.9,
+     -41.84
+    ],
+    [
+     172.71,
+     -42.39
+    ],
+    [
+     171.67,
+     -43.23
+    ],
+    [
+     170.71,
+     -43.97
+    ],
+    [
+     169.94,
+     -44.68
+    ],
+    [
+     168.98,
+     -45.35
+    ],
+    [
+     167.63,
+     -45.74
+    ],
+    [
+     167.13,
+     -45.65
+    ],
+    [
+     167.36,
+     -45.1
+    ],
+    [
+     167.98,
+     -44.68
+    ],
+    [
+     168.9,
+     -44.29
+    ],
+    [
+     169.67,
+     -43.65
+    ],
+    [
+     170.63,
+     -43
+    ],
+    [
+     171.4,
+     -42.45
+    ],
+    [
+     172.25,
+     -41.94
+    ]
+   ]
+  },
+  {
+   "province": "NZ-TAS",
+   "into": [
+    "NZ-TAS-alp",
+    "NZ-TAS-xalp"
+   ],
+   "polygon": [
+    [
+     172.9,
+     -41.84
+    ],
+    [
+     172.71,
+     -42.39
+    ],
+    [
+     171.67,
+     -43.23
+    ],
+    [
+     170.71,
+     -43.97
+    ],
+    [
+     169.94,
+     -44.68
+    ],
+    [
+     168.98,
+     -45.35
+    ],
+    [
+     167.63,
+     -45.74
+    ],
+    [
+     167.13,
+     -45.65
+    ],
+    [
+     167.36,
+     -45.1
+    ],
+    [
+     167.98,
+     -44.68
+    ],
+    [
+     168.9,
+     -44.29
+    ],
+    [
+     169.67,
+     -43.65
+    ],
+    [
+     170.63,
+     -43
+    ],
+    [
+     171.4,
+     -42.45
+    ],
+    [
+     172.25,
+     -41.94
+    ]
+   ]
+  },
+  {
+   "province": "NZ-WTC",
+   "into": [
+    "NZ-WTC-alp",
+    "NZ-WTC-xalp"
+   ],
+   "polygon": [
+    [
+     172.9,
+     -41.84
+    ],
+    [
+     172.71,
+     -42.39
+    ],
+    [
+     171.67,
+     -43.23
+    ],
+    [
+     170.71,
+     -43.97
+    ],
+    [
+     169.94,
+     -44.68
+    ],
+    [
+     168.98,
+     -45.35
+    ],
+    [
+     167.63,
+     -45.74
+    ],
+    [
+     167.13,
+     -45.65
+    ],
+    [
+     167.36,
+     -45.1
+    ],
+    [
+     167.98,
+     -44.68
+    ],
+    [
+     168.9,
+     -44.29
+    ],
+    [
+     169.67,
+     -43.65
+    ],
+    [
+     170.63,
+     -43
+    ],
+    [
+     171.4,
+     -42.45
+    ],
+    [
+     172.25,
+     -41.94
+    ]
+   ]
+  },
+  {
+   "province": "NZ-OTA",
+   "into": [
+    "NZ-OTA-alp",
+    "NZ-OTA-xalp"
+   ],
+   "polygon": [
+    [
+     172.9,
+     -41.84
+    ],
+    [
+     172.71,
+     -42.39
+    ],
+    [
+     171.67,
+     -43.23
+    ],
+    [
+     170.71,
+     -43.97
+    ],
+    [
+     169.94,
+     -44.68
+    ],
+    [
+     168.98,
+     -45.35
+    ],
+    [
+     167.63,
+     -45.74
+    ],
+    [
+     167.13,
+     -45.65
+    ],
+    [
+     167.36,
+     -45.1
+    ],
+    [
+     167.98,
+     -44.68
+    ],
+    [
+     168.9,
+     -44.29
+    ],
+    [
+     169.67,
+     -43.65
+    ],
+    [
+     170.63,
+     -43
+    ],
+    [
+     171.4,
+     -42.45
+    ],
+    [
+     172.25,
+     -41.94
+    ]
+   ]
+  },
+  {
+   "province": "NZ-CAN",
+   "into": [
+    "NZ-CAN-alp",
+    "NZ-CAN-xalp"
+   ],
+   "polygon": [
+    [
+     172.9,
+     -41.84
+    ],
+    [
+     172.71,
+     -42.39
+    ],
+    [
+     171.67,
+     -43.23
+    ],
+    [
+     170.71,
+     -43.97
+    ],
+    [
+     169.94,
+     -44.68
+    ],
+    [
+     168.98,
+     -45.35
+    ],
+    [
+     167.63,
+     -45.74
+    ],
+    [
+     167.13,
+     -45.65
+    ],
+    [
+     167.36,
+     -45.1
+    ],
+    [
+     167.98,
+     -44.68
+    ],
+    [
+     168.9,
+     -44.29
+    ],
+    [
+     169.67,
+     -43.65
+    ],
+    [
+     170.63,
+     -43
+    ],
+    [
+     171.4,
+     -42.45
+    ],
+    [
+     172.25,
+     -41.94
+    ]
+   ]
+  },
+  {
+   "province": "NZ-STL-xalp",
+   "into": [
+    "NZ-STL-xalp-zd",
+    "NZ-STL-xalp-xzd"
+   ],
+   "polygon": [
+    [
+     167.4,
+     -45.42
+    ],
+    [
+     167.98,
+     -45.35
+    ],
+    [
+     168.82,
+     -45.32
+    ],
+    [
+     169.21,
+     -45.03
+    ],
+    [
+     169.98,
+     -44.9
+    ],
+    [
+     170.48,
+     -45
+    ],
+    [
+     171.05,
+     -44.87
+    ],
+    [
+     171.52,
+     -45.35
+    ],
+    [
+     170.75,
+     -46.42
+    ],
+    [
+     169.71,
+     -46.77
+    ],
+    [
+     168.36,
+     -46.74
+    ],
+    [
+     167.4,
+     -46.26
+    ]
+   ]
+  },
+  {
+   "province": "NZ-OTA-xalp",
+   "into": [
+    "NZ-OTA-xalp-zd",
+    "NZ-OTA-xalp-xzd"
+   ],
+   "polygon": [
+    [
+     167.4,
+     -45.42
+    ],
+    [
+     167.98,
+     -45.35
+    ],
+    [
+     168.82,
+     -45.32
+    ],
+    [
+     169.21,
+     -45.03
+    ],
+    [
+     169.98,
+     -44.9
+    ],
+    [
+     170.48,
+     -45
+    ],
+    [
+     171.05,
+     -44.87
+    ],
+    [
+     171.52,
+     -45.35
+    ],
+    [
+     170.75,
+     -46.42
+    ],
+    [
+     169.71,
+     -46.77
+    ],
+    [
+     168.36,
+     -46.74
+    ],
+    [
+     167.4,
+     -46.26
+    ]
+   ]
+  },
+  {
+   "province": "NZ-CAN-xalp",
+   "into": [
+    "NZ-CAN-xalp-zd",
+    "NZ-CAN-xalp-xzd"
+   ],
+   "polygon": [
+    [
+     167.4,
+     -45.42
+    ],
+    [
+     167.98,
+     -45.35
+    ],
+    [
+     168.82,
+     -45.32
+    ],
+    [
+     169.21,
+     -45.03
+    ],
+    [
+     169.98,
+     -44.9
+    ],
+    [
+     170.48,
+     -45
+    ],
+    [
+     171.05,
+     -44.87
+    ],
+    [
+     171.52,
+     -45.35
+    ],
+    [
+     170.75,
+     -46.42
+    ],
+    [
+     169.71,
+     -46.77
+    ],
+    [
+     168.36,
+     -46.74
+    ],
+    [
+     167.4,
+     -46.26
+    ]
+   ]
+  }
+ ]
+}

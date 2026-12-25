@@ -1,0 +1,181 @@
+{
+ "id": "vietnam",
+ "name": "Vietnam",
+ "iso": "VNM",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "CHN",
+  "LAO",
+  "KHM",
+  "THA",
+  "MMR",
+  "TWN",
+  "PHL",
+  "MYS",
+  "BRN"
+ ],
+ "bounds": [
+  99,
+  7.5,
+  113,
+  24.5
+ ],
+ "detail": 0.005,
+ "tips": [
+  "Netnummers beginnen altijd met een 2. Daarna volgen nog een of twee cijfers.",
+  "De nummers lopen grofweg van noord naar zuid op.",
+  "Alleen de eerste twee cijfers tellen: 20 tot en met 29."
+ ],
+ "metas": [
+  {
+   "id": "area",
+   "name": "Netnummers, eerste twee cijfers",
+   "ask": "Waar begint het netnummer met",
+   "note": "Op borden staat vaak een 0 voor het netnummer. Sla die over: bij 0236 kies je 23.",
+   "labelSize": 40,
+   "zones": [
+    {
+     "id": "20",
+     "cue": "20",
+     "name": "Het noordoosten, met Quảng Ninh en Thái Nguyên",
+     "provinces": [
+      "VN-13",
+      "VN-54",
+      "VN-09",
+      "VN-04",
+      "VN-07",
+      "VN-69",
+      "VN-53"
+     ]
+    },
+    {
+     "id": "21",
+     "cue": "21",
+     "name": "Het noordwesten, van Hà Giang tot Hòa Bình",
+     "provinces": [
+      "VN-68",
+      "VN-70",
+      "VN-05",
+      "VN-01",
+      "VN-02",
+      "VN-71",
+      "VN-06",
+      "VN-14",
+      "VN-03"
+     ]
+    },
+    {
+     "id": "22",
+     "cue": "22",
+     "name": "De delta van de Rode Rivier, met Hải Phòng",
+     "provinces": [
+      "VN-61",
+      "VN-66",
+      "VN-56",
+      "VN-HP",
+      "VN-63",
+      "VN-20",
+      "VN-67",
+      "VN-18"
+     ]
+    },
+    {
+     "id": "23",
+     "cue": "23",
+     "name": "Het noorden van Midden-Vietnam, van Thanh Hóa tot Quảng Nam, met Đà Nẵng",
+     "provinces": [
+      "VN-24",
+      "VN-25",
+      "VN-26",
+      "VN-27",
+      "VN-DN",
+      "VN-21",
+      "VN-22",
+      "VN-23"
+     ]
+    },
+    {
+     "id": "24",
+     "cue": "24",
+     "name": "Hanoi",
+     "provinces": [
+      "VN-HN"
+     ]
+    },
+    {
+     "id": "25",
+     "cue": "25",
+     "name": "De zuidoostkust, van Quảng Ngãi tot Đồng Nai",
+     "provinces": [
+      "VN-39",
+      "VN-40",
+      "VN-43",
+      "VN-29",
+      "VN-31",
+      "VN-32",
+      "VN-34",
+      "VN-36"
+     ],
+     "labelAt": [
+      108.9,
+      13.6
+     ]
+    },
+    {
+     "id": "26",
+     "cue": "26",
+     "name": "De Centrale Hooglanden",
+     "provinces": [
+      "VN-28",
+      "VN-72",
+      "VN-33",
+      "VN-35",
+      "VN-30"
+     ]
+    },
+    {
+     "id": "27",
+     "cue": "27",
+     "name": "Rond Ho Chi Minhstad en het noorden van de Mekongdelta",
+     "provinces": [
+      "VN-49",
+      "VN-58",
+      "VN-41",
+      "VN-46",
+      "VN-57",
+      "VN-50",
+      "VN-37",
+      "VN-45"
+     ],
+     "labelAt": [
+      106.9,
+      11.7
+     ]
+    },
+    {
+     "id": "28",
+     "cue": "28",
+     "name": "Ho Chi Minhstad",
+     "provinces": [
+      "VN-SG"
+     ]
+    },
+    {
+     "id": "29",
+     "cue": "29",
+     "name": "Het zuiden van de Mekongdelta, met Cần Thơ",
+     "provinces": [
+      "VN-59",
+      "VN-55",
+      "VN-CT",
+      "VN-73",
+      "VN-51",
+      "VN-44",
+      "VN-47",
+      "VN-52"
+     ]
+    }
+   ]
+  }
+ ]
+}

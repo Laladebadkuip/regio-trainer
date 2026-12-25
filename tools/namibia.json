@@ -1,0 +1,1029 @@
+{
+ "id": "namibia",
+ "name": "Namibië",
+ "iso": "NAM",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "AGO",
+  "ZMB",
+  "ZWE",
+  "BWA",
+  "ZAF"
+ ],
+ "bounds": [
+  5,
+  -37,
+  35,
+  -8
+ ],
+ "detail": 0.008,
+ "splits": [
+  {
+   "province": "NA-KU",
+   "into": [
+    "NA-KU.a65",
+    "NA-KU.nota65"
+   ],
+   "polygon": [
+    [
+     10,
+     -19.4
+    ],
+    [
+     15,
+     -19.4
+    ],
+    [
+     16,
+     -18.9
+    ],
+    [
+     26,
+     -18.9
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-ON",
+   "into": [
+    "NA-ON.a65",
+    "NA-ON.nota65"
+   ],
+   "polygon": [
+    [
+     10,
+     -19.4
+    ],
+    [
+     15,
+     -19.4
+    ],
+    [
+     16,
+     -18.9
+    ],
+    [
+     26,
+     -18.9
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-OT",
+   "into": [
+    "NA-OT.a65",
+    "NA-OT.nota65"
+   ],
+   "polygon": [
+    [
+     10,
+     -19.4
+    ],
+    [
+     15,
+     -19.4
+    ],
+    [
+     16,
+     -18.9
+    ],
+    [
+     26,
+     -18.9
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-KH",
+   "into": [
+    "NA-KH.wdh",
+    "NA-KH.notwdh"
+   ],
+   "polygon": [
+    [
+     16.75,
+     -22.25
+    ],
+    [
+     17.35,
+     -22.25
+    ],
+    [
+     17.35,
+     -22.85
+    ],
+    [
+     16.75,
+     -22.85
+    ]
+   ]
+  },
+  {
+   "province": "NA-OD",
+   "into": [
+    "NA-OD.oka",
+    "NA-OD.notoka"
+   ],
+   "polygon": [
+    [
+     16.4,
+     -21.5
+    ],
+    [
+     18.3,
+     -21.5
+    ],
+    [
+     18.3,
+     -23
+    ],
+    [
+     16.4,
+     -23
+    ]
+   ]
+  },
+  {
+   "province": "NA-HA",
+   "into": [
+    "NA-HA.reh",
+    "NA-HA.notreh"
+   ],
+   "polygon": [
+    [
+     10,
+     -23.7
+    ],
+    [
+     16.2,
+     -23.75
+    ],
+    [
+     16.6,
+     -23.95
+    ],
+    [
+     26,
+     -23.85
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-KH.notwdh",
+   "into": [
+    "NA-KH.notwdh.reh",
+    "NA-KH.notwdh.notreh"
+   ],
+   "polygon": [
+    [
+     10,
+     -23.7
+    ],
+    [
+     16.2,
+     -23.75
+    ],
+    [
+     16.6,
+     -23.95
+    ],
+    [
+     26,
+     -23.85
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-KA",
+   "into": [
+    "NA-KA.dz",
+    "NA-KA.notdz"
+   ],
+   "polygon": [
+    [
+     10,
+     -24.1
+    ],
+    [
+     17,
+     -24.3
+    ],
+    [
+     17.3,
+     -25.6
+    ],
+    [
+     26,
+     -25.6
+    ],
+    [
+     26,
+     -35
+    ],
+    [
+     10,
+     -35
+    ]
+   ]
+  },
+  {
+   "province": "NA-HA.notreh",
+   "into": [
+    "NA-HA.notreh.dz",
+    "NA-HA.notreh.notdz"
+   ],
+   "polygon": [
+    [
+     10,
+     -24.1
+    ],
+    [
+     17,
+     -24.3
+    ],
+    [
+     17.3,
+     -25.6
+    ],
+    [
+     26,
+     -25.6
+    ],
+    [
+     26,
+     -35
+    ],
+    [
+     10,
+     -35
+    ]
+   ]
+  },
+  {
+   "province": "NA-OD.oka",
+   "into": [
+    "NA-OD.oka.d2",
+    "NA-OD.oka.notd2"
+   ],
+   "polygon": [
+    [
+     10,
+     -22.1
+    ],
+    [
+     16,
+     -22.1
+    ],
+    [
+     17.3,
+     -22.15
+    ],
+    [
+     18,
+     -21.8
+    ],
+    [
+     18.7,
+     -21.15
+    ],
+    [
+     19.5,
+     -21.8
+    ],
+    [
+     26,
+     -21.9
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-OH",
+   "into": [
+    "NA-OH.d2",
+    "NA-OH.notd2"
+   ],
+   "polygon": [
+    [
+     10,
+     -22.1
+    ],
+    [
+     16,
+     -22.1
+    ],
+    [
+     17.3,
+     -22.15
+    ],
+    [
+     18,
+     -21.8
+    ],
+    [
+     18.7,
+     -21.15
+    ],
+    [
+     19.5,
+     -21.8
+    ],
+    [
+     26,
+     -21.9
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-ER",
+   "into": [
+    "NA-ER.d2",
+    "NA-ER.notd2"
+   ],
+   "polygon": [
+    [
+     10,
+     -22.1
+    ],
+    [
+     16,
+     -22.1
+    ],
+    [
+     17.3,
+     -22.15
+    ],
+    [
+     18,
+     -21.8
+    ],
+    [
+     18.7,
+     -21.15
+    ],
+    [
+     19.5,
+     -21.8
+    ],
+    [
+     26,
+     -21.9
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-KH.notwdh.reh",
+   "into": [
+    "NA-KH.notwdh.reh.d2",
+    "NA-KH.notwdh.reh.notd2"
+   ],
+   "polygon": [
+    [
+     10,
+     -22.1
+    ],
+    [
+     16,
+     -22.1
+    ],
+    [
+     17.3,
+     -22.15
+    ],
+    [
+     18,
+     -21.8
+    ],
+    [
+     18.7,
+     -21.15
+    ],
+    [
+     19.5,
+     -21.8
+    ],
+    [
+     26,
+     -21.9
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-KU.nota65",
+   "into": [
+    "NA-KU.nota65.d3",
+    "NA-KU.nota65.notd3"
+   ],
+   "polygon": [
+    [
+     10,
+     -19.55
+    ],
+    [
+     16,
+     -19.55
+    ],
+    [
+     17,
+     -19.15
+    ],
+    [
+     18.2,
+     -18.75
+    ],
+    [
+     19.2,
+     -19.2
+    ],
+    [
+     18.7,
+     -20.4
+    ],
+    [
+     18.7,
+     -21.15
+    ],
+    [
+     19.5,
+     -21.6
+    ],
+    [
+     26,
+     -21.6
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-OD.notoka",
+   "into": [
+    "NA-OD.notoka.d3",
+    "NA-OD.notoka.notd3"
+   ],
+   "polygon": [
+    [
+     10,
+     -19.55
+    ],
+    [
+     16,
+     -19.55
+    ],
+    [
+     17,
+     -19.15
+    ],
+    [
+     18.2,
+     -18.75
+    ],
+    [
+     19.2,
+     -19.2
+    ],
+    [
+     18.7,
+     -20.4
+    ],
+    [
+     18.7,
+     -21.15
+    ],
+    [
+     19.5,
+     -21.6
+    ],
+    [
+     26,
+     -21.6
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-OH.d2",
+   "into": [
+    "NA-OH.d2.d3",
+    "NA-OH.d2.notd3"
+   ],
+   "polygon": [
+    [
+     10,
+     -19.55
+    ],
+    [
+     16,
+     -19.55
+    ],
+    [
+     17,
+     -19.15
+    ],
+    [
+     18.2,
+     -18.75
+    ],
+    [
+     19.2,
+     -19.2
+    ],
+    [
+     18.7,
+     -20.4
+    ],
+    [
+     18.7,
+     -21.15
+    ],
+    [
+     19.5,
+     -21.6
+    ],
+    [
+     26,
+     -21.6
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-OT.a65",
+   "into": [
+    "NA-OT.a65.d3",
+    "NA-OT.a65.notd3"
+   ],
+   "polygon": [
+    [
+     10,
+     -19.55
+    ],
+    [
+     16,
+     -19.55
+    ],
+    [
+     17,
+     -19.15
+    ],
+    [
+     18.2,
+     -18.75
+    ],
+    [
+     19.2,
+     -19.2
+    ],
+    [
+     18.7,
+     -20.4
+    ],
+    [
+     18.7,
+     -21.15
+    ],
+    [
+     19.5,
+     -21.6
+    ],
+    [
+     26,
+     -21.6
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  },
+  {
+   "province": "NA-OT.nota65",
+   "into": [
+    "NA-OT.nota65.d3",
+    "NA-OT.nota65.notd3"
+   ],
+   "polygon": [
+    [
+     10,
+     -19.55
+    ],
+    [
+     16,
+     -19.55
+    ],
+    [
+     17,
+     -19.15
+    ],
+    [
+     18.2,
+     -18.75
+    ],
+    [
+     19.2,
+     -19.2
+    ],
+    [
+     18.7,
+     -20.4
+    ],
+    [
+     18.7,
+     -21.15
+    ],
+    [
+     19.5,
+     -21.6
+    ],
+    [
+     26,
+     -21.6
+    ],
+    [
+     26,
+     -10
+    ],
+    [
+     10,
+     -10
+    ]
+   ]
+  }
+ ],
+ "tips": ["D-wegen: 3 cijfers is het uiterste zuiden. Bij 4 cijfers lopen 1, 2 en 3 op naar het noorden.", "D-wegen: nummers met D3 en 4 cijfers komen ook in losse groepjes verder naar het zuiden voor.", "Netnummers: vooral handig in een stad. De grenzen op de kaart zijn geschat op basis van plaatsnamen."],
+  "metas": [
+  {
+   "id": "netnummers",
+   "name": "Netnummers",
+   "ask": "Waar hoort dit netnummer:",
+   "note": "Het netnummer vooraan een vast telefoonnummer op borden en winkels, 061 tot 067.",
+   "labelSize": 34,
+   "zones": [
+    {
+     "id": "n061",
+     "cue": "061",
+     "name": "Windhoek",
+     "provinces": [
+      "NA-KH.wdh"
+     ]
+    },
+    {
+     "id": "n062",
+     "cue": "062",
+     "name": "Gobabis, Rehoboth en Okahandja",
+     "provinces": [
+      "NA-HA.reh",
+      "NA-OD.oka.d2",
+      "NA-OD.oka.notd2",
+      "NA-OH.d2.d3",
+      "NA-OH.d2.notd3",
+      "NA-OH.notd2",
+      "NA-KH.notwdh.reh.d2",
+      "NA-KH.notwdh.reh.notd2"
+     ]
+    },
+    {
+     "id": "n063",
+     "cue": "063",
+     "name": "Zuiden: Keetmanshoop, Lüderitz, Mariental",
+     "provinces": [
+      "NA-KA.dz",
+      "NA-KA.notdz",
+      "NA-HA.notreh.dz",
+      "NA-HA.notreh.notdz",
+      "NA-KH.notwdh.notreh"
+     ]
+    },
+    {
+     "id": "n064",
+     "cue": "064",
+     "name": "Kust: Swakopmund en Walvis Bay",
+     "provinces": [
+      "NA-ER.d2",
+      "NA-ER.notd2"
+     ]
+    },
+    {
+     "id": "n065",
+     "cue": "065",
+     "name": "Noorden: Oshakati en Ruacana",
+     "provinces": [
+      "NA-KU.a65",
+      "NA-OS",
+      "NA-OW",
+      "NA-ON.a65",
+      "NA-OT.a65.d3",
+      "NA-OT.a65.notd3"
+     ]
+    },
+    {
+     "id": "n066",
+     "cue": "066",
+     "name": "Noordoosten: Rundu en Katima Mulilo",
+     "provinces": [
+      "NA-OK",
+      "NA-CA"
+     ]
+    },
+    {
+     "id": "n067",
+     "cue": "067",
+     "name": "Otjiwarongo, Tsumeb en Etosha",
+     "provinces": [
+      "NA-KU.nota65.d3",
+      "NA-KU.nota65.notd3",
+      "NA-OD.notoka.d3",
+      "NA-OD.notoka.notd3",
+      "NA-ON.nota65",
+      "NA-OT.nota65.d3",
+      "NA-OT.nota65.notd3"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "061",
+     "cue": "061",
+     "name": "Windhoek",
+     "zones": [
+      "n061"
+     ],
+     "also": []
+    },
+    {
+     "id": "062",
+     "cue": "062",
+     "name": "Gobabis, Rehoboth en Okahandja",
+     "zones": [
+      "n062"
+     ],
+     "also": []
+    },
+    {
+     "id": "063",
+     "cue": "063",
+     "name": "Zuiden: Keetmanshoop, Lüderitz, Mariental",
+     "zones": [
+      "n063"
+     ],
+     "also": []
+    },
+    {
+     "id": "064",
+     "cue": "064",
+     "name": "Kust: Swakopmund en Walvis Bay",
+     "zones": [
+      "n064"
+     ],
+     "also": []
+    },
+    {
+     "id": "065",
+     "cue": "065",
+     "name": "Noorden: Oshakati en Ruacana",
+     "zones": [
+      "n065"
+     ],
+     "also": []
+    },
+    {
+     "id": "066",
+     "cue": "066",
+     "name": "Noordoosten: Rundu en Katima Mulilo",
+     "zones": [
+      "n066"
+     ],
+     "also": []
+    },
+    {
+     "id": "067",
+     "cue": "067",
+     "name": "Otjiwarongo, Tsumeb en Etosha",
+     "zones": [
+      "n067"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "dwegen",
+   "name": "D-wegen",
+   "ask": "Waar rijd je op een weg met nummer",
+   "note": "Tel de cijfers en kijk naar het eerste cijfer.",
+   "labelSize": 34,
+   "zones": [
+    {
+     "id": "zuid",
+     "cue": "D###",
+     "name": "Uiterste zuiden (3 cijfers)",
+     "provinces": [
+      "NA-KA.dz",
+      "NA-HA.notreh.dz"
+     ]
+    },
+    {
+     "id": "d1",
+     "cue": "D1###",
+     "name": "Midden (D1###)",
+     "provinces": [
+      "NA-KA.notdz",
+      "NA-HA.reh",
+      "NA-HA.notreh.notdz",
+      "NA-OD.oka.notd2",
+      "NA-OH.notd2",
+      "NA-ER.notd2",
+      "NA-KH.wdh",
+      "NA-KH.notwdh.reh.notd2",
+      "NA-KH.notwdh.notreh"
+     ]
+    },
+    {
+     "id": "d2",
+     "cue": "D2###",
+     "name": "Midden-noorden (D2###)",
+     "provinces": [
+      "NA-KU.nota65.notd3",
+      "NA-OD.oka.d2",
+      "NA-OD.notoka.notd3",
+      "NA-OH.d2.notd3",
+      "NA-ER.d2",
+      "NA-KH.notwdh.reh.d2",
+      "NA-OT.a65.notd3",
+      "NA-OT.nota65.notd3"
+     ]
+    },
+    {
+     "id": "d3",
+     "cue": "D3###",
+     "name": "Uiterste noorden en noordoosten (D3###)",
+     "provinces": [
+      "NA-KU.a65",
+      "NA-KU.nota65.d3",
+      "NA-OS",
+      "NA-OW",
+      "NA-OK",
+      "NA-CA",
+      "NA-OD.notoka.d3",
+      "NA-OH.d2.d3",
+      "NA-ON.a65",
+      "NA-ON.nota65",
+      "NA-OT.a65.d3",
+      "NA-OT.nota65.d3"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "D2nn",
+     "cue": "D2##",
+     "name": "Uiterste zuiden: drie cijfers",
+     "zones": [
+      "zuid"
+     ],
+     "also": []
+    },
+    {
+     "id": "D4nn",
+     "cue": "D4##",
+     "name": "Uiterste zuiden: drie cijfers",
+     "zones": [
+      "zuid"
+     ],
+     "also": []
+    },
+    {
+     "id": "D6nn",
+     "cue": "D6##",
+     "name": "Uiterste zuiden: drie cijfers",
+     "zones": [
+      "zuid"
+     ],
+     "also": []
+    },
+    {
+     "id": "D1nnn",
+     "cue": "D1###",
+     "name": "Midden (D1###)",
+     "zones": [
+      "d1"
+     ],
+     "also": []
+    },
+    {
+     "id": "D2nnn",
+     "cue": "D2###",
+     "name": "Midden-noorden (D2###)",
+     "zones": [
+      "d2"
+     ],
+     "also": []
+    },
+    {
+     "id": "D3nnn",
+     "cue": "D3###",
+     "name": "Uiterste noorden en noordoosten (D3###)",
+     "zones": [
+      "d3"
+     ],
+     "also": []
+    }
+   ]
+  }
+ ]
+}

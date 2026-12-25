@@ -1,0 +1,10 @@
+{"id":"germany","name":"Duitsland","iso":"DEU","idField":"iso_3166_2","neighbours":["DNK","NLD","BEL","LUX","FRA","CHE","LIE","AUT","ITA","SVN","HUN","SVK","CZE","POL","SWE","GBR"],"bounds":[4,45.5,17,57],"detail":0.004,"borders":"nuts3","hideProvinces":true,"bg":{"x":-400,"y":-200,"w":1800,"h":1400},
+"tips": ["Nummers die met 015, 016 of 017 beginnen zijn mobiel en zeggen niets over de regio."], "metas":[{"id":"area-1","name":"Netnummers, eerste cijfer na de 0","ask":"Waar begint het vaste nummer met","note":"Vaste nummers beginnen met 0. Kijk naar het cijfer daarna.","zones":[
+{"id":"2","cue":"02","name":"Düsseldorf, Keulen, het Ruhrgebied, Münster en Koblenz","provinces":["DEA*","DEB11","DEB12","DEB13","DEB17","DEB18","DEB1A","DEB1B","DEB1C"]},
+{"id":"3","cue":"03","name":"Berlijn en het oosten (de oude DDR)","provinces":["DE3*","DE4*","DE8*","DED*","DEE*","DEG*"]},
+{"id":"4","cue":"04","name":"Hamburg, Bremen, Sleeswijk-Holstein en het noorden van Nedersaksen","provinces":["DE5*","DE6*","DEF*","DE922","DE932","DE933","DE935","DE936","DE937","DE939","DE93B","DE941","DE942","DE943","DE945","DE946","DE947","DE948","DE94A","DE94C","DE94D","DE94F","DE94G","DE94H"]},
+{"id":"5","cue":"05","name":"Hannover, Osnabrück, Bielefeld en Kassel","provinces":["DE9*","DEA4*","DE731","DEA37","DE734","DE735","DE736","DE737"]},
+{"id":"6","cue":"06","name":"Frankfurt, Mainz, Saarland, Trier en Mannheim","provinces":["DE7*","DEB*","DEC*","DE125","DE126","DE127","DE128","DE261","DE264"]},
+{"id":"7","cue":"07","name":"Stuttgart en het grootste deel van Baden-Württemberg","provinces":["DE1*","DE279","DEB3E"]},
+{"id":"8","cue":"08","name":"München en het zuiden van Beieren","provinces":["DE21*","DE22*","DE27*"]},
+{"id":"9","cue":"09","name":"Neurenberg en het noorden van Beieren","provinces":["DE23*","DE24*","DE25*","DE26*","DE11B","DE223","DE224","DE226","DE229","DE22B","DE22C","DE277","DE27D"]}]}]}

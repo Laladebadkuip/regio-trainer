@@ -1,0 +1,485 @@
+{
+ "id": "turkey",
+ "name": "Turkije",
+ "iso": "TUR",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "GRC",
+  "BGR",
+  "GEO",
+  "ARM",
+  "AZE",
+  "IRN",
+  "IRQ",
+  "SYR",
+  "LBN",
+  "CYP",
+  "CYN",
+  "CNM",
+  "ESB",
+  "WSB",
+  "ROU",
+  "RUS",
+  "UKR",
+  "MDA",
+  "MKD",
+  "SRB",
+  "ALB",
+  "KOS",
+  "ISR",
+  "PSX",
+  "JOR",
+  "EGY",
+  "SAU"
+ ],
+ "bounds": [
+  14,
+  28,
+  56,
+  48
+ ],
+ "detail": 0.006,
+ "bg": {
+  "x": -400,
+  "y": -200,
+  "w": 1800,
+  "h": 1400
+ },
+ "tips": [
+  "Netnummers: het eerste cijfer loopt van 2 in het westen naar 4 in het oosten.",
+  "Netnummers die met 5 beginnen zijn niet regionaal.",
+  "Daken: pannendaken vind je vooral in de westelijke twee derde van het land.",
+  "Daken: platte daken vooral in het zuidoosten, minder aan de zuidkust. Metalen daken vooral in het oosten.",
+  "Daken: lage piramidevormige daken van plaatmetaal vooral in het verre oosten, rond het Vanmeer.",
+  "Ga bij daken alleen op een soort af als de meeste zichtbare daken zo zijn."
+ ],
+ "metas": [
+  {
+   "id": "area-1",
+   "name": "Netnummers, eerste cijfer",
+   "ask": "Waar begint het netnummer met een",
+   "note": "Kijk naar het netnummer na de 0, bijvoorbeeld (0312). Het eerste cijfer telt.",
+   "zones": [
+    {
+     "id": "2",
+     "cue": "2",
+     "name": "West-Turkije met Istanbul",
+     "provinces": [
+      "TR-03",
+      "TR-07",
+      "TR-09",
+      "TR-10",
+      "TR-11",
+      "TR-15",
+      "TR-16",
+      "TR-17",
+      "TR-20",
+      "TR-22",
+      "TR-26",
+      "TR-32",
+      "TR-34",
+      "TR-35",
+      "TR-39",
+      "TR-41",
+      "TR-43",
+      "TR-45",
+      "TR-48",
+      "TR-54",
+      "TR-59",
+      "TR-64",
+      "TR-77"
+     ]
+    },
+    {
+     "id": "3",
+     "cue": "3",
+     "name": "Midden-Turkije, van de Zwarte Zee tot Gaziantep en Hatay",
+     "provinces": [
+      "TR-01",
+      "TR-05",
+      "TR-06",
+      "TR-14",
+      "TR-18",
+      "TR-19",
+      "TR-27",
+      "TR-31",
+      "TR-33",
+      "TR-37",
+      "TR-38",
+      "TR-40",
+      "TR-42",
+      "TR-46",
+      "TR-50",
+      "TR-51",
+      "TR-55",
+      "TR-57",
+      "TR-58",
+      "TR-60",
+      "TR-66",
+      "TR-67",
+      "TR-68",
+      "TR-70",
+      "TR-71",
+      "TR-74",
+      "TR-78",
+      "TR-79",
+      "TR-80",
+      "TR-81"
+     ]
+    },
+    {
+     "id": "4",
+     "cue": "4",
+     "name": "Oost-Turkije",
+     "provinces": [
+      "TR-02",
+      "TR-04",
+      "TR-08",
+      "TR-12",
+      "TR-13",
+      "TR-21",
+      "TR-23",
+      "TR-24",
+      "TR-25",
+      "TR-28",
+      "TR-29",
+      "TR-30",
+      "TR-36",
+      "TR-44",
+      "TR-47",
+      "TR-49",
+      "TR-52",
+      "TR-53",
+      "TR-56",
+      "TR-61",
+      "TR-62",
+      "TR-63",
+      "TR-65",
+      "TR-69",
+      "TR-72",
+      "TR-73",
+      "TR-75",
+      "TR-76"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daken",
+   "name": "Daken: pannen, plat, piramide",
+   "ask": "Waar zie je dit dak vooral?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "west",
+     "name": "West en midden",
+     "provinces": [
+      "TR-03",
+      "TR-05",
+      "TR-06",
+      "TR-09",
+      "TR-10",
+      "TR-11",
+      "TR-14",
+      "TR-15",
+      "TR-16",
+      "TR-17",
+      "TR-18",
+      "TR-19",
+      "TR-20",
+      "TR-22",
+      "TR-26",
+      "TR-32",
+      "TR-34",
+      "TR-35",
+      "TR-37",
+      "TR-38",
+      "TR-39",
+      "TR-40",
+      "TR-41",
+      "TR-42",
+      "TR-43",
+      "TR-45",
+      "TR-50",
+      "TR-51",
+      "TR-54",
+      "TR-55",
+      "TR-57",
+      "TR-59",
+      "TR-60",
+      "TR-64",
+      "TR-66",
+      "TR-67",
+      "TR-68",
+      "TR-70",
+      "TR-71",
+      "TR-74",
+      "TR-77",
+      "TR-78",
+      "TR-81"
+     ]
+    },
+    {
+     "id": "zuidwestkust",
+     "name": "Zuidwestkust",
+     "provinces": [
+      "TR-48",
+      "TR-07"
+     ]
+    },
+    {
+     "id": "zuidkust",
+     "name": "Mersin en Adana",
+     "provinces": [
+      "TR-33",
+      "TR-01"
+     ]
+    },
+    {
+     "id": "oostrand",
+     "name": "Band ten oosten van het midden",
+     "provinces": [
+      "TR-52",
+      "TR-58",
+      "TR-28",
+      "TR-61",
+      "TR-53",
+      "TR-08",
+      "TR-29",
+      "TR-69",
+      "TR-24",
+      "TR-44",
+      "TR-46"
+     ]
+    },
+    {
+     "id": "zuidoost",
+     "name": "Zuidoosten",
+     "provinces": [
+      "TR-27",
+      "TR-79",
+      "TR-63",
+      "TR-47",
+      "TR-21",
+      "TR-72",
+      "TR-56",
+      "TR-73",
+      "TR-31",
+      "TR-80",
+      "TR-02"
+     ]
+    },
+    {
+     "id": "van",
+     "name": "Rond het Vanmeer",
+     "provinces": [
+      "TR-65",
+      "TR-13"
+     ]
+    },
+    {
+     "id": "vanrand",
+     "name": "Rand rond Van",
+     "provinces": [
+      "TR-04",
+      "TR-49",
+      "TR-30",
+      "TR-76"
+     ]
+    },
+    {
+     "id": "oost",
+     "name": "Oosten",
+     "provinces": [
+      "TR-75",
+      "TR-36",
+      "TR-25",
+      "TR-12",
+      "TR-62",
+      "TR-23"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "pannen",
+     "name": "Dakpannen",
+     "zones": [
+      "west",
+      "zuidwestkust"
+     ],
+     "light": [
+      "oostrand"
+     ],
+     "images": [
+      "turkey-pannen.jpg"
+     ],
+     "also": [
+      "zuidkust"
+     ]
+    },
+    {
+     "id": "plat",
+     "name": "Platte daken",
+     "zones": [
+      "zuidoost"
+     ],
+     "light": [
+      "zuidkust",
+      "zuidwestkust"
+     ],
+     "images": [
+      "turkey-plat.jpg"
+     ]
+    },
+    {
+     "id": "piramide",
+     "name": "Lage piramidedaken van plaatmetaal",
+     "zones": [
+      "van"
+     ],
+     "light": [
+      "vanrand"
+     ],
+     "images": [
+      "turkey-piramide.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "metaal",
+   "name": "Daken: metaal",
+   "ask": "Waar zie je dit dak vooral?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noordoost",
+     "name": "Noordoosten",
+     "provinces": [
+      "TR-75",
+      "TR-36",
+      "TR-08",
+      "TR-53",
+      "TR-61",
+      "TR-28",
+      "TR-29",
+      "TR-69",
+      "TR-25",
+      "TR-24",
+      "TR-04",
+      "TR-76",
+      "TR-65",
+      "TR-30",
+      "TR-49",
+      "TR-12",
+      "TR-13",
+      "TR-62"
+     ]
+    },
+    {
+     "id": "band",
+     "name": "Band rond het noordoosten",
+     "provinces": [
+      "TR-52",
+      "TR-58",
+      "TR-44",
+      "TR-23",
+      "TR-46",
+      "TR-02",
+      "TR-56"
+     ]
+    },
+    {
+     "id": "zuidoost",
+     "name": "Zuidoosten",
+     "provinces": [
+      "TR-27",
+      "TR-79",
+      "TR-63",
+      "TR-47",
+      "TR-21",
+      "TR-72",
+      "TR-73",
+      "TR-31",
+      "TR-80"
+     ]
+    },
+    {
+     "id": "midden",
+     "name": "Midden",
+     "provinces": [
+      "TR-01",
+      "TR-33",
+      "TR-42",
+      "TR-70",
+      "TR-51",
+      "TR-68",
+      "TR-50",
+      "TR-38",
+      "TR-40",
+      "TR-66",
+      "TR-71",
+      "TR-06",
+      "TR-18",
+      "TR-19",
+      "TR-05",
+      "TR-60",
+      "TR-55",
+      "TR-57",
+      "TR-37"
+     ]
+    },
+    {
+     "id": "west",
+     "name": "Westen",
+     "provinces": [
+      "TR-03",
+      "TR-07",
+      "TR-09",
+      "TR-10",
+      "TR-11",
+      "TR-14",
+      "TR-15",
+      "TR-16",
+      "TR-17",
+      "TR-20",
+      "TR-22",
+      "TR-26",
+      "TR-32",
+      "TR-34",
+      "TR-35",
+      "TR-39",
+      "TR-41",
+      "TR-43",
+      "TR-45",
+      "TR-48",
+      "TR-54",
+      "TR-59",
+      "TR-64",
+      "TR-67",
+      "TR-74",
+      "TR-77",
+      "TR-78",
+      "TR-81"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "metaal",
+     "name": "Metalen daken",
+     "zones": [
+      "noordoost"
+     ],
+     "light": [
+      "band"
+     ],
+     "images": [
+      "turkey-metaal.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

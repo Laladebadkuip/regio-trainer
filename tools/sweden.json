@@ -1,0 +1,645 @@
+{
+ "id": "sweden",
+ "name": "Zweden",
+ "iso": "SWE",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "NOR",
+  "FIN",
+  "ALD",
+  "DNK",
+  "DEU",
+  "POL",
+  "LTU",
+  "LVA",
+  "EST",
+  "RUS",
+  "BLR",
+  "UKR",
+  "CZE",
+  "NLD",
+  "BEL",
+  "FRA",
+  "GBR",
+  "IRL"
+ ],
+ "bounds": [
+  -12,
+  48,
+  45,
+  72
+ ],
+ "detail": 0.004,
+ "tips": [
+  "Elke regio heeft minstens één eigen bushaltebord, vaak meerdere.",
+  "Veel regio's hebben ook eigen bushokjes, in plaats van of naast het bord.",
+  "Bushokjes: Värmland en Uppsala hebben allebei een groot rood houten hokje; het dak in Uppsala is steiler.",
+  "Borden: LänsTrafiken met het LT-logo staat in Örebro (blauwgroen) en Södermanland (groen)."
+ ],
+ "metas": [
+  {
+   "id": "bord",
+   "name": "Bushalteborden",
+   "ask": "Waar staat dit bushaltebord?",
+   "note": "",
+   "labelSize": 20,
+   "zones": [
+    {
+     "id": "norrbotten",
+     "name": "Norrbotten",
+     "provinces": [
+      "SE-BD"
+     ]
+    },
+    {
+     "id": "vasterbotten",
+     "name": "Västerbotten",
+     "provinces": [
+      "SE-AC"
+     ]
+    },
+    {
+     "id": "jamtland",
+     "name": "Jämtland",
+     "provinces": [
+      "SE-Z"
+     ]
+    },
+    {
+     "id": "vasternorrland",
+     "name": "Västernorrland",
+     "provinces": [
+      "SE-Y"
+     ]
+    },
+    {
+     "id": "gavleborg",
+     "name": "Gävleborg",
+     "provinces": [
+      "SE-X"
+     ]
+    },
+    {
+     "id": "dalarna",
+     "name": "Dalarna",
+     "provinces": [
+      "SE-W"
+     ]
+    },
+    {
+     "id": "varmland",
+     "name": "Värmland",
+     "provinces": [
+      "SE-S"
+     ]
+    },
+    {
+     "id": "orebro",
+     "name": "Örebro",
+     "provinces": [
+      "SE-T"
+     ]
+    },
+    {
+     "id": "vastmanland",
+     "name": "Västmanland",
+     "provinces": [
+      "SE-U"
+     ]
+    },
+    {
+     "id": "uppsala",
+     "name": "Uppsala",
+     "provinces": [
+      "SE-C"
+     ]
+    },
+    {
+     "id": "stockholm",
+     "name": "Stockholm",
+     "provinces": [
+      "SE-AB"
+     ]
+    },
+    {
+     "id": "sodermanland",
+     "name": "Södermanland",
+     "provinces": [
+      "SE-D"
+     ]
+    },
+    {
+     "id": "ostergotland",
+     "name": "Östergötland",
+     "provinces": [
+      "SE-E"
+     ]
+    },
+    {
+     "id": "vastra-gotaland",
+     "name": "Västra Götaland",
+     "provinces": [
+      "SE-O"
+     ]
+    },
+    {
+     "id": "jonkoping",
+     "name": "Jönköping",
+     "provinces": [
+      "SE-F"
+     ]
+    },
+    {
+     "id": "kronoberg",
+     "name": "Kronoberg",
+     "provinces": [
+      "SE-G"
+     ]
+    },
+    {
+     "id": "kalmar",
+     "name": "Kalmar",
+     "provinces": [
+      "SE-H"
+     ]
+    },
+    {
+     "id": "gotland",
+     "name": "Gotland",
+     "provinces": [
+      "SE-I"
+     ]
+    },
+    {
+     "id": "blekinge",
+     "name": "Blekinge",
+     "provinces": [
+      "SE-K"
+     ]
+    },
+    {
+     "id": "skane",
+     "name": "Skåne",
+     "provinces": [
+      "SE-M"
+     ]
+    },
+    {
+     "id": "halland",
+     "name": "Halland",
+     "provinces": [
+      "SE-N"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "norrbotten",
+     "name": "LTN, blauw-rood logo met bus",
+     "zones": [
+      "norrbotten"
+     ],
+     "images": [
+      "sweden-bord-norrbotten-1.jpg"
+     ]
+    },
+    {
+     "id": "vasterbotten",
+     "name": "Blauw met ronde bovenkant",
+     "zones": [
+      "vasterbotten"
+     ],
+     "images": [
+      "sweden-bord-vasterbotten-1.jpg"
+     ]
+    },
+    {
+     "id": "vasternorrland",
+     "name": "DIN TUR",
+     "zones": [
+      "vasternorrland"
+     ],
+     "images": [
+      "sweden-bord-vasternorrland-1.jpg",
+      "sweden-bord-vasternorrland-2.jpg",
+      "sweden-bord-vasternorrland-3.jpg"
+     ]
+    },
+    {
+     "id": "varmland",
+     "name": "Okergeel en groen",
+     "zones": [
+      "varmland"
+     ],
+     "images": [
+      "sweden-bord-varmland-1.jpg",
+      "sweden-bord-varmland-2.jpg"
+     ]
+    },
+    {
+     "id": "dalarna",
+     "name": "Rood met een paard",
+     "zones": [
+      "dalarna"
+     ],
+     "images": [
+      "sweden-bord-dalarna-1.jpg"
+     ]
+    },
+    {
+     "id": "jamtland",
+     "name": "Rode Z",
+     "zones": [
+      "jamtland"
+     ],
+     "images": [
+      "sweden-bord-jamtland-1.jpg"
+     ]
+    },
+    {
+     "id": "gavleborg",
+     "name": "Xtrafik",
+     "zones": [
+      "gavleborg"
+     ],
+     "images": [
+      "sweden-bord-gavleborg-1.jpg"
+     ]
+    },
+    {
+     "id": "uppsala",
+     "name": "UL",
+     "zones": [
+      "uppsala"
+     ],
+     "images": [
+      "sweden-bord-uppsala-1.jpg",
+      "sweden-bord-uppsala-2.jpg",
+      "sweden-bord-uppsala-3.jpg"
+     ]
+    },
+    {
+     "id": "vastra-gotaland",
+     "name": "Västtrafik",
+     "zones": [
+      "vastra-gotaland"
+     ],
+     "images": [
+      "sweden-bord-vastra-gotaland-1.jpg",
+      "sweden-bord-vastra-gotaland-2.jpg"
+     ]
+    },
+    {
+     "id": "orebro",
+     "name": "LT of blauwgroene LänsTrafiken",
+     "zones": [
+      "orebro"
+     ],
+     "images": [
+      "sweden-bord-orebro-1.jpg",
+      "sweden-bord-orebro-2.jpg"
+     ]
+    },
+    {
+     "id": "vastmanland",
+     "name": "VL",
+     "zones": [
+      "vastmanland"
+     ],
+     "images": [
+      "sweden-bord-vastmanland-1.jpg"
+     ]
+    },
+    {
+     "id": "stockholm",
+     "name": "SL",
+     "zones": [
+      "stockholm"
+     ],
+     "images": [
+      "sweden-bord-stockholm-1.jpg",
+      "sweden-bord-stockholm-2.jpg"
+     ]
+    },
+    {
+     "id": "skane",
+     "name": "Gekleurd met drie witte regels",
+     "zones": [
+      "skane"
+     ],
+     "images": [
+      "sweden-bord-skane-1.jpg",
+      "sweden-bord-skane-2.jpg",
+      "sweden-bord-skane-3.jpg"
+     ]
+    },
+    {
+     "id": "ostergotland",
+     "name": "Rode kop met tabel",
+     "zones": [
+      "ostergotland"
+     ],
+     "images": [
+      "sweden-bord-ostergotland-1.jpg",
+      "sweden-bord-ostergotland-2.jpg",
+      "sweden-bord-ostergotland-3.jpg",
+      "sweden-bord-ostergotland-4.jpg"
+     ]
+    },
+    {
+     "id": "sodermanland",
+     "name": "Groen",
+     "zones": [
+      "sodermanland"
+     ],
+     "images": [
+      "sweden-bord-sodermanland-1.jpg",
+      "sweden-bord-sodermanland-2.jpg"
+     ]
+    },
+    {
+     "id": "gotland",
+     "name": "KollektivTrafiken",
+     "zones": [
+      "gotland"
+     ],
+     "images": [
+      "sweden-bord-gotland-1.jpg"
+     ]
+    },
+    {
+     "id": "kronoberg",
+     "name": "Groen met bus, of geel-blauw gestreept",
+     "zones": [
+      "kronoberg"
+     ],
+     "images": [
+      "sweden-bord-kronoberg-1.jpg",
+      "sweden-bord-kronoberg-2.jpg"
+     ]
+    },
+    {
+     "id": "halland",
+     "name": "H of groen-blauwe zigzag",
+     "zones": [
+      "halland"
+     ],
+     "images": [
+      "sweden-bord-halland-1.jpg",
+      "sweden-bord-halland-2.jpg"
+     ]
+    },
+    {
+     "id": "jonkoping",
+     "name": "Koraalrode kop met stoel-logo",
+     "zones": [
+      "jonkoping"
+     ],
+     "images": [
+      "sweden-bord-jonkoping-1.jpg"
+     ]
+    },
+    {
+     "id": "kalmar",
+     "name": "Geel",
+     "zones": [
+      "kalmar"
+     ],
+     "images": [
+      "sweden-bord-kalmar-1.jpg",
+      "sweden-bord-kalmar-2.jpg"
+     ]
+    },
+    {
+     "id": "blekinge",
+     "name": "Vakjes of cijferbolletjes",
+     "zones": [
+      "blekinge"
+     ],
+     "images": [
+      "sweden-bord-blekinge-1.jpg",
+      "sweden-bord-blekinge-2.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hokje",
+   "name": "Bushokjes",
+   "ask": "Waar staat dit bushokje?",
+   "note": "",
+   "labelSize": 20,
+   "zones": [
+    {
+     "id": "norrbotten",
+     "name": "Norrbotten",
+     "provinces": [
+      "SE-BD"
+     ]
+    },
+    {
+     "id": "vasterbotten",
+     "name": "Västerbotten",
+     "provinces": [
+      "SE-AC"
+     ]
+    },
+    {
+     "id": "jamtland",
+     "name": "Jämtland",
+     "provinces": [
+      "SE-Z"
+     ]
+    },
+    {
+     "id": "vasternorrland",
+     "name": "Västernorrland",
+     "provinces": [
+      "SE-Y"
+     ]
+    },
+    {
+     "id": "gavleborg",
+     "name": "Gävleborg",
+     "provinces": [
+      "SE-X"
+     ]
+    },
+    {
+     "id": "dalarna",
+     "name": "Dalarna",
+     "provinces": [
+      "SE-W"
+     ]
+    },
+    {
+     "id": "varmland",
+     "name": "Värmland",
+     "provinces": [
+      "SE-S"
+     ]
+    },
+    {
+     "id": "orebro",
+     "name": "Örebro",
+     "provinces": [
+      "SE-T"
+     ]
+    },
+    {
+     "id": "vastmanland",
+     "name": "Västmanland",
+     "provinces": [
+      "SE-U"
+     ]
+    },
+    {
+     "id": "uppsala",
+     "name": "Uppsala",
+     "provinces": [
+      "SE-C"
+     ]
+    },
+    {
+     "id": "stockholm",
+     "name": "Stockholm",
+     "provinces": [
+      "SE-AB"
+     ]
+    },
+    {
+     "id": "sodermanland",
+     "name": "Södermanland",
+     "provinces": [
+      "SE-D"
+     ]
+    },
+    {
+     "id": "ostergotland",
+     "name": "Östergötland",
+     "provinces": [
+      "SE-E"
+     ]
+    },
+    {
+     "id": "vastra-gotaland",
+     "name": "Västra Götaland",
+     "provinces": [
+      "SE-O"
+     ]
+    },
+    {
+     "id": "jonkoping",
+     "name": "Jönköping",
+     "provinces": [
+      "SE-F"
+     ]
+    },
+    {
+     "id": "kronoberg",
+     "name": "Kronoberg",
+     "provinces": [
+      "SE-G"
+     ]
+    },
+    {
+     "id": "kalmar",
+     "name": "Kalmar",
+     "provinces": [
+      "SE-H"
+     ]
+    },
+    {
+     "id": "gotland",
+     "name": "Gotland",
+     "provinces": [
+      "SE-I"
+     ]
+    },
+    {
+     "id": "blekinge",
+     "name": "Blekinge",
+     "provinces": [
+      "SE-K"
+     ]
+    },
+    {
+     "id": "skane",
+     "name": "Skåne",
+     "provinces": [
+      "SE-M"
+     ]
+    },
+    {
+     "id": "halland",
+     "name": "Halland",
+     "provinces": [
+      "SE-N"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "varmland",
+     "name": "Rood hout, vlakker dak",
+     "zones": [
+      "varmland"
+     ],
+     "images": [
+      "sweden-hokje-varmland.jpg"
+     ]
+    },
+    {
+     "id": "orebro",
+     "name": "Gele strip op het dak",
+     "zones": [
+      "orebro"
+     ],
+     "images": [
+      "sweden-hokje-orebro.jpg"
+     ]
+    },
+    {
+     "id": "vastra-gotaland",
+     "name": "Grijs met hoog dak en witte stippen",
+     "zones": [
+      "vastra-gotaland"
+     ],
+     "images": [
+      "sweden-hokje-vastra-gotaland.jpg"
+     ]
+    },
+    {
+     "id": "norrbotten",
+     "name": "Rood hout met plat blauw dak",
+     "zones": [
+      "norrbotten"
+     ],
+     "images": [
+      "sweden-hokje-norrbotten.jpg"
+     ]
+    },
+    {
+     "id": "vasterbotten",
+     "name": "Blauw hout met zwart puntdak",
+     "zones": [
+      "vasterbotten"
+     ],
+     "images": [
+      "sweden-hokje-vasterbotten.jpg"
+     ]
+    },
+    {
+     "id": "uppsala",
+     "name": "Rood hout, steiler dak",
+     "zones": [
+      "uppsala"
+     ],
+     "images": [
+      "sweden-hokje-uppsala.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

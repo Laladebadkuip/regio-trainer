@@ -1,0 +1,101 @@
+{
+ "id": "france",
+ "name": "Frankrijk",
+ "iso": "FRA",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "BEL",
+  "NLD",
+  "LUX",
+  "DEU",
+  "CHE",
+  "LIE",
+  "AUT",
+  "ITA",
+  "ESP",
+  "AND",
+  "GBR",
+  "IRL",
+  "JEY",
+  "GGY",
+  "MCO",
+  "SMR",
+  "PRT"
+ ],
+ "bounds": [
+  -6,
+  41,
+  10,
+  52
+ ],
+ "detail": 0.004,
+ "bg": {
+  "x": -400,
+  "y": -200,
+  "w": 1800,
+  "h": 1400
+ },
+ "tips": ["01 is de regio Parijs. 02 tot en met 05 liggen daaromheen met de klok mee, vanaf het noordwesten.", "Nummers met 06 en 07 zijn mobiel en 09 is internettelefonie. Die zeggen niets over de regio."],
+  "metas": [
+  {
+   "id": "area-1",
+   "name": "Netnummers, begin 01 t/m 05",
+   "ask": "Waar begint het vaste nummer met",
+   "note": "Franse nummers hebben 10 cijfers. Kijk naar de eerste twee.",
+   "labelSize": 40,
+   "zones": [
+    {
+     "id": "1",
+     "cue": "01",
+     "provinces": [
+      "FR1*"
+     ],
+     "name": "Île-de-France, de regio Parijs"
+    },
+    {
+     "id": "2",
+     "cue": "02",
+     "provinces": [
+      "FRB*",
+      "FRD*",
+      "FRG*",
+      "FRH*"
+     ],
+     "name": "Noordwest: Bretagne, Normandië, Pays de la Loire en Centre-Val de Loire"
+    },
+    {
+     "id": "3",
+     "cue": "03",
+     "provinces": [
+      "FRC*",
+      "FRE*",
+      "FRF*"
+     ],
+     "name": "Noordoost: Hauts-de-France, Grand Est en Bourgogne-Franche-Comté"
+    },
+    {
+     "id": "4",
+     "cue": "04",
+     "provinces": [
+      "FRK*",
+      "FRL*",
+      "FRM*",
+      "FRJ1*"
+     ],
+     "name": "Zuidoost: Auvergne-Rhône-Alpes, Provence, Corsica en Languedoc-Roussillon"
+    },
+    {
+     "id": "5",
+     "cue": "05",
+     "provinces": [
+      "FRI*",
+      "FRJ2*"
+     ],
+     "name": "Zuidwest: Nouvelle-Aquitaine en Midi-Pyrénées"
+    }
+   ]
+  }
+ ],
+ "borders": "nuts3",
+ "hideProvinces": true
+}

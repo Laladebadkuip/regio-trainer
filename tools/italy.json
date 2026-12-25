@@ -1,0 +1,233 @@
+{
+ "id": "italy",
+ "name": "Italië",
+ "iso": "ITA",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "FRA",
+  "CHE",
+  "AUT",
+  "SVN",
+  "HRV",
+  "BIH",
+  "MNE",
+  "ALB",
+  "GRC",
+  "SMR",
+  "VAT",
+  "MCO",
+  "LIE",
+  "DEU",
+  "HUN",
+  "SRB",
+  "TUN",
+  "DZA",
+  "MLT"
+ ],
+ "bounds": [
+  6,
+  35.3,
+  19,
+  47.3
+ ],
+ "detail": 0.006,
+ "hideProvinces": true,
+ "bg": {
+  "x": -400,
+  "y": -200,
+  "w": 1800,
+  "h": 1400
+ },
+ "tips": ["Het eerste cijfer na de 0 loopt op naar het oosten en daarna naar het zuiden.", "Nummers die met 3 beginnen zijn mobiel en zeggen niets over de regio."],
+  "metas": [
+  {
+   "id": "area-1",
+   "name": "Netnummers, eerste cijfer na de 0",
+   "ask": "Waar begint het vaste nummer met",
+   "note": "Vaste nummers beginnen met 0. Kijk naar het cijfer daarna.",
+   "zones": [
+    {
+     "id": "1",
+     "cue": "01",
+     "provinces": [
+      "IT-TO",
+      "IT-CN",
+      "IT-AT",
+      "IT-AL",
+      "IT-BI",
+      "IT-VC",
+      "IT-AO",
+      "IT-GE",
+      "IT-SV",
+      "IT-IM",
+      "IT-SP"
+     ],
+     "name": "Piemonte (zonder Novara en Verbano), Aostadal en Ligurië"
+    },
+    {
+     "id": "2",
+     "cue": "02",
+     "provinces": [
+      "IT-MI"
+     ],
+     "name": "de provincie Milaan",
+     "labelAt": [
+      9.1,
+      45.42
+     ]
+    },
+    {
+     "id": "3",
+     "cue": "03",
+     "provinces": [
+      "IT-NO",
+      "IT-VB",
+      "IT-VA",
+      "IT-CO",
+      "IT-LC",
+      "IT-SO",
+      "IT-BG",
+      "IT-BS",
+      "IT-CR",
+      "IT-MN",
+      "IT-LO",
+      "IT-PV",
+      "IT-MB"
+     ],
+     "name": "Lombardije buiten Milaan, plus Novara en Verbano",
+     "labelAt": [
+      10.15,
+      45.7
+     ]
+    },
+    {
+     "id": "4",
+     "cue": "04",
+     "provinces": [
+      "IT-BZ",
+      "IT-TN",
+      "IT-VR",
+      "IT-VI",
+      "IT-BL",
+      "IT-TV",
+      "IT-VE",
+      "IT-PD",
+      "IT-RO",
+      "IT-PN",
+      "IT-UD",
+      "IT-GO",
+      "IT-TS"
+     ],
+     "name": "Veneto, Trentino-Zuid-Tirol en Friuli"
+    },
+    {
+     "id": "5",
+     "cue": "05",
+     "provinces": [
+      "IT-PC",
+      "IT-PR",
+      "IT-RE",
+      "IT-MO",
+      "IT-BO",
+      "IT-FE",
+      "IT-RA",
+      "IT-FC",
+      "IT-RN",
+      "IT-MS",
+      "IT-LU",
+      "IT-PT",
+      "IT-PO",
+      "IT-FI",
+      "IT-AR",
+      "IT-SI",
+      "IT-PI",
+      "IT-LI",
+      "IT-GR"
+     ],
+     "name": "Emilia-Romagna en Toscane"
+    },
+    {
+     "id": "6",
+     "cue": "06",
+     "provinces": [
+      "IT-RM"
+     ],
+     "name": "Rome en omgeving"
+    },
+    {
+     "id": "7",
+     "cue": "07",
+     "provinces": [
+      "IT-PU",
+      "IT-AN",
+      "IT-MC",
+      "IT-FM",
+      "IT-AP",
+      "IT-PG",
+      "IT-TR",
+      "IT-VT",
+      "IT-RI",
+      "IT-LT",
+      "IT-FR",
+      "IT-SS",
+      "IT-OT",
+      "IT-NU",
+      "IT-OG",
+      "IT-OR",
+      "IT-VS",
+      "IT-CI",
+      "IT-CA"
+     ],
+     "name": "Marche, Umbrië, de rest van Lazio en Sardinië"
+    },
+    {
+     "id": "8",
+     "cue": "08",
+     "provinces": [
+      "IT-AQ",
+      "IT-TE",
+      "IT-PE",
+      "IT-CH",
+      "IT-IS",
+      "IT-CB",
+      "IT-CE",
+      "IT-BN",
+      "IT-NA",
+      "IT-AV",
+      "IT-SA",
+      "IT-FG",
+      "IT-BT",
+      "IT-BA",
+      "IT-BR",
+      "IT-LE",
+      "IT-MT"
+     ],
+     "name": "Abruzzo, Molise, Campanië, het grootste deel van Puglia en Matera"
+    },
+    {
+     "id": "9",
+     "cue": "09",
+     "provinces": [
+      "IT-TA",
+      "IT-PZ",
+      "IT-CS",
+      "IT-KR",
+      "IT-CZ",
+      "IT-VV",
+      "IT-RC",
+      "IT-ME",
+      "IT-PA",
+      "IT-TP",
+      "IT-AG",
+      "IT-CL",
+      "IT-EN",
+      "IT-CT",
+      "IT-SR",
+      "IT-RG"
+     ],
+     "name": "Sicilië, Calabrië, Potenza en Taranto"
+    }
+   ]
+  }
+ ]
+}

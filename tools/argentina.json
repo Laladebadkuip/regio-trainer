@@ -1,0 +1,287 @@
+{
+ "id": "argentina",
+ "name": "Argentinië",
+ "iso": "ARG",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "BRA",
+  "URY",
+  "PRY",
+  "BOL",
+  "PER",
+  "COL",
+  "VEN",
+  "GUY",
+  "SUR",
+  "FRA",
+  "GUF",
+  "ECU",
+  "CHL",
+  "FLK"
+ ],
+ "bounds": [
+  -82,
+  -57,
+  -34,
+  13
+ ],
+ "detail": 0.012,
+ "bg": {
+  "styles": [
+   {
+    "id": "relief",
+    "name": "Reliëf",
+    "src": "argentina.jpg"
+   },
+   {
+    "id": "flat",
+    "name": "Google-stijl",
+    "src": "argentina-flat.jpg"
+   }
+  ],
+  "x": -400,
+  "y": -100,
+  "w": 1800,
+  "h": 1200
+ },
+ "tips": ["Maïs groeit in bijna het hele noorden, maar het meest in Córdoba, Santa Fe en Santiago del Estero.", "Sorghum zie je vooral in Santa Fe, en minder in Córdoba en Buenos Aires.", "Kleine meertjes langs de weg wijzen op Buenos Aires.", "Vlak en kaal landschap ligt in het midden van het zuiden."],
+  "metas": [
+  {
+   "id": "landschap",
+   "name": "Landschappen",
+   "ask": "Waar zie je dit?",
+   "note": "Klik eerst het hoofdgebied (donkerrood).",
+   "zones": [
+    {
+     "id": "noordwest",
+     "name": "Noordwesten",
+     "provinces": [
+      "AR-Y",
+      "AR-A",
+      "AR-T",
+      "AR-K"
+     ]
+    },
+    {
+     "id": "noordoost",
+     "name": "Noordoosten",
+     "provinces": [
+      "AR-H",
+      "AR-P",
+      "AR-N",
+      "AR-W",
+      "AR-G"
+     ]
+    },
+    {
+     "id": "midden",
+     "name": "Córdoba, Santa Fe en Entre Ríos",
+     "provinces": [
+      "AR-X",
+      "AR-S",
+      "AR-E"
+     ]
+    },
+    {
+     "id": "cuyo",
+     "name": "Cuyo en San Luis",
+     "provinces": [
+      "AR-F",
+      "AR-J",
+      "AR-M",
+      "AR-D"
+     ]
+    },
+    {
+     "id": "buenosaires",
+     "name": "Buenos Aires",
+     "provinces": [
+      "AR-B",
+      "AR-C"
+     ]
+    },
+    {
+     "id": "lapampa",
+     "name": "La Pampa",
+     "provinces": [
+      "AR-L"
+     ]
+    },
+    {
+     "id": "patagonie",
+     "name": "Neuquén, Río Negro en Chubut",
+     "provinces": [
+      "AR-Q",
+      "AR-R",
+      "AR-U"
+     ]
+    },
+    {
+     "id": "zuiden",
+     "name": "Santa Cruz en Vuurland",
+     "provinces": [
+      "AR-Z",
+      "AR-V"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "grasland",
+     "name": "Grasland met losse boomplantages",
+     "zones": [
+      "midden",
+      "buenosaires",
+      "lapampa"
+     ],
+     "images": [
+      "argentina-grasland.jpg"
+     ]
+    },
+    {
+     "id": "meertjes",
+     "name": "Kleine meertjes langs de weg",
+     "zones": [
+      "buenosaires"
+     ],
+     "images": [
+      "argentina-meertjes.jpg"
+     ]
+    },
+    {
+     "id": "kaal",
+     "name": "Vlak en kaal landschap",
+     "zones": [
+      "lapampa",
+      "patagonie"
+     ],
+     "images": [
+      "argentina-kaal.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gewassen",
+   "name": "Gewassen",
+   "ask": "Waar zie je dit?",
+   "questions": [
+    {
+     "id": "sorghum",
+     "name": "Sorghumvelden",
+     "zones": [
+      "santafe"
+     ],
+     "images": [
+      "argentina-sorghum.jpg"
+     ],
+     "light": [
+      "cordoba",
+      "buenosaires"
+     ],
+     "also": [
+      "entrerios"
+     ]
+    },
+    {
+     "id": "mais",
+     "name": "Maïsvelden",
+     "zones": [
+      "cordoba",
+      "santafe",
+      "santiago"
+     ],
+     "images": [
+      "argentina-mais.jpg"
+     ],
+     "also": [
+      "buenosaires",
+      "noordwest",
+      "cuyo"
+     ]
+    }
+   ],
+   "zones": [
+    {
+     "id": "noordwest",
+     "name": "Noordwesten",
+     "provinces": [
+      "AR-Y",
+      "AR-A",
+      "AR-T",
+      "AR-K"
+     ]
+    },
+    {
+     "id": "noordoost",
+     "name": "Noordoosten",
+     "provinces": [
+      "AR-H",
+      "AR-P",
+      "AR-N",
+      "AR-W"
+     ]
+    },
+    {
+     "id": "entrerios",
+     "name": "Entre Ríos",
+     "provinces": [
+      "AR-E"
+     ]
+    },
+    {
+     "id": "santiago",
+     "name": "Santiago del Estero",
+     "provinces": [
+      "AR-G"
+     ]
+    },
+    {
+     "id": "santafe",
+     "name": "Santa Fe",
+     "provinces": [
+      "AR-S"
+     ]
+    },
+    {
+     "id": "cordoba",
+     "name": "Córdoba",
+     "provinces": [
+      "AR-X"
+     ]
+    },
+    {
+     "id": "cuyo",
+     "name": "Cuyo en San Luis",
+     "provinces": [
+      "AR-F",
+      "AR-J",
+      "AR-M",
+      "AR-D"
+     ]
+    },
+    {
+     "id": "buenosaires",
+     "name": "Buenos Aires",
+     "provinces": [
+      "AR-B",
+      "AR-C"
+     ]
+    },
+    {
+     "id": "zuiden",
+     "name": "La Pampa en Patagonië",
+     "provinces": [
+      "AR-L",
+      "AR-Q",
+      "AR-R",
+      "AR-U",
+      "AR-Z",
+      "AR-V"
+     ]
+    }
+   ],
+   "note": "Klik eerst het hoofdgebied (donkerrood)."
+  }
+ ]
+}

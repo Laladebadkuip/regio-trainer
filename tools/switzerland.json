@@ -1,0 +1,639 @@
+{
+ "id": "switzerland",
+ "name": "Zwitserland",
+ "iso": "CHE",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "FRA",
+  "DEU",
+  "AUT",
+  "ITA",
+  "LIE"
+ ],
+ "bounds": [
+  2,
+  43,
+  15,
+  51
+ ],
+ "detail": 0.001,
+ "borders": "nuts3",
+ "_let_op": "Taalgrenzen in Bern, Fribourg, Wallis en de Italiaanse dalen zijn met ruwe lijnen geschat. Reto-Romaans komt uit de kleuren van het Plonk It-kaartje dat Lala plakte.",
+ "splits": [
+  {
+   "province": "CH021",
+   "into": [
+    "BE-fr",
+    "BE-de"
+   ],
+   "polygon": [
+    [
+     6.8,
+     47.0
+    ],
+    [
+     7.05,
+     47.0
+    ],
+    [
+     7.15,
+     47.1
+    ],
+    [
+     7.22,
+     47.15
+    ],
+    [
+     7.5,
+     47.27
+    ],
+    [
+     7.5,
+     47.45
+    ],
+    [
+     6.8,
+     47.45
+    ]
+   ]
+  },
+  {
+   "province": "CH022",
+   "into": [
+    "FR-fr",
+    "FR-de"
+   ],
+   "polygon": [
+    [
+     6.6,
+     46.4
+    ],
+    [
+     7.35,
+     46.4
+    ],
+    [
+     7.35,
+     46.55
+    ],
+    [
+     7.24,
+     46.62
+    ],
+    [
+     7.22,
+     46.7
+    ],
+    [
+     7.18,
+     46.8
+    ],
+    [
+     7.1,
+     46.87
+    ],
+    [
+     7.02,
+     46.95
+    ],
+    [
+     6.6,
+     47.05
+    ]
+   ]
+  },
+  {
+   "province": "CH012",
+   "into": [
+    "VS-fr",
+    "VS-de"
+   ],
+   "polygon": [
+    [
+     6.6,
+     45.7
+    ],
+    [
+     7.7,
+     45.7
+    ],
+    [
+     7.62,
+     46.2
+    ],
+    [
+     7.6,
+     46.3
+    ],
+    [
+     7.55,
+     46.45
+    ],
+    [
+     6.6,
+     46.5
+    ]
+   ]
+  },
+  {
+   "province": "CH056",
+   "into": [
+    "GR-mesolcina",
+    "GR-a"
+   ],
+   "polygon": [
+    [
+     8.9,
+     46.1
+    ],
+    [
+     9.35,
+     46.1
+    ],
+    [
+     9.3,
+     46.35
+    ],
+    [
+     9.22,
+     46.49
+    ],
+    [
+     9.05,
+     46.47
+    ],
+    [
+     8.9,
+     46.4
+    ]
+   ]
+  },
+  {
+   "province": "GR-a",
+   "into": [
+    "GR-bregaglia",
+    "GR-b"
+   ],
+   "polygon": [
+    [
+     9.35,
+     46.22
+    ],
+    [
+     9.75,
+     46.25
+    ],
+    [
+     9.7,
+     46.41
+    ],
+    [
+     9.55,
+     46.42
+    ],
+    [
+     9.4,
+     46.38
+    ]
+   ]
+  },
+  {
+   "province": "GR-b",
+   "into": [
+    "GR-poschiavo",
+    "GR-de"
+   ],
+   "polygon": [
+    [
+     9.95,
+     46.15
+    ],
+    [
+     10.25,
+     46.15
+    ],
+    [
+     10.2,
+     46.4
+    ],
+    [
+     10.03,
+     46.44
+    ],
+    [
+     9.95,
+     46.38
+    ]
+   ]
+  },
+  {
+   "province": "GR-de",
+   "into": [
+    "GR-rm0",
+    "GR-d0"
+   ],
+   "polygon": [
+    [
+     9.535,
+     46.62
+    ],
+    [
+     9.504,
+     46.6
+    ],
+    [
+     9.529,
+     46.577
+    ],
+    [
+     9.504,
+     46.547
+    ],
+    [
+     9.616,
+     46.473
+    ],
+    [
+     9.619,
+     46.42
+    ],
+    [
+     9.65,
+     46.418
+    ],
+    [
+     9.726,
+     46.456
+    ],
+    [
+     9.726,
+     46.52
+    ],
+    [
+     9.7,
+     46.54
+    ],
+    [
+     9.726,
+     46.583
+    ],
+    [
+     9.67,
+     46.588
+    ],
+    [
+     9.627,
+     46.62
+    ]
+   ]
+  },
+  {
+   "province": "GR-d0",
+   "into": [
+    "GR-rm1",
+    "GR-d1"
+   ],
+   "polygon": [
+    [
+     9.431,
+     46.649
+    ],
+    [
+     9.327,
+     46.633
+    ],
+    [
+     9.327,
+     46.608
+    ],
+    [
+     9.403,
+     46.606
+    ]
+   ]
+  },
+  {
+   "province": "GR-d1",
+   "into": [
+    "GR-rm2",
+    "GR-d2"
+   ],
+   "polygon": [
+    [
+     9.277,
+     46.785
+    ],
+    [
+     9.229,
+     46.836
+    ],
+    [
+     9.156,
+     46.869
+    ],
+    [
+     9.105,
+     46.853
+    ],
+    [
+     9.072,
+     46.871
+    ],
+    [
+     9.027,
+     46.824
+    ],
+    [
+     8.934,
+     46.791
+    ],
+    [
+     8.881,
+     46.822
+    ],
+    [
+     8.83,
+     46.785
+    ],
+    [
+     8.83,
+     46.752
+    ],
+    [
+     8.676,
+     46.696
+    ],
+    [
+     8.648,
+     46.649
+    ],
+    [
+     8.698,
+     46.592
+    ],
+    [
+     8.842,
+     46.575
+    ],
+    [
+     8.906,
+     46.637
+    ],
+    [
+     9.021,
+     46.622
+    ],
+    [
+     9.069,
+     46.59
+    ],
+    [
+     9.176,
+     46.668
+    ],
+    [
+     9.226,
+     46.653
+    ],
+    [
+     9.277,
+     46.69
+    ]
+   ]
+  },
+  {
+   "province": "GR-d2",
+   "into": [
+    "GR-rm3",
+    "GR-d3"
+   ],
+   "polygon": [
+    [
+     10.458,
+     46.946
+    ],
+    [
+     10.405,
+     46.944
+    ],
+    [
+     10.383,
+     46.913
+    ],
+    [
+     10.298,
+     46.931
+    ],
+    [
+     10.234,
+     46.869
+    ],
+    [
+     10.091,
+     46.851
+    ],
+    [
+     10.088,
+     46.83
+    ],
+    [
+     9.976,
+     46.754
+    ],
+    [
+     9.976,
+     46.705
+    ],
+    [
+     10.096,
+     46.637
+    ],
+    [
+     10.234,
+     46.637
+    ],
+    [
+     10.259,
+     46.653
+    ],
+    [
+     10.34,
+     46.559
+    ],
+    [
+     10.366,
+     46.575
+    ],
+    [
+     10.486,
+     46.577
+    ],
+    [
+     10.489,
+     46.614
+    ],
+    [
+     10.458,
+     46.635
+    ],
+    [
+     10.405,
+     46.637
+    ],
+    [
+     10.377,
+     46.674
+    ],
+    [
+     10.402,
+     46.758
+    ],
+    [
+     10.444,
+     46.766
+    ],
+    [
+     10.422,
+     46.801
+    ],
+    [
+     10.467,
+     46.828
+    ],
+    [
+     10.444,
+     46.844
+    ],
+    [
+     10.467,
+     46.859
+    ],
+    [
+     10.444,
+     46.875
+    ],
+    [
+     10.467,
+     46.892
+    ]
+   ]
+  }
+ ],
+ "tips": ["De tekst boven op het snelheidsbord volgt de taal van de streek.", "Duits is Generell en Frans is Limite générale, met streepjes op de e.", "Italiaans is Limite generale en Reto-Romaans is Limita generala. Die twee verwar je snel."],
+  "metas": [
+  {
+   "id": "snelheidsbord",
+   "name": "Tekst op snelheidsborden",
+   "ask": "Waar staat dit bord?",
+   "note": "",
+   "zones": [
+    {
+     "id": "duits",
+     "name": "Duitstalig",
+     "provinces": [
+      "BE-de",
+      "FR-de",
+      "VS-de",
+      "GR-d3",
+      "CH023",
+      "CH031",
+      "CH032",
+      "CH033",
+      "CH040",
+      "CH051",
+      "CH052",
+      "CH053",
+      "CH054",
+      "CH055",
+      "CH057",
+      "CH061",
+      "CH062",
+      "CH063",
+      "CH064",
+      "CH065",
+      "CH066"
+     ]
+    },
+    {
+     "id": "frans",
+     "name": "Franstalig",
+     "provinces": [
+      "CH011",
+      "CH013",
+      "CH024",
+      "CH025",
+      "BE-fr",
+      "FR-fr",
+      "VS-fr"
+     ]
+    },
+    {
+     "id": "italiaans",
+     "name": "Italiaanstalig",
+     "provinces": [
+      "CH070",
+      "GR-mesolcina",
+      "GR-bregaglia",
+      "GR-poschiavo"
+     ]
+    },
+    {
+     "id": "reto",
+     "name": "Reto-Romaans",
+     "provinces": [
+      "GR-rm0",
+      "GR-rm1",
+      "GR-rm2",
+      "GR-rm3"
+     ],
+     "labelAt": [
+      9.1,
+      46.76
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "duits",
+     "name": "Generell",
+     "zones": [
+      "duits"
+     ],
+     "images": [
+      "switzerland-bord-duits.jpg"
+     ]
+    },
+    {
+     "id": "reto",
+     "name": "Limita generala",
+     "zones": [
+      "reto"
+     ],
+     "images": [
+      "switzerland-bord-reto.jpg"
+     ]
+    },
+    {
+     "id": "frans",
+     "name": "Limite générale",
+     "zones": [
+      "frans"
+     ],
+     "images": [
+      "switzerland-bord-frans.jpg"
+     ]
+    },
+    {
+     "id": "italiaans",
+     "name": "Limite generale",
+     "zones": [
+      "italiaans"
+     ],
+     "images": [
+      "switzerland-bord-italiaans.jpg"
+     ]
+    }
+   ]
+  }
+ ]
+}

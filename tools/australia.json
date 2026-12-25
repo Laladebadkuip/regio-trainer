@@ -1,0 +1,434 @@
+{
+ "id": "australia",
+ "name": "Australië",
+ "iso": "AUS",
+ "idField": "iso_3166_2",
+ "neighbours": [
+  "IDN",
+  "PNG",
+  "TLS",
+  "SLB",
+  "NCL",
+  "VUT"
+ ],
+ "bounds": [
+  95,
+  -45,
+  157,
+  6
+ ],
+ "detail": 0.01,
+ "tips": [
+  "Netnummers: vaste nummers hebben 8 cijfers met een netnummer van 2 cijfers ervoor. Het netnummer staat er niet altijd bij.",
+  "Netnummers: mobiele nummers beginnen met 04 en zeggen niets over de regio.",
+  "Netnummers volgen de deelstaatgrenzen niet overal: Broken Hill (New South Wales) gebruikt 08 en Deniliquin, in het zuiden van New South Wales, 03.",
+  "Elke deelstaat heeft een eigen kentekenontwerp, dat soms door de waas heen te zien is.",
+  "Paaltjes met een bruine voet zie je vooral in West-Australië, borden met een fluorescerende rand bijna alleen in Queensland."
+ ],
+ "metas": [
+  {
+   "id": "netnummer",
+   "name": "Netnummers",
+   "ask": "Waar begint het telefoonnummer met",
+   "note": "Het netnummer heeft 2 cijfers en begint met een 0, bijvoorbeeld (02).",
+   "zones": [
+    {
+     "id": "02",
+     "cue": "02",
+     "name": "New South Wales en het Australian Capital Territory",
+     "provinces": [
+      "NSW-rest",
+      "AU-ACT",
+      "AU-X02~",
+      "ACT-rond"
+     ]
+    },
+    {
+     "id": "03",
+     "cue": "03",
+     "name": "Victoria en Tasmanië",
+     "provinces": [
+      "AU-VIC",
+      "AU-TAS"
+     ]
+    },
+    {
+     "id": "07",
+     "cue": "07",
+     "name": "Queensland",
+     "provinces": [
+      "AU-QLD"
+     ]
+    },
+    {
+     "id": "08",
+     "cue": "08",
+     "name": "West-Australië, Zuid-Australië en het Noordelijk Territorium",
+     "provinces": [
+      "AU-WA",
+      "AU-SA",
+      "AU-NT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kenteken",
+   "name": "Kentekens",
+   "ask": "Waar hoort dit kenteken?",
+   "note": "",
+   "zones": [
+    {
+     "id": "wa",
+     "name": "West-Australië",
+     "provinces": [
+      "AU-WA"
+     ]
+    },
+    {
+     "id": "nt",
+     "name": "Noordelijk Territorium",
+     "provinces": [
+      "AU-NT"
+     ]
+    },
+    {
+     "id": "sa",
+     "name": "Zuid-Australië",
+     "provinces": [
+      "AU-SA"
+     ]
+    },
+    {
+     "id": "qld",
+     "name": "Queensland",
+     "provinces": [
+      "AU-QLD"
+     ]
+    },
+    {
+     "id": "vic",
+     "name": "Victoria",
+     "provinces": [
+      "AU-VIC"
+     ]
+    },
+    {
+     "id": "tas",
+     "name": "Tasmanië",
+     "provinces": [
+      "AU-TAS"
+     ]
+    },
+    {
+     "id": "nsw",
+     "name": "New South Wales",
+     "provinces": [
+      "NSW-rest",
+      "AU-X02~"
+     ]
+    },
+    {
+     "id": "act",
+     "name": "Australian Capital Territory",
+     "provinces": [
+      "AU-ACT",
+      "ACT-rond"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "wa",
+     "name": "Kenteken West-Australië",
+     "zones": [
+      "wa"
+     ],
+     "images": [
+      "australia-kenteken-wa-1.jpg",
+      "australia-kenteken-wa-2.jpg"
+     ]
+    },
+    {
+     "id": "nt",
+     "name": "Kenteken Noordelijk Territorium",
+     "zones": [
+      "nt"
+     ],
+     "images": [
+      "australia-kenteken-nt.jpg"
+     ]
+    },
+    {
+     "id": "sa",
+     "name": "Kenteken Zuid-Australië",
+     "zones": [
+      "sa"
+     ],
+     "images": [
+      "australia-kenteken-sa.jpg"
+     ]
+    },
+    {
+     "id": "qld",
+     "name": "Kenteken Queensland",
+     "zones": [
+      "qld"
+     ],
+     "images": [
+      "australia-kenteken-qld-1.jpg",
+      "australia-kenteken-qld-2.jpg"
+     ]
+    },
+    {
+     "id": "nsw",
+     "name": "Kenteken New South Wales",
+     "zones": [
+      "nsw"
+     ],
+     "images": [
+      "australia-kenteken-nsw-1.jpg",
+      "australia-kenteken-nsw-2.jpg"
+     ]
+    },
+    {
+     "id": "vic",
+     "name": "Kenteken Victoria",
+     "zones": [
+      "vic"
+     ],
+     "images": [
+      "australia-kenteken-vic.jpg"
+     ]
+    },
+    {
+     "id": "tas",
+     "name": "Kenteken Tasmanië",
+     "zones": [
+      "tas"
+     ],
+     "images": [
+      "australia-kenteken-tas.jpg"
+     ]
+    },
+    {
+     "id": "act",
+     "name": "Kenteken Australian Capital Territory",
+     "zones": [
+      "act"
+     ],
+     "images": [
+      "australia-kenteken-act.jpg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kenmerken",
+   "name": "Palen, paaltjes en borden",
+   "ask": "Waar zie je dit?",
+   "note": "",
+   "zones": [
+    {
+     "id": "wa",
+     "name": "West-Australië",
+     "provinces": [
+      "AU-WA"
+     ]
+    },
+    {
+     "id": "nt",
+     "name": "Noordelijk Territorium",
+     "provinces": [
+      "AU-NT"
+     ]
+    },
+    {
+     "id": "sa",
+     "name": "Zuid-Australië",
+     "provinces": [
+      "AU-SA"
+     ]
+    },
+    {
+     "id": "qld",
+     "name": "Queensland",
+     "provinces": [
+      "AU-QLD"
+     ]
+    },
+    {
+     "id": "nsw",
+     "name": "New South Wales en het ACT",
+     "provinces": [
+      "NSW-rest",
+      "AU-ACT",
+      "AU-X02~",
+      "ACT-rond"
+     ]
+    },
+    {
+     "id": "vic",
+     "name": "Victoria",
+     "provinces": [
+      "AU-VIC"
+     ]
+    },
+    {
+     "id": "tas",
+     "name": "Tasmanië",
+     "provinces": [
+      "AU-TAS"
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "id": "wa-paal",
+     "name": "Paal met groene voet, witte sticker of rood-witte band",
+     "zones": [
+      "wa"
+     ],
+     "images": [
+      "australia-paal-groen.jpg"
+     ]
+    },
+    {
+     "id": "wa-bruin",
+     "name": "Paaltje met bruine voet",
+     "zones": [
+      "wa"
+     ],
+     "images": [
+      "australia-paaltje-bruin.jpg"
+     ]
+    },
+    {
+     "id": "wa-strepen",
+     "name": "Zwart-wit gestreept paaltje",
+     "zones": [
+      "wa"
+     ],
+     "images": [
+      "australia-paaltje-zwart-wit.jpg"
+     ]
+    },
+    {
+     "id": "qld-paaltje",
+     "name": "Zwart-geel paaltje",
+     "zones": [
+      "qld"
+     ],
+     "images": [
+      "australia-paaltje-zwart-geel.jpg"
+     ]
+    },
+    {
+     "id": "qld-rand",
+     "name": "Bord met fluorescerende rand",
+     "zones": [
+      "qld"
+     ],
+     "images": [
+      "australia-bord-fluor.jpg"
+     ]
+    },
+    {
+     "id": "nt-sticker",
+     "name": "Wegwijzer met gele sticker",
+     "zones": [
+      "nt"
+     ],
+     "images": [
+      "australia-sticker-geel.jpg"
+     ]
+    },
+    {
+     "id": "nsw-stop",
+     "name": "Rood stopverbodsbord",
+     "zones": [
+      "nsw"
+     ],
+     "images": [
+      "australia-bord-stopverbod.jpg"
+     ]
+    }
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "province": "AU-NSW",
+   "into": [
+    "ACT-rond",
+    "NSW-rest"
+   ],
+   "polygon": [
+    [
+     150.4,
+     -35.45
+    ],
+    [
+     150.3,
+     -35.01
+    ],
+    [
+     150.0,
+     -34.64
+    ],
+    [
+     149.57,
+     -34.39
+    ],
+    [
+     149.05,
+     -34.3
+    ],
+    [
+     148.53,
+     -34.39
+    ],
+    [
+     148.1,
+     -34.64
+    ],
+    [
+     147.8,
+     -35.01
+    ],
+    [
+     147.7,
+     -35.45
+    ],
+    [
+     147.8,
+     -35.89
+    ],
+    [
+     148.1,
+     -36.26
+    ],
+    [
+     148.53,
+     -36.51
+    ],
+    [
+     149.05,
+     -36.6
+    ],
+    [
+     149.57,
+     -36.51
+    ],
+    [
+     150.0,
+     -36.26
+    ],
+    [
+     150.3,
+     -35.89
+    ]
+   ]
+  }
+ ]
+}
