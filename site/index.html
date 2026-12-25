@@ -40,12 +40,12 @@ main[data-style=flat]{background:light-dark(#90daee,#17435c)}main[data-style=fla
 .z.show{fill:#c8102e;fill-opacity:.65}.z.show2{fill:#ff8a00;fill-opacity:.6}
 .z.ok,.play .z.ok:hover{fill:var(--ok);fill-opacity:.8}.play .z.bad,.play .z.bad:hover{fill:var(--bad);fill-opacity:.8}
 /* the world map lies over the country map, which keeps its state underneath */
-#world,#earth{display:none}.earth #world{display:block}.earth #earth{display:grid}.earth :is(#home,#quiz,#map,#style,#globe,#chip){display:none}
+#world,#earth{display:none}.earth #world{display:block}.earth #earth{display:grid}.earth :is(#home,#quiz,#map,#globe,#chip){display:none}
 #globe{position:absolute;left:16px;top:16px;z-index:2;width:auto;background:var(--panel);border:0;min-height:52px;border-radius:10px}
 #world{position:absolute;inset:0;cursor:grab;touch-action:none}#world.drag,#world.drag .c{cursor:grabbing}.earth.busy #world{pointer-events:none}.earth.busy section{opacity:1}
 #map{position:absolute;inset:0;transform-origin:0 0}#sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .c{fill:#fff;fill-opacity:0;pointer-events:all;stroke:var(--edge);stroke-width:1.4;stroke-linejoin:round;vector-effect:non-scaling-stroke;cursor:pointer;outline:none}circle.c{r:calc(var(--u)*5px);fill-opacity:1}.c.on,.c:focus-visible{fill:var(--go);fill-opacity:.7}
-#world .sea{fill:var(--sea);fill-rule:evenodd;pointer-events:none}#world .veil{fill-opacity:.6}
+#world .sea{fill:var(--sea);fill-rule:evenodd;pointer-events:none}#world .veil{fill-opacity:.6}main[data-style=flat] #world .veil{fill-opacity:.35}main[data-style=flat] #world .sea{fill:light-dark(#90daee,#17435c)}
 @keyframes hit{from{fill:var(--ok);fill-opacity:.85}}.flash{fill:var(--ok);fill-opacity:0;pointer-events:none;animation:hit .7s ease-out}
 .pv{fill:none;stroke:var(--edge);stroke-opacity:.28;stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:none}
 text{font:800 46px Overpass,system-ui,sans-serif;text-anchor:middle;dominant-baseline:central;fill:#101c40;stroke:#fff;stroke-width:7;stroke-linejoin:round;paint-order:stroke;pointer-events:none}text.w{fill:#fff;stroke:#101c40}
@@ -197,7 +197,7 @@ $('rows').addEventListener('pointerover',show);$('rows').addEventListener('focus
 $('metas').addEventListener('change',()=>{tick([...document.querySelectorAll('[data-m]:checked')].map(i=>i.dataset.m));panel()});
 // square and tall photos, such as road signs, are shown whole
 $('photo').onload=e=>{const i=e.target;i.style.objectFit=square(i)?'contain':''};
-$('style').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;const id=b.dataset.s;store.set('rt-map',id);styles();$('style-'+id).focus();document.querySelector('.bg').setAttribute('href','countries/'+look().src)};
+$('style').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;const id=b.dataset.s;store.set('rt-map',id);styles();$('style-'+id).focus();document.querySelector('#map .bg')?.setAttribute('href','countries/'+look().src);repaint()};
 $('help').ontoggle=e=>{if(e.target.open)e.target.scrollIntoView({block:'nearest'})};
 $('start').onclick=()=>{tick(C.metas.map(m=>m.id));begin(false)};$('sel').onclick=()=>begin(false);$('again').onclick=()=>play(round.all);$('weak').onclick=()=>begin(true);$('stop').onclick=home;
 $('reset').onclick=()=>{if(!sure){$('reset').textContent='Zeker weten? Klik nog eens';sure=setTimeout(()=>{sure=0;$('reset').textContent='Voortgang wissen'},4000);return}
@@ -229,7 +229,9 @@ $('country').onchange=e=>go(e.target.value);
 
 // world map: scroll out on a country to open it, then scroll to zoom, drag to move, click to pick
 let W,at,run=0,grab=null,slid=false,pull=0;const box=$('world'),named=id=>list.find(c=>c.id===id)?.name;
-const world=async()=>W??=await(async()=>{const w=await get('countries/world.json');w.countries=w.countries.filter(c=>named(c.id));new Image().src='countries/world.jpg';return w})();
+// the world map has the same two styles as the countries: world.jpg is relief, world-flat.jpg Google style
+const flat=()=>$('stage').dataset.style==='flat',sheet=k=>`countries/world${flat()?'-flat':''}${k?'-'+k:''}.jpg`;
+const world=async()=>W??=await(async()=>{const w=await get('countries/world.json');w.countries=w.countries.filter(c=>named(c.id));new Image().src=sheet();return w})();
 const widest=()=>Math.max(W.w,W.h*box.clientWidth/box.clientHeight);
 function look2(x,y,w){const cw=box.clientWidth,ch=box.clientHeight;if(!cw)return;w=Math.min(widest(),Math.max(W.w/50,w));const h=w*ch/cw,mid=(v,s,all)=>s>=all?all/2:Math.min(all-s/2,Math.max(s/2,v));
  at={x:mid(x,w,W.w),y:mid(y,h,W.h),w,h};const u=w/cw,svg=box.firstChild;svg.setAttribute('viewBox',[at.x-w/2,at.y-h/2,w,h]);svg.style.setProperty('--u',u);
@@ -240,17 +242,20 @@ const TC=8,TR=5,had=new Set;
 function sharp(){const cw=box.clientWidth;if(cw*devicePixelRatio/at.w<3.2)return;const tw=W.w/TC,th=W.h/TR,g=box.querySelector('.bg');
  for(let c=Math.max(0,Math.floor((at.x-at.w/2)/tw));c<TC&&c*tw<at.x+at.w/2;c++)for(let r=Math.max(0,Math.floor((at.y-at.h/2)/th));r<TR&&r*th<at.y+at.h/2;r++){const k=c+'-'+r;if(had.has(k))continue;had.add(k);
   // each piece carries 2 of its 10800 pixels extra on the right and below, to hide the seams
-  const px=W.w/10800,w=tw+(c<TC-1?2*px:0),h=th+(r<TR-1?2*px:0);g.insertAdjacentHTML('beforeend',`<image href="countries/world-${k}.jpg" x="${c*tw}" y="${r*th}" width="${w}" height="${h}" preserveAspectRatio="none"/>`)}}
+  const px=W.w/10800,w=tw+(c<TC-1?2*px:0),h=th+(r<TR-1?2*px:0);g.insertAdjacentHTML('beforeend',`<image href="${sheet(k)}" x="${c*tw}" y="${r*th}" width="${w}" height="${h}" preserveAspectRatio="none"/>`)}}
+// another style: the old picture stays until the new one is there
+function repaint(){const g=box.querySelector('.bg');if(!g)return;const old=[...g.children];had.clear();g.insertAdjacentHTML('beforeend',base());g.lastChild.onload=()=>old.forEach(i=>i.remove());sharp();ready()}
+const base=()=>`<image href="${sheet()}" width="${W.w}" height="${W.h}" preserveAspectRatio="none"/>`;
 // the flight from the world map into a country. The world is redrawn on a canvas in every frame, with fewer points the farther away it is,
 // and in the last part it fades into the country map. Both are Mercator, so they lie exactly on top of each other
-const FINE=[0,.06,.15,.35,.8];let sky=null,shapes=null,paper=null;
+const FINE=[0,.06,.15,.35,.8];let sky=null,shapes=null,paper=null,paperOf='';
 function land1(){sky?.remove();sky=null;const m=$('map').style;m.transform=m.willChange=''}
 // every ring of a path, with its frame and five levels of detail
 function rings(d){return(d.match(/M[^M]+/g)||[]).map(t=>{const p=t.slice(1).replace('Z','').split('L').flatMap(x=>x.split(',').map(Number)),b=[1e9,1e9,-1e9,-1e9];
  for(let i=0;i<p.length;i+=2){b[0]=Math.min(b[0],p[i]);b[1]=Math.min(b[1],p[i+1]);b[2]=Math.max(b[2],p[i]);b[3]=Math.max(b[3],p[i+1])}
  const thin=e=>{const o=[p[0],p[1]];for(let i=2;i<p.length;i+=2)if(i===p.length-2||Math.hypot(p[i]-o[o.length-2],p[i+1]-o[o.length-1])>e)o.push(p[i],p[i+1]);return o};
  return{b,shut:t.endsWith('Z'),lod:FINE.map(e=>e?thin(e):p)}})}
-const ready=()=>{shapes??={coast:rings(W.coast),around:rings(W.around),lines:rings(W.lines),home:W.countries.flatMap(c=>rings(c.d))};paper??=(i=>{i.src='countries/world.jpg';return i.decode().then(()=>createImageBitmap(i)).then(b=>paper=b).catch(()=>paper=i)})(new Image)};
+const ready=()=>{shapes??={coast:rings(W.coast),around:rings(W.around),lines:rings(W.lines),home:W.countries.flatMap(c=>rings(c.d))};const u=sheet();if(paperOf===u)return;paperOf=u;paper=null;const i=new Image,put=p=>{if(paperOf===u)paper=p};i.src=u;i.decode().then(()=>createImageBitmap(i)).then(put).catch(()=>put(i))};
 function fly(from){land1();const f=W?.countries.find(c=>c.id===view?.c.id)?.frame,cw=box.parentNode.clientWidth,ch=box.parentNode.clientHeight;
  if(!from||!f||matchMedia('(prefers-reduced-motion:reduce)').matches)return;ready();
  let dpr=Math.min(devicePixelRatio||1,1.5);const cv=sky=document.createElement('canvas'),x=cv.getContext('2d'),css=q=>getComputedStyle(box.querySelector(q)),sea=css('.sea').fill,veil=css('.veil').fill,edge=css('.c').stroke,al=css('.al').stroke,night=css('.bg').filter!=='none',map=$('map').style;
@@ -258,16 +263,16 @@ function fly(from){land1();const f=W?.countries.find(c=>c.id===view?.c.id)?.fram
  // a = what is in view now, b = what the country map shows, both as left, top and pixels per unit
  const ka=from.cw/from.w,kb=Math.min(cw/f[2],ch/f[3]),a=[from.x-from.w/2,from.y-from.h/2],b=[f[0]-cw/kb/2,f[1]-ch/kb/2],S=kb/ka,T=[(a[0]-b[0])*kb,(a[1]-b[1])*kb],same=!!view.c.proj;
  const ms=Math.min(800,450+75*Math.abs(Math.log(S))),smooth=t=>(t**=.8)*t*t*(t*(6*t-15)+10);
- const tw=W.w/TC,th=W.h/TR,tiles=[];if(cw*dpr/f[2]>3.2)for(let c=0;c<TC;c++)for(let r=0;r<TR;r++)if(c*tw<b[0]+cw/kb&&(c+1)*tw>b[0]&&r*th<b[1]+ch/kb&&(r+1)*th>b[1]){const i=new Image;i.src=`countries/world-${c}-${r}.jpg`;const o={c,r};i.decode().then(()=>o.i=i).catch(()=>{});tiles.push(o)}
+ const tw=W.w/TC,th=W.h/TR,tiles=[];if(cw*dpr/f[2]>3.2)for(let c=0;c<TC;c++)for(let r=0;r<TR;r++)if(c*tw<b[0]+cw/kb&&(c+1)*tw>b[0]&&r*th<b[1]+ch/kb&&(r+1)*th>b[1]){const i=new Image;i.src=sheet(c+'-'+r);const o={c,r};i.decode().then(()=>o.i=i).catch(()=>{});tiles.push(o)}
  const paint=t=>{const p=smooth(t),s=S**p,q=Math.abs(S-1)<.02?p:(s-1)/(S-1),k=ka*s,ox=T[0]*q-a[0]*k,oy=T[1]*q-a[1]*k;
   // the country map makes the same movement underneath, seen from the moment the world fades
   const fade=Math.max(0,(t-.72)/.28);if(fade&&same)map.transform=`translate(${T[0]*(q-s/S)}px,${T[1]*(q-s/S)}px) scale(${s/S})`;cv.style.opacity=1-fade*fade*(3-2*fade);
   const l=-ox/k,u=-oy/k,R=l+cw/k,D=u+ch/k,lv=FINE.findLastIndex(e=>e*k<1.5);
   const trace=g=>{x.beginPath();for(const r of g){const[e,f,g,h]=r.b;if(e>R||g<l||f>D||h<u||Math.max(g-e,h-f)*k<2.5)continue;const o=r.lod[lv];x.moveTo(o[0],o[1]);for(let i=2;i<o.length;i+=2)x.lineTo(o[i],o[i+1]);if(r.shut)x.closePath()}};
   x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.fillStyle=sea;x.fillRect(0,0,cv.width,cv.height);x.setTransform(k*dpr,0,0,k*dpr,ox*dpr,oy*dpr);
-  if(paper&&!paper.then)x.drawImage(paper,0,0,W.w,W.h);if(k*dpr>3)for(const o of tiles)if(o.i)x.drawImage(o.i,o.c*tw,o.r*th,tw+(o.c<TC-1?.19:0),th+(o.r<TR-1?.19:0));
+  if(paper)x.drawImage(paper,0,0,W.w,W.h);if(k*dpr>3)for(const o of tiles)if(o.i)x.drawImage(o.i,o.c*tw,o.r*th,tw+(o.c<TC-1?.19:0),th+(o.r<TR-1?.19:0));
   if(night){x.fillStyle='rgba(0,0,0,.22)';x.fillRect(l,u,R-l,D-u)}
-  trace(shapes.around);x.globalAlpha=.6;x.fillStyle=veil;x.fill();x.globalAlpha=1;
+  trace(shapes.around);x.globalAlpha=flat()?.35:.6;x.fillStyle=veil;x.fill();x.globalAlpha=1;
   trace(shapes.coast);x.rect(l-1,u-1,R-l+2,D-u+2);x.fillStyle=sea;x.fill('evenodd');
   x.lineJoin='round';x.lineWidth=1/k;x.strokeStyle=al;trace(shapes.lines);x.stroke();x.lineWidth=1.4/k;x.strokeStyle=edge;trace(shapes.home);x.stroke()};
  map.willChange='transform';paint(0);let t=0,was=0,n=0,sum=0;
@@ -279,7 +284,7 @@ function fly(from){land1();const f=W?.countries.find(c=>c.id===view?.c.id)?.fram
 for(const e of ['pointerdown','keydown','resize'])addEventListener(e,()=>{if(sky)land1()},true);
 async function earth(){if(B.contains('earth')||B.contains('busy')||!C)return;try{await world()}catch{$('globe').textContent='Wereldkaart laadt niet, klik nog eens';return}$('globe').textContent='Wereldkaart';
  if(!box.firstChild){const put=f=>W.countries.map(f).join(''),a=c=>`class="c" data-c="${esc(c.id)}"`;
-  box.innerHTML=`<svg role="group" aria-label="Wereldkaart"><g class="bg"><image href="countries/world.jpg" width="${W.w}" height="${W.h}" preserveAspectRatio="none"/></g><path class="veil" d="${W.around}"/><path class="sea" d="M-4000-4000H5000V5000H-4000Z${W.coast}"/><path class="al" d="${W.lines}"/>${put(c=>`<path ${a(c)} tabindex="0" role="button" aria-label="${esc(named(c.id))}" d="${c.d}"/>`)}${put(c=>`<circle ${a(c)} cx="${c.at[0]}" cy="${c.at[1]}"/>`)}</svg>`;
+  box.innerHTML=`<svg role="group" aria-label="Wereldkaart"><g class="bg">${base()}</g><path class="veil" d="${W.around}"/><path class="sea" d="M-4000-4000H5000V5000H-4000Z${W.coast}"/><path class="al" d="${W.lines}"/>${put(c=>`<path ${a(c)} tabindex="0" role="button" aria-label="${esc(named(c.id))}" d="${c.d}"/>`)}${put(c=>`<circle ${a(c)} cx="${c.at[0]}" cy="${c.at[1]}"/>`)}</svg>`;
   const k=box.querySelectorAll('circle');W.countries.forEach((c,i)=>c.dot=k[i])}
  $('back').textContent=(round&&!round.over?'Verder met ':'Terug naar ')+C.name;$('lost').textContent='';land1();B.add('earth');setTimeout(()=>{try{ready()}catch{}},400);
  const now=W.countries.find(c=>c.id===view?.c.id);

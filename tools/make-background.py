@@ -24,7 +24,7 @@ if style == 'flat':
     at = [-12, -1, 3, 9, 22, 36]
     tint = np.array([[247, 240, 224], [243, 239, 217], [226, 240, 208], [200, 236, 200], [170, 223, 182], [148, 211, 162]])
     lut = np.stack([np.interp(np.arange(-12, 41), at, tint[:, i]) for i in range(3)], 1).round().astype(np.uint8)
-    out = lut[v + 12]; out[f.min(2) > 236] = 252
+    out = lut[v + 12]; out[(f.min(2) > 236) | (f.min(2) > 200) & (f[..., 2] > f[..., 0] + 4)] = 252  # ice, and the white sea of the source
     im = Image.fromarray(out)
 else:
     im = im.point([round(255 * (i / 255) ** .72) for i in range(256)] * 3)

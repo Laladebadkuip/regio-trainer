@@ -97,4 +97,4 @@ Verander een `id` van een meta, zone of vraag niet meer als het land online staa
 
 `node $T/build-world.mjs` (in de werkmap) maakt `site/countries/world.json` uit `index.json` en de `iso` van elk land. Draai het opnieuw als er een land bij komt en neem `world.json` mee bij het bijwerken. Een land dat er niet in staat, werkt gewoon via het menu maar is op de wereldkaart niet te klikken.
 
-De reliëfachtergrond (`world.jpg` en de scherpere stukken `world-<kolom>-<rij>.jpg`) komt uit `world-background.sh <werkmap>`. Die hoeft niet opnieuw als er alleen een land bij komt.
+De reliëfachtergrond (`world.jpg` en de scherpere stukken `world-<kolom>-<rij>.jpg`) komt uit `world-background.sh <werkmap>`. Die hoeft niet opnieuw als er alleen een land bij komt. De wereldkaart heeft dezelfde twee stijlen als de landen: `world*.jpg` is reliëf, `world-flat*.jpg` is Google-stijl. Met `relief` of `flat` erachter maak je er maar één.
