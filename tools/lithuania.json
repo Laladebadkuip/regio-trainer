@@ -36,13 +36,19 @@
    "zones": [
     {
      "id": "oost",
-     "name": "Oosten en zuiden, met Kaunas",
+     "name": "Oosten en zuiden",
      "provinces": [
       "LT-UT",
       "LT-VL",
       "LT-AL",
       "LT-PN",
-      "LT-MR",
+      "LT-MR"
+     ]
+    },
+    {
+     "id": "midden",
+     "name": "Kaunas",
+     "provinces": [
       "LT-KU"
      ]
     },
@@ -61,11 +67,14 @@
     {
      "id": "metaal",
      "name": "Metalen plaatjes op de paal",
+     "images": [
+      "lithuania-metaal.jpg"
+     ],
      "zones": [
       "oost"
      ],
-     "images": [
-      "lithuania-metaal.jpg"
+     "light": [
+      "midden"
      ]
     }
    ]

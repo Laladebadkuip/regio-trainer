@@ -6,7 +6,7 @@ const C = process.argv[2], site = path.resolve(import.meta.dirname, '../site'), 
 fs.cpSync(site, dir, { recursive: true }); fs.writeFileSync(dir + '/countries/index.json', JSON.stringify([{ id: C, name: C }]));
 const D = JSON.parse(fs.readFileSync(`${dir}/countries/${C}.json`)); let bad = 0; const fail = t => { bad++; console.log('PROBLEEM', t) };
 // one answer is one area, cut up only where another answer overlaps it
-for (const m of D.metas) { const seen = {}; for (const z of m.zones) { const by = (m.questions ?? []).filter(q => q.zones.includes(z.id) || q.light?.includes(z.id)).map(q => q.id).join(' + '); if (by && seen[by]) fail(`${m.id}: ${seen[by]} and ${z.id} should be one area (${by})`); seen[by] = z.id } }
+for (const m of D.metas) { const seen = {}; for (const z of m.zones) { const by = (m.questions ?? []).flatMap(q => [q.zones.includes(z.id) && q.id, q.light?.includes(z.id) && q.id + ' (light)']).filter(Boolean).join(' + '); if (by && seen[by]) fail(`${m.id}: ${seen[by]} and ${z.id} should be one area (${by})`); seen[by] = z.id } }
 for (const m of D.metas) for (const q of m.questions ?? []) { if (q.zones.length + (q.light?.length ?? 0) > 3) fail(`${q.id}: more than 3 areas`); if (!q.name) fail(`${q.id}: no name`); if (!q.cue && !q.images?.length) fail(`${q.id}: no picture and no cue`);
   for (const i of q.images ?? []) if (!fs.existsSync(`${dir}/countries/${i}`)) fail('missing picture ' + i) }
 const srv = spawn('node_modules/.bin/http-server', [dir, '-p', port, '-s', '-c-1'], { stdio: 'ignore' }); await new Promise(r => setTimeout(r, 1500));
@@ -19,12 +19,20 @@ try { for (const m of D.metas) {
   const hit = async id => { const z = m.zones.find(z => z.id === id), pt = await g.evaluate(([x, y]) => { const q = new DOMPoint(x, y).matrixTransform(document.querySelector('svg').getScreenCTM()); return [q.x, q.y] }, z.at);
     await g.mouse.move(...pt); if (await g.evaluate(([x, y]) => document.elementFromPoint(x, y)?.dataset?.z, pt) !== id) fail(`${m.id}: label point of ${id} is outside its zone; set labelAt`);
     await g.evaluate(id => [...document.querySelectorAll('.z')].find(e => e.dataset.z === id).dispatchEvent(new MouseEvent('click', { bubbles: true, detail: 1 })), id) };
-  await g.click('#start'); const now = () => g.evaluate(() => document.getElementById('stop').textContent === 'Stoppen' ? Object.entries(localStorage).filter(([k]) => k.startsWith('rt-round:')).map(([, v]) => JSON.parse(v)?.q[0]?.[1])[0] : null);
-  let n = 0, id; while ((id = await now()) && n++ < qs.length + 3) { const q = qs.find(q => q.id === id);
-    if (n === 1) { const w = m.zones.find(z => !q.zones.includes(z.id) && !q.also?.includes(z.id)); if (!w) fail(`${q.id}: no wrong area possible`); else await hit(w.id); await g.screenshot({ path: `${C}-${m.id}-fout.png` }) }
+  await g.click(D.metas.length > 1 ? '#sel' : '#start'); const now = () => g.evaluate(() => document.getElementById('stop').textContent === 'Stoppen' ? Object.entries(localStorage).filter(([k]) => k.startsWith('rt-round:')).map(([, v]) => JSON.parse(v)?.q[0]?.[1])[0] : null);
+  let n = 0, id, missed = 0; while ((id = await now()) && n++ < qs.length + 3) { const q = qs.find(q => q.id === id);
+    let wrong = 0; if (!missed) { const w = m.zones.find(z => !q.zones.includes(z.id) && !q.also?.includes(z.id)); if (w) { wrong = missed = 1; await hit(w.id); await g.screenshot({ path: `${C}-${m.id}-fout.png` }) } }
+    const edge = () => g.evaluate(() => document.getElementById('map').className.trim());
+    if (await edge() !== (q.light ? 'play dark' : 'play')) fail(`${q.id}: outline is "${await edge()}"`);
+    if (!wrong && q.light) await g.screenshot({ path: `${C}-${m.id}-donker.png` });
     for (const z of q.zones) await hit(z);
-    if (n > 1) { for (const z of q.light ?? []) await hit(z) } }
+    if (!wrong && q.light) { if (await edge() !== 'play light') fail(`${q.id}: no orange outline`); await g.screenshot({ path: `${C}-${m.id}-licht.png` }); for (const z of q.light) await hit(z) } }
+  // the last right answer stays green for a moment, then the end screen comes with a button to start again
+  if (!await g.evaluate(() => document.querySelector('.play .z.ok') && document.getElementById('stop').textContent === 'Stoppen')) fail(`${m.id}: no green after the last answer`);
+  await g.waitForSelector('#again:not([hidden])', { timeout: 3000 }).catch(() => fail(`${m.id}: no button to start again`));
+  if (!missed) fail(`${m.id}: no wrong area possible`);
   const end = await g.evaluate(() => document.getElementById('cue').textContent), want = `${qs.length - 1}/${qs.length}`;
-  if (end !== want) fail(`${m.id}: round ended with ${end}, expected ${want}`); else console.log('ok', m.id, end, `${m.zones.length} zones`); await c.close() } }
+  if (end !== want) fail(`${m.id}: round ended with ${end}, expected ${want}`); else console.log('ok', m.id, end, `${m.zones.length} zones`);
+  await g.click('#again'); if (await g.evaluate(() => document.getElementById('left').textContent) !== `Nog ${qs.length} te gaan`) fail(`${m.id}: starting again does not work`); await c.close() } }
 finally { await b.close(); srv.kill(); fs.rmSync(dir, { recursive: true }) }
 console.log(bad ? `${bad} problems` : 'all good', `screenshots: ${process.cwd()}/${C}-*.png`); process.exit(bad ? 1 : 0);

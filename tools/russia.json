@@ -92,7 +92,7 @@
    "zones": [
     {
      "id": "rood",
-     "name": "Oosten en midden",
+     "name": "Oosten",
      "provinces": [
       "KYA-n",
       "KYA-s",
@@ -109,7 +109,13 @@
       "RU-CHU",
       "RU-KAM",
       "RU-KK",
-      "RU-TY",
+      "RU-TY"
+     ]
+    },
+    {
+     "id": "licht",
+     "name": "Overgang",
+     "provinces": [
       "RU-YAN",
       "RU-TOM",
       "RU-NVS",
@@ -192,11 +198,14 @@
     {
      "id": "lariks",
      "name": "Siberische lariks",
+     "images": [
+      "russia-lariks.jpg"
+     ],
      "zones": [
       "rood"
      ],
-     "images": [
-      "russia-lariks.jpg"
+     "light": [
+      "licht"
      ]
     }
    ]
@@ -220,7 +229,13 @@
       "RU-KHM",
       "RU-X01~",
       "RU-SA",
-      "KYA-n",
+      "KYA-n"
+     ]
+    },
+    {
+     "id": "licht",
+     "name": "Strook eronder",
+     "provinces": [
       "RU-KR",
       "RU-NGR",
       "RU-PSK",
@@ -312,11 +327,14 @@
     {
      "id": "wilgenroosje",
      "name": "Wilgenroosje (fireweed)",
+     "images": [
+      "russia-wilgenroosje.jpg"
+     ],
      "zones": [
       "rood"
      ],
-     "images": [
-      "russia-wilgenroosje.jpg"
+     "light": [
+      "licht"
      ]
     }
    ]
@@ -328,7 +346,7 @@
    "zones": [
     {
      "id": "rood",
-     "name": "Oosten, vanaf Koergan",
+     "name": "Oosten",
      "provinces": [
       "KYA-n",
       "KYA-s",
@@ -351,7 +369,13 @@
       "RU-TOM",
       "RU-ALT",
       "RU-AL",
-      "RU-KEM",
+      "RU-KEM"
+     ]
+    },
+    {
+     "id": "licht",
+     "name": "Rond Koergan",
+     "provinces": [
       "RU-TYU",
       "RU-KGN"
      ]
@@ -428,11 +452,14 @@
     {
      "id": "dun-paaltje",
      "name": "Heel dun paaltje op een stok",
+     "images": [
+      "russia-dun-paaltje.jpg"
+     ],
      "zones": [
       "rood"
      ],
-     "images": [
-      "russia-dun-paaltje.jpg"
+     "also": [
+      "licht"
      ]
     }
    ]

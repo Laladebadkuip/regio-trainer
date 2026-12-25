@@ -47,7 +47,7 @@
    "zones": [
     {
      "id": "noordwest",
-     "name": "Noorden, tot en met Lima",
+     "name": "Noordwesten",
      "provinces": [
       "PE-TUM",
       "PE-PIU",
@@ -55,9 +55,21 @@
       "PE-LAL",
       "PE-CAJ",
       "PE-AMA",
-      "PE-SAM",
+      "PE-SAM"
+     ]
+    },
+    {
+     "id": "amazone",
+     "name": "Loreto en Ucayali",
+     "provinces": [
       "PE-LOR",
-      "PE-UCA",
+      "PE-UCA"
+     ]
+    },
+    {
+     "id": "midden",
+     "name": "Áncash tot Lima en Junín",
+     "provinces": [
       "PE-ANC",
       "PE-HUC",
       "PE-LIM",
@@ -99,21 +111,29 @@
     {
      "id": "gebouwen",
      "name": "Overhangende daken op houten palen",
+     "images": [
+      "peru-gebouwen.jpg"
+     ],
      "zones": [
       "noordwest"
      ],
-     "images": [
-      "peru-gebouwen.jpg"
+     "light": [
+      "amazone",
+      "midden"
      ]
     },
     {
      "id": "tuktuk",
      "name": "Tuktuks met open voorkant",
-     "zones": [
-      "noordwest"
-     ],
      "images": [
       "peru-tuktuk.jpg"
+     ],
+     "zones": [
+      "noordwest",
+      "amazone"
+     ],
+     "light": [
+      "midden"
      ]
     }
    ]

@@ -160,7 +160,13 @@
       "BG-20",
       "BG-28",
       "BG-02",
-      "BG-26",
+      "BG-26"
+     ]
+    },
+    {
+     "id": "overgang",
+     "name": "Stara Zagora en Kardzhali",
+     "provinces": [
       "BG-24",
       "BG-09"
      ]
@@ -179,23 +185,26 @@
     {
      "id": "tape",
      "name": "Tape op een korte antenne",
+     "images": [
+      "bulgaria-tape.jpg"
+     ],
      "zones": [
       "oosten",
       "noordrand"
      ],
-     "images": [
-      "bulgaria-tape.jpg"
+     "light": [
+      "overgang"
      ]
     },
     {
      "id": "onzichtbaar",
      "name": "Onzichtbare auto (generatie 4)",
+     "images": [
+      "bulgaria-onzichtbaar.jpg"
+     ],
      "zones": [
       "westen",
       "noordrand"
-     ],
-     "images": [
-      "bulgaria-onzichtbaar.jpg"
      ]
     }
    ]

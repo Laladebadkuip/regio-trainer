@@ -119,53 +119,55 @@
     {
      "id": "zwart",
      "name": "Zwarte stickers op palen",
-     "zones": [
-      "schiereiland",
-      "sarawak",
-      "sabah"
-     ],
      "images": [
       "malaysia-zwart.jpg"
+     ],
+     "zones": [
+      "schiereiland"
+     ],
+     "light": [
+      "sarawak",
+      "sabah"
      ]
     },
     {
      "id": "wit",
      "name": "Witte stickers op elektriciteitspalen",
-     "zones": [
-      "sarawak"
-     ],
      "images": [
       "malaysia-wit.jpg"
+     ],
+     "zones": [
+      "sarawak"
      ]
     },
     {
      "id": "rondjes",
      "name": "Lantaarnpaal met twee kleine rondjes op de steun",
-     "zones": [
-      "schiereiland"
-     ],
      "images": [
       "malaysia-rondjes.jpg"
+     ],
+     "zones": [
+      "schiereiland"
      ]
     },
     {
      "id": "driehoek",
      "name": "Lantaarnpaal met een driehoekige metalen steun",
-     "zones": [
-      "schiereiland"
-     ],
      "images": [
       "malaysia-driehoek.jpg"
+     ],
+     "zones": [
+      "schiereiland"
      ]
     },
     {
      "id": "dubbel",
      "name": "Dunne metalen paal met twee evenwijdige toppen",
-     "zones": [
-      "sabah"
-     ],
      "images": [
       "malaysia-dubbel.jpg"
+     ],
+     "zones": [
+      "sabah"
      ]
     }
    ]

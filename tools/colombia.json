@@ -56,9 +56,15 @@
     },
     {
      "id": "cordoba",
-     "name": "Antioquia en Córdoba",
+     "name": "Córdoba",
      "provinces": [
-      "CO-COR",
+      "CO-COR"
+     ]
+    },
+    {
+     "id": "antioquia",
+     "name": "Antioquia",
+     "provinces": [
       "CO-ANT"
      ]
     },
@@ -118,41 +124,44 @@
     {
      "id": "droog",
      "name": "Droog noorden met wit zand",
-     "zones": [
-      "noorden"
-     ],
      "images": [
       "colombia-droog.jpg"
+     ],
+     "zones": [
+      "noorden"
      ]
     },
     {
      "id": "llanos",
      "name": "Llanos",
-     "zones": [
-      "llanos"
-     ],
      "images": [
       "colombia-llanos.jpg"
+     ],
+     "zones": [
+      "llanos"
      ]
     },
     {
      "id": "kust",
      "name": "Pacifische kust",
-     "zones": [
-      "pacific"
-     ],
      "images": [
       "colombia-kust.jpg"
+     ],
+     "zones": [
+      "pacific"
      ]
     },
     {
      "id": "paal",
      "name": "Paalmarkering met lang geel middenstuk",
-     "zones": [
-      "cordoba"
-     ],
      "images": [
       "colombia-paal.jpg"
+     ],
+     "zones": [
+      "antioquia"
+     ],
+     "light": [
+      "cordoba"
      ]
     }
    ]

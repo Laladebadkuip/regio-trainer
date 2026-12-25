@@ -89,9 +89,15 @@
     },
     {
      "id": "madhya",
-     "name": "Maharashtra, Chhattisgarh en Madhya Pradesh",
+     "name": "Madhya Pradesh",
      "provinces": [
-      "IN-MP",
+      "IN-MP"
+     ]
+    },
+    {
+     "id": "chhattisgarh",
+     "name": "Maharashtra en Chhattisgarh",
+     "provinces": [
       "IN-CT",
       "IN-MH"
      ]
@@ -121,21 +127,24 @@
     {
      "id": "tuktuk",
      "name": "Gele tuktuks met een zwart dak",
-     "zones": [
-      "telangana"
-     ],
      "images": [
       "india-tuktuk.jpg"
+     ],
+     "zones": [
+      "telangana"
      ]
     },
     {
      "id": "paaltop",
      "name": "Omgekeerde driehoek onder de paaltop",
-     "zones": [
-      "madhya"
-     ],
      "images": [
       "india-paaltop.jpg"
+     ],
+     "zones": [
+      "chhattisgarh"
+     ],
+     "light": [
+      "madhya"
      ]
     }
    ]
@@ -199,9 +208,15 @@
     },
     {
      "id": "goa",
-     "name": "Zuiden, met Goa",
+     "name": "Goa",
      "provinces": [
-      "IN-GA",
+      "IN-GA"
+     ]
+    },
+    {
+     "id": "zuiden",
+     "name": "Zuiden",
+     "provinces": [
       "IN-TG",
       "IN-AP",
       "IN-KA",
@@ -216,11 +231,14 @@
     {
      "id": "dakpannen",
      "name": "Feloranje platte dakpannen met een richel",
-     "zones": [
-      "goa"
-     ],
      "images": [
       "india-dakpannen.jpg"
+     ],
+     "zones": [
+      "zuiden"
+     ],
+     "also": [
+      "goa"
      ]
     }
    ]

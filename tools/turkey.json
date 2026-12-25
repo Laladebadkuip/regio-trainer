@@ -216,23 +216,6 @@
       "TR-77",
       "TR-78",
       "TR-81",
-      "TR-52",
-      "TR-58",
-      "TR-28",
-      "TR-61",
-      "TR-53",
-      "TR-08",
-      "TR-29",
-      "TR-69",
-      "TR-24",
-      "TR-44",
-      "TR-46"
-     ]
-    },
-    {
-     "id": "zuidwestkust",
-     "name": "Zuidwestkust",
-     "provinces": [
       "TR-48",
       "TR-07"
      ]
@@ -257,11 +240,34 @@
      ]
     },
     {
+     "id": "oostrand",
+     "name": "Band ten oosten van het midden",
+     "provinces": [
+      "TR-52",
+      "TR-58",
+      "TR-28",
+      "TR-61",
+      "TR-53",
+      "TR-08",
+      "TR-29",
+      "TR-69",
+      "TR-24",
+      "TR-44",
+      "TR-46"
+     ]
+    },
+    {
      "id": "van",
      "name": "Rond het Vanmeer",
      "provinces": [
       "TR-65",
-      "TR-13",
+      "TR-13"
+     ]
+    },
+    {
+     "id": "vanrand",
+     "name": "Rand rond Van",
+     "provinces": [
       "TR-04",
       "TR-49",
       "TR-30",
@@ -285,33 +291,37 @@
     {
      "id": "pannen",
      "name": "Dakpannen",
-     "zones": [
-      "west",
-      "zuidwestkust"
-     ],
      "images": [
       "turkey-pannen.jpg"
+     ],
+     "zones": [
+      "west"
+     ],
+     "light": [
+      "oostrand"
      ]
     },
     {
      "id": "plat",
      "name": "Platte daken",
-     "zones": [
-      "zuidkust",
-      "zuidwestkust"
-     ],
      "images": [
       "turkey-plat.jpg"
+     ],
+     "zones": [
+      "zuidkust"
      ]
     },
     {
      "id": "piramide",
      "name": "Lage piramidedaken van plaatmetaal",
+     "images": [
+      "turkey-piramide.jpg"
+     ],
      "zones": [
       "van"
      ],
-     "images": [
-      "turkey-piramide.jpg"
+     "light": [
+      "vanrand"
      ]
     }
    ]
@@ -323,7 +333,7 @@
    "zones": [
     {
      "id": "noordoost",
-     "name": "Oosten en noordoosten",
+     "name": "Noordoosten",
      "provinces": [
       "TR-75",
       "TR-36",
@@ -342,7 +352,13 @@
       "TR-49",
       "TR-12",
       "TR-13",
-      "TR-62",
+      "TR-62"
+     ]
+    },
+    {
+     "id": "band",
+     "name": "Band rond het noordoosten",
+     "provinces": [
       "TR-52",
       "TR-58",
       "TR-44",
@@ -431,11 +447,14 @@
     {
      "id": "metaal",
      "name": "Metalen daken",
+     "images": [
+      "turkey-metaal.jpg"
+     ],
      "zones": [
       "noordoost"
      ],
-     "images": [
-      "turkey-metaal.jpg"
+     "light": [
+      "band"
      ]
     }
    ]

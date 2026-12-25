@@ -173,12 +173,14 @@
     {
      "id": "sorghum",
      "name": "Sorghumvelden",
-     "zones": [
-      "santafe",
-      "buenosaires"
-     ],
      "images": [
       "argentina-sorghum.jpg"
+     ],
+     "zones": [
+      "santafe"
+     ],
+     "light": [
+      "buenosaires"
      ],
      "also": [
       "entrerios"
@@ -187,17 +189,19 @@
     {
      "id": "mais",
      "name": "Maïsvelden",
-     "zones": [
-      "santafe",
-      "santiago"
-     ],
      "images": [
       "argentina-mais.jpg"
      ],
+     "zones": [
+      "santiago",
+      "santafe"
+     ],
+     "light": [
+      "buenosaires"
+     ],
      "also": [
       "noordwest",
-      "cuyo",
-      "buenosaires"
+      "cuyo"
      ]
     }
    ],
@@ -231,17 +235,17 @@
     },
     {
      "id": "santiago",
-     "name": "Santiago del Estero",
+     "name": "Córdoba en Santiago del Estero",
      "provinces": [
-      "AR-G"
+      "AR-G",
+      "AR-X"
      ]
     },
     {
      "id": "santafe",
-     "name": "Córdoba en Santa Fe",
+     "name": "Santa Fe",
      "provinces": [
-      "AR-S",
-      "AR-X"
+      "AR-S"
      ]
     },
     {

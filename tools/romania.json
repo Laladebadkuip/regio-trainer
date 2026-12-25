@@ -98,23 +98,27 @@
     {
      "id": "oranje",
      "name": "Bijna alle huizen hebben oranje dakpannen",
-     "zones": [
-      "west",
-      "midden"
-     ],
      "images": [
       "romania-oranje.jpg"
+     ],
+     "zones": [
+      "west"
+     ],
+     "light": [
+      "midden"
      ]
     },
     {
      "id": "metaal",
      "name": "Bijna alle huizen hebben metalen daken of plastic nepdakpannen",
-     "zones": [
-      "oost",
-      "midden"
-     ],
      "images": [
       "romania-metaal.jpg"
+     ],
+     "zones": [
+      "oost"
+     ],
+     "light": [
+      "midden"
      ]
     }
    ]

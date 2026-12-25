@@ -34,18 +34,19 @@ main[data-style=flat]{background:light-dark(#90daee,#17435c)}main[data-style=fla
 .z{fill:#fff;fill-opacity:0;pointer-events:all;stroke:var(--edge);stroke-width:2;stroke-linejoin:round;vector-effect:non-scaling-stroke;outline:none}
 .play .z{cursor:pointer}.play .z:hover,.play .z:focus-visible{fill-opacity:.45}
 .play .z.todo{fill:#3df07f;fill-opacity:.8;stroke-width:3}.play .z.todo:hover{fill:#3df07f;fill-opacity:1}
+/* a meta with a lot of light red asks twice: every outline is dark red for the main area, then orange for where it is less common */
+.play.dark .z{stroke:#b00020;stroke-width:4}.play.light .z{stroke:#ff8a00;stroke-width:4}
 .play .z.also,.play .z.also:hover{fill:#ffd23d;fill-opacity:.7}
-.play .z.todo2{fill:#ffd23d;fill-opacity:.45;stroke-width:3}
-.z.show2{fill:#ffd23d;fill-opacity:.7}.z.show{fill:#ff7a00;fill-opacity:.6}
-.play .z.ok,.play .z.ok:hover{fill:var(--ok);fill-opacity:.8}.play .z.bad,.play .z.bad:hover{fill:var(--bad);fill-opacity:.8}
+.z.show{fill:#c8102e;fill-opacity:.65}.z.show2{fill:#ff8a00;fill-opacity:.6}
+.z.ok,.play .z.ok:hover{fill:var(--ok);fill-opacity:.8}.play .z.bad,.play .z.bad:hover{fill:var(--bad);fill-opacity:.8}
 /* the world map lies over the country map, which keeps its state underneath */
 #world,#earth{display:none}.earth #world{display:block}.earth #earth{display:grid}.earth :is(#home,#quiz,#map,#style,#globe,#chip){display:none}
 #globe{position:absolute;left:16px;top:16px;z-index:2;width:auto;background:var(--panel);border:0;min-height:52px;border-radius:10px}
 #world{position:absolute;inset:0;cursor:grab;touch-action:none}#world.drag,#world.drag .c{cursor:grabbing}.earth.busy #world{pointer-events:none}.earth.busy section{opacity:1}
 #map{position:absolute;inset:0;transform-origin:0 0}#sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.c{fill:#fff;fill-opacity:0;pointer-events:all;stroke:var(--edge);stroke-width:1.4;stroke-linejoin:round;vector-effect:non-scaling-stroke;cursor:pointer;outline:none}circle.c{r:calc(var(--u)*5px);fill-opacity:1}.c.now{fill:#ffb05c;fill-opacity:.75}.c.on,.c:focus-visible{fill:var(--go);fill-opacity:.7}
+.c{fill:#fff;fill-opacity:0;pointer-events:all;stroke:var(--edge);stroke-width:1.4;stroke-linejoin:round;vector-effect:non-scaling-stroke;cursor:pointer;outline:none}circle.c{r:calc(var(--u)*5px);fill-opacity:1}.c.on,.c:focus-visible{fill:var(--go);fill-opacity:.7}
 #world .sea{fill:var(--sea);fill-rule:evenodd;pointer-events:none}#world .veil{fill-opacity:.6}
-@keyframes hit{from{fill:var(--ok);fill-opacity:.85}}.play .z.hit{animation:hit .5s ease-out}@media(prefers-reduced-motion:reduce){.play .z.hit{animation:none}}
+@keyframes hit{from{fill:var(--ok);fill-opacity:.85}}.flash{fill:var(--ok);fill-opacity:0;pointer-events:none;animation:hit .7s ease-out}
 .pv{fill:none;stroke:var(--edge);stroke-opacity:.28;stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:none}
 text{font:800 46px Overpass,system-ui,sans-serif;text-anchor:middle;dominant-baseline:central;fill:#101c40;stroke:#fff;stroke-width:7;stroke-linejoin:round;paint-order:stroke;pointer-events:none}text.w{fill:#fff;stroke:#101c40}
 #chip{position:fixed;left:0;top:0;pointer-events:none;background:#101c40;color:#fff;font-weight:800;font-size:34px;line-height:1;padding:10px 14px 6px;border-radius:8px;border:2px solid #fff;z-index:5}
@@ -58,6 +59,7 @@ text{font:800 46px Overpass,system-ui,sans-serif;text-anchor:middle;dominant-bas
  <section id="home">
   <div><h2>Metas</h2><div id="metas"></div></div>
   <button class="main" id="start">Start met alles</button>
+  <button id="sel">Start met selectie</button>
   <button id="weak">Alleen wat ik nog niet ken</button>
   <details class="tips" id="tips" open hidden><summary>Goed om te weten</summary><ul></ul></details>
   <div><h2 id="sum">Voortgang</h2><div class="rows" id="rows"></div></div>
@@ -69,7 +71,7 @@ text{font:800 46px Overpass,system-ui,sans-serif;text-anchor:middle;dominant-bas
   <div><p id="ask"></p><div id="cue"></div><img id="photo" alt="Landschap om te raden" hidden><p class="soft" id="note"></p></div>
   <p id="msg" role="status"></p>
   <div><h2 id="left"></h2><div class="bar"><i id="done"></i></div></div>
-  <div class="end"><button id="stop">Stoppen</button><details class="tips" id="help" hidden><summary></summary><ul></ul></details></div>
+  <div class="end"><button class="main" id="again" hidden>Opnieuw starten</button><button id="stop">Stoppen</button><details class="tips" id="help" hidden><summary></summary><ul></ul></details></div>
  </section>
  <section id="earth">
   <div><h2 id="which">Kies een land</h2><p>Klik op een land met een donkere rand om het te trainen. Scroll om in te zoomen en sleep om te schuiven.</p></div>
@@ -86,7 +88,7 @@ const NEED=3,cache={};
 const rk=()=>'rt-round:'+C.id;
 let list=[],C,view,prog=store.get('rt-progress',{}),picked=store.get('rt-picked',{}),round=null,wait=null,last='',found=[],lit=[],remote=null,busy=false,dirty=new Set(),sure=0;
 // progress: {"brazil:area-1:4":{lv,ok,bad,t}}; lv = times right in a row on the first try
-// questions: [{id,name,images,zones:[zone ids],light:[zones where it is seen less, clicked after all of zones and not scored],also:[never asked, not counted as wrong]}]; a meta without them asks each zone by its cue
+// questions: [{id,name,images,zones:[zone ids],light:[light red zones, only where there is a lot of it: clicked after all of zones and not scored],also:[never asked, not counted as wrong]}]; a meta without them asks each zone by its cue
 const qs=m=>m.questions||(m.auto??=m.zones.filter(z=>z.cue).map(z=>({id:z.id,cue:z.cue,name:z.names.join(', '),zones:[z.id]})));
 const zone=(m,id)=>m.zones.find(z=>z.id===id),where=(m,q)=>q.zones.map(i=>zone(m,i).names.join(', ')).join(', ');
 const key=(m,z)=>`${m.c.id}:${m.mid}:${z.id}`,lvl=(m,z)=>prog[key(m,z)]?.lv||0;
@@ -94,7 +96,7 @@ const key=(m,z)=>`${m.c.id}:${m.mid}:${z.id}`,lvl=(m,z)=>prog[key(m,z)]?.lv||0;
 const chosen=()=>C.metas.filter(m=>picked[C.id]?picked[C.id].includes(m.id):C.whole||m===C.metas[0]);
 
 function draw(m,labels){const K=m.c;
- if(!labels&&view===m&&$('map').className==='play'){document.querySelectorAll('.z').forEach(z=>z.classList.remove('ok','todo','todo2','bad','hit','also'));$('labels').replaceChildren();return}
+ if(!labels&&view===m&&$('map').classList.contains('play')){document.querySelectorAll('.z').forEach(z=>z.classList.remove('ok','todo','bad','also'));$('labels').replaceChildren();return}
  const moved=view?.c!==K;view=m;if(moved)styles();
  $('map').className=labels?'':'play';
  $('map').innerHTML=`<svg viewBox="${K.view.join(' ')}" role="group" aria-label="Kaart van ${esc(K.name)}">${K.bg?`<defs><clipPath id="land"><path d="${K.around}"/>${m.zones.map(z=>`<path d="${z.d}"/>`).join('')}</clipPath></defs>`:''}<path class="around" d="${K.around}"/>${K.bg?`<g clip-path="url(#land)"><image class="bg" href="countries/${esc(look().src)}" x="${K.bg.x}" y="${K.bg.y}" width="${K.bg.w}" height="${K.bg.h}" preserveAspectRatio="none"/></g><path class="veil" d="${K.around}"/>`:''}<path class="al" d="${K.aroundLines}"/>`+
@@ -115,54 +117,61 @@ function panel(){$('home').className=C.whole?'whole':'';const ms=chosen();tips('
  const all=ms.flatMap(m=>qs(m).map(z=>[m,z])),known=all.filter(([m,z])=>lvl(m,z)>=NEED).length;
  $('sum').textContent=`Je kent ${known} van de ${all.length}`;
  $('rows').innerHTML=C.whole?ms.map(m=>{const q=qs(m),n=q.filter(z=>lvl(m,z)>=NEED).length;return`<div class="row wide" tabindex="0" data-m2="${esc(m.id)}"><b>${esc(full(m))}</b><div class="bar"><i style="width:${n/q.length*100}%"></i></div><span>${n} van ${q.length}</span></div>`}).join(''):ms.map(m=>(ms.length>1?`<p class="soft">${esc(m.name)}</p>`:'')+qs(m).map(z=>{const p=prog[key(m,z)],l=lvl(m,z);return`<div class="row ${(n=>n>5||!z.cue?'wide':n>2?'mid':'')(Math.max(...qs(m).map(q=>(q.cue||'').length)))}" tabindex="0" data-m2="${esc(m.id)}" data-q="${esc(z.id)}"><b>${esc(z.cue||z.name)}</b><div class="bar"><i style="width:${l/NEED*100}%"></i></div><span>${!p?'nieuw':l>=NEED?'ken ik':l?l+' van '+NEED:'lastig'}</span></div>`}).join('')).join('');
- $('start').disabled=!all.length;$('weak').disabled=!all.length||known===all.length;
+ $('sel').disabled=!all.length;$('sel').hidden=C.metas.length<2;$('weak').disabled=!all.length||known===all.length;
  draw(ms.includes(view)?view:ms[0]||C.metas[0],true)}
 
 // notes of a country: open beside the menu, folded during a question because they can give the answer away
 function tips(id,c,title){const d=$(id);d.hidden=!c?.tips?.length;if(d.hidden)return;d.firstElementChild.textContent=title;d.lastElementChild.innerHTML=c.tips.map(t=>`<li>${esc(t)}</li>`).join('')}
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function begin(weak){const q=shuffle(chosen().flatMap(m=>qs(m).filter(z=>!weak||lvl(m,z)<NEED).map(z=>[m.id,z.id])));
- if(q.length){round={c:C.id,q,total:q.length,missed:[]};next()}}
+function tick(ids){picked[C.id]=ids;store.set('rt-picked',picked)}
+function begin(weak){play(chosen().flatMap(m=>qs(m).filter(z=>!weak||lvl(m,z)<NEED).map(z=>[m.id,z.id])))}
+// all: every question of the round, so the same one can be started again at the end
+function play(all){if(all?.length){round={c:C.id,q:shuffle([...all]),total:all.length,missed:[],all};next()}}
 const square=i=>i.naturalWidth<i.naturalHeight*1.25;
 function cur(p=round.q[0]){const[a,b]=p,m=C.metas.find(m=>m.id===a);return[m,qs(m).find(z=>z.id===b)]}
 // a round under 100% is followed by one with only what was missed, until all of it is right on the first try
 function advance(r){const q=r.q.slice(1),d=r.q[0];if(q.length||!r.missed.length)return{...r,q};
  const again=shuffle([...r.missed]);if(again.length>1&&again[0][0]===d[0]&&again[0][1]===d[1])again.push(again.shift());
- return{c:r.c,q:again,total:again.length,missed:[],base:r.base||{total:r.total,missed:r.missed}}}
+ return{c:r.c,q:again,total:again.length,missed:[],all:r.all,base:r.base||{total:r.total,missed:r.missed}}}
 const more=()=>{const n=round.total;return!round.base||round.q.length<n||round.missed.length?'':n===1?' Nu nog eens die ene die niet in één keer goed was.':` Nu nog eens de ${n} die niet in één keer goed waren.`};
 function next(){wait=null;store.set(rk(),round);if(!round.q.length)return finish();
- const[m,z]=cur();$('home').hidden=true;$('quiz').hidden=false;draw(m,false);
+ const[m,z]=cur();$('home').hidden=true;$('quiz').hidden=false;draw(m,false);edge(z.light?.length?'dark':'');$('again').hidden=true;
  $('ask').textContent=C.whole?`${m.c.name}. ${m.ask}`:m.ask;found=[];lit=[];ask(z);$('note').textContent=m.note||'';$('help').open=false;tips('help',m.c,`Hulp ${m.c.name}`);
  // load the next photo early, so it is there without a wait
  if(round.q[1])(cur(round.q[1])[1].images||[]).forEach(i=>new Image().src='countries/'+i);
- $('chip').hidden=!moved;say('Klik op het goede gebied.','');$('stop').textContent='Stoppen';count()}
+ $('chip').hidden=!moved;say(z.light?.length?'Klik op het hoofdgebied, waar het het meest voorkomt.':'Klik op het goede gebied.','');$('stop').textContent='Stoppen';count()}
 function ask(q){const i=q.images?.length?q.images[Math.floor(Math.random()*q.images.length)]:null;$('photo').hidden=!i;$('cue').hidden=!!i;$('chip').className=i?'pic':'';
  if(i){const u='countries/'+i;$('photo').removeAttribute('src');$('photo').src=u;const t=new Image;t.onload=()=>{if(square(t))t.style.width='auto'};t.src=u;t.alt='';$('chip').replaceChildren(t)}else $('cue').textContent=$('chip').textContent=q.cue||q.name;const n=(q.cue||q.name).length;$('cue').style.fontSize=n>4?'56px':n>3?'88px':''}
 function count(){const n=round.q.length;$('left').textContent=(round.base?'Herhaling: nog ':'Nog ')+n+' te gaan';$('done').style.width=(1-n/round.total)*100+'%'}
+const edge=c=>$('map').className='play '+c;
 function say(t,c){$('msg').textContent=t;$('msg').className=c}
 function finish(){$('help').hidden=true;const{total:t,missed}=round.base||round,k=missed.length;round.over=true;store.set(rk(),null);$('chip').hidden=true;
  $('photo').hidden=true;$('cue').hidden=false;$('ask').textContent='Ronde klaar';$('cue').textContent=`${t-k}/${t}`;$('note').textContent=k?'in één keer goed in de eerste ronde':'in één keer goed';
  const ms=missed.map(([a,b])=>{const q=qs(C.metas.find(m=>m.id===a)).find(z=>z.id===b);return(C.whole?C.metas.find(m=>m.id===a).c.name+' ':'')+(q.cue||q.name)});
- say(k?`Nu heb je alles in één keer goed. Deze had je eerst fout: ${ms.join(', ')}.`:'Alles goed.','');$('left').textContent='Alles beantwoord';$('done').style.width='100%';$('stop').textContent='Verder';draw(view,true);$('stop').focus()}
+ say(k?`Nu heb je alles in één keer goed. Deze had je eerst fout: ${ms.join(', ')}.`:'Alles goed.','');$('left').textContent='Alles beantwoord';$('done').style.width='100%';$('stop').textContent='Naar het menu';draw(view,true);[...found,...lit].forEach(i=>el(i).classList.add('ok'));$('again').hidden=!round.all;$(round.all?'again':'stop').focus()}
 
-// second step: the lighter red areas, after the score is already saved
-function second(id,m,z){if(z.zones.includes(id)||lit.includes(id))return;last=id;
- if(!z.light.includes(id)){if(!z.also?.includes(id)){z.light.filter(i=>!lit.includes(i)).forEach(i=>el(i).classList.add('todo2'));say(`Daar niet. Klik de gele gebieden aan: ${z.light.map(i=>zone(m,i).names.join(', ')).join(', ')}.`,'')}return}
- lit.push(id);el(id).classList.remove('todo2');el(id).classList.add('also');const n=z.light.length-lit.length;
- if(n)say(`Goed, nog ${n} lichtrood gebied.`,'ok');else{round=advance(round);next();if(!round.over)say(`Goed: ${z.cue||z.name}.`+more(),'ok')}}
-function answer(id){if(!round||round.over)return;const[m,z]=cur(),good=z.zones.includes(id);if(wait==='light')return second(id,m,z);if(good&&!wait&&found.includes(id))return;
+// second step: the light red areas, after the score is already saved
+function second(id,m,z){if(z.zones.includes(id)||lit.includes(id))return;
+ if(!z.light.includes(id)){if(!z.also?.includes(id)){z.light.filter(i=>!lit.includes(i)).forEach(i=>el(i).classList.add('todo'));say(`Daar niet. Klik het lichtgroene gebied aan: ${z.light.map(i=>zone(m,i).names.join(', ')).join(', ')}.`,'')}return}
+ last=id;lit.push(id);el(id).classList.remove('todo');el(id).classList.add('ok');
+ if(lit.length<z.light.length)say('Goed, er hoort nog een gebied bij waar het minder voorkomt.','ok');else right(id,`Goed: ${z.cue||z.name}.`)}
+// a question is done. The next one comes at once; only after the very last one the green stays on the map for a moment
+function right(id,t){const g=zone(view,id).d,c=view.c;round=advance(round);
+ if(round.q.length){next();document.querySelector('.flash')?.remove();if(view.c===c)$('labels').insertAdjacentHTML('beforebegin',`<path class="flash" d="${g}"/>`);return say(t+more(),'ok')}
+ const r=round;wait='end';store.set(rk(),null);el(id).classList.add('ok');$('chip').hidden=true;count();say(t,'ok');setTimeout(()=>{if(round===r)finish()},1100)}
+function answer(id){if(!round||round.over||wait==='end')return;const[m,z]=cur(),good=z.zones.includes(id);if(wait==='light')return second(id,m,z);if(good&&!wait&&found.includes(id))return;
  if(wait==='show'){if(!good||found.includes(id))return;found.push(id);last=id;el(id).classList.replace('todo','ok');const n=z.zones.length-found.length;
   if(n)say(`Klik ook ${n===1?'het laatste lichtgroene gebied':`de andere ${n} lichtgroene gebieden`} aan.`,'ok');else{round.q.push(round.q.shift());next()}return}
  const k=key(m,z),p=prog[k]||{lv:0,ok:0,bad:0},pair=round.q[0],first=!round.missed.some(x=>x[0]===pair[0]&&x[1]===pair[1]);
  if(!wait&&z.also?.includes(id)){el(id).classList.add('also');say('Daar komt het ook voor, maar minder. Zoek het hoofdgebied.','');return}
  if(good&&found.push(id)<z.zones.length){last=id;el(id).classList.add('ok');say('Goed, er hoort nog een gebied bij.','ok');return}
  if(good){prog[k]={...p,lv:first?Math.min(NEED,p.lv+1):p.lv,ok:p.ok+1,t:Date.now()};save(k);
-  last=id;if(z.light?.length){wait='light';el(id).classList.add('ok');{const a=advance(round);store.set(rk(),a.q.length?a:null)};const n=z.light.length;say(`Goed: ${z.name}. Klik nu ook ${n===1?'het lichtrode gebied':`de ${n} lichtrode gebieden`} aan, waar het minder voorkomt.`,'ok');return}
-  round=advance(round);next();if(!round.over){el(id)?.classList.add('hit');say((z.cue?`Goed: ${z.cue} is ${z.name}.`:`Goed: ${z.name} (${where(m,z)}).`)+more(),'ok')}}
+  last=id;if(z.light?.length){wait='light';el(id).classList.add('ok');edge('light');const a=advance(round);store.set(rk(),a.q.length?a:null);say(`Goed: ${z.name}. Klik nu ${z.light.length===1?'het gebied':`de ${z.light.length} gebieden`} aan waar het minder voorkomt.`,'ok');return}
+  right(id,z.cue?`Goed: ${z.cue} is ${z.name}.`:`Goed: ${z.name} (${where(m,z)}).`)}
  else{prog[k]={...p,lv:0,bad:p.bad+1,t:Date.now()};save(k);if(first)round.missed.push(pair);
   const w=zone(m,id);el(id).classList.add('bad');tag(w,true);z.zones.forEach(i=>{el(i).classList.add(found.includes(i)?'ok':'todo');tag(zone(m,i),true)});
   const todo=`Klik ${z.zones.length-found.length===1?'het lichtgroene gebied':'alle lichtgroene gebieden'} aan om door te gaan; deze komt aan het einde terug.`;
-  say(z.cue?`Dat is ${w.cue||w.names.join(', ')}. ${z.cue} ligt in het lichtgroen. ${todo}`:`${z.light?.includes(id)?`${w.names.join(', ')} is lichtrood en komt pas daarna`:`Dat is ${w.names.join(', ')}`}. ${z.name}: ${where(m,z)}. ${todo}`,'bad');wait='show';
+  say(z.cue?`Dat is ${w.cue||w.names.join(', ')}. ${z.cue} ligt in het lichtgroen. ${todo}`:`${z.light?.includes(id)?`${w.names.join(', ')} heeft het ook, maar minder`:`Dat is ${w.names.join(', ')}`}. ${z.name}: ${where(m,z)}. ${todo}`,'bad');wait='show';
   store.set(rk(),{...round,q:[...round.q.slice(1),pair]})}}
 
 function save(k){store.set('rt-progress',prog);dirty.add(k);push()}
@@ -185,12 +194,12 @@ $('map').addEventListener('keydown',e=>{const z=e.target.closest?.('.z');if(z&&(
 const show=e=>{const r=e.target.closest?.('.row');document.querySelectorAll('.z.show').forEach(z=>z.classList.remove('show'));document.querySelectorAll('.z.show2').forEach(z=>z.classList.remove('show2'));if(!r)return;
  const m=C.metas.find(m=>m.id===r.dataset.m2);if(m!==view)draw(m,true);if(!r.dataset.q)return;const q=qs(m).find(q=>q.id===r.dataset.q);q.zones.forEach(i=>el(i).classList.add('show'));q.light?.forEach(i=>el(i).classList.add('show2'))};
 $('rows').addEventListener('pointerover',show);$('rows').addEventListener('focusin',show);$('rows').addEventListener('pointerleave',()=>show({target:{}}));
-$('metas').addEventListener('change',()=>{picked[C.id]=[...document.querySelectorAll('[data-m]:checked')].map(i=>i.dataset.m);store.set('rt-picked',picked);panel()});
+$('metas').addEventListener('change',()=>{tick([...document.querySelectorAll('[data-m]:checked')].map(i=>i.dataset.m));panel()});
 // square and tall photos, such as road signs, are shown whole
 $('photo').onload=e=>{const i=e.target;i.style.objectFit=square(i)?'contain':''};
 $('style').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;const id=b.dataset.s;store.set('rt-map',id);styles();$('style-'+id).focus();document.querySelector('.bg').setAttribute('href','countries/'+look().src)};
 $('help').ontoggle=e=>{if(e.target.open)e.target.scrollIntoView({block:'nearest'})};
-$('start').onclick=()=>begin(false);$('weak').onclick=()=>begin(true);$('stop').onclick=home;
+$('start').onclick=()=>{tick(C.metas.map(m=>m.id));begin(false)};$('sel').onclick=()=>begin(false);$('again').onclick=()=>play(round.all);$('weak').onclick=()=>begin(true);$('stop').onclick=home;
 $('reset').onclick=()=>{if(!sure){$('reset').textContent='Zeker weten? Klik nog eens';sure=setTimeout(()=>{sure=0;$('reset').textContent='Voortgang wissen'},4000);return}
  clearTimeout(sure);sure=0;$('reset').textContent='Voortgang wissen';chosen().forEach(m=>qs(m).forEach(z=>{const k=key(m,z);if(prog[k]){prog[k]={lv:0,ok:0,bad:0,t:Date.now()};save(k)}}));panel()};
 // a failed download is tried twice more
@@ -273,7 +282,7 @@ async function earth(){if(B.contains('earth')||B.contains('busy')||!C)return;try
   box.innerHTML=`<svg role="group" aria-label="Wereldkaart"><g class="bg"><image href="countries/world.jpg" width="${W.w}" height="${W.h}" preserveAspectRatio="none"/></g><path class="veil" d="${W.around}"/><path class="sea" d="M-4000-4000H5000V5000H-4000Z${W.coast}"/><path class="al" d="${W.lines}"/>${put(c=>`<path ${a(c)} tabindex="0" role="button" aria-label="${esc(named(c.id))}" d="${c.d}"/>`)}${put(c=>`<circle ${a(c)} cx="${c.at[0]}" cy="${c.at[1]}"/>`)}</svg>`;
   const k=box.querySelectorAll('circle');W.countries.forEach((c,i)=>c.dot=k[i])}
  $('back').textContent=(round&&!round.over?'Verder met ':'Terug naar ')+C.name;$('lost').textContent='';land1();B.add('earth');setTimeout(()=>{try{ready()}catch{}},400);
- const now=W.countries.find(c=>c.id===view?.c.id);box.querySelectorAll('.c').forEach(e=>e.classList.toggle('now',e.dataset.c===now?.id));
+ const now=W.countries.find(c=>c.id===view?.c.id);
  const end=widest(),from=now?Math.max(now.box[2],now.box[3]*box.clientWidth/box.clientHeight)*1.1:end,x=now?now.box[0]+now.box[2]/2:W.w/2,y=now?now.box[1]+now.box[3]/2:W.h/2;
  // zoom out from the country to the whole world
  const me=++run,t0=performance.now(),ms=matchMedia('(prefers-reduced-motion:reduce)').matches?0:350;

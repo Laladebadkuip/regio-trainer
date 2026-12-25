@@ -137,13 +137,19 @@
     },
     {
      "id": "zuidwest",
-     "name": "Westen en zuidwesten",
+     "name": "Westkust en zuidwesten",
      "provinces": [
       "FI-19",
       "FI-18",
       "FI-06",
       "FI-12",
-      "FI-03",
+      "FI-03"
+     ]
+    },
+    {
+     "id": "rest-zuid",
+     "name": "Rest van het zuidwesten",
+     "provinces": [
       "FI-17",
       "FI-11",
       "FI-16",
@@ -175,21 +181,24 @@
     {
      "id": "sneeuwpaal",
      "name": "Sneeuwpaal met 2 lange reflectoren",
-     "zones": [
-      "lapland"
-     ],
      "images": [
       "finland-sneeuwpaal.jpg"
+     ],
+     "zones": [
+      "lapland"
      ]
     },
     {
      "id": "boerenland",
      "name": "Veel boerenland",
+     "images": [
+      "finland-boerenland.jpg"
+     ],
      "zones": [
       "zuidwest"
      ],
-     "images": [
-      "finland-boerenland.jpg"
+     "light": [
+      "rest-zuid"
      ]
     }
    ]

@@ -73,20 +73,32 @@
    "zones": [
     {
      "id": "west",
-     "name": "Westen: Rangpur, Rajshahi, Khulna, Dhaka en Barishal",
+     "name": "Westen: Rajshahi, Khulna, Dhaka en Barishal",
      "provinces": [
       "BD-E",
       "BD-D",
       "BD-C",
-      "BD-A",
+      "BD-A"
+     ]
+    },
+    {
+     "id": "rangpur",
+     "name": "Rangpur",
+     "provinces": [
       "BD-F"
      ]
     },
     {
      "id": "mymensingh",
-     "name": "Mymensingh en Sylhet",
+     "name": "Mymensingh",
      "provinces": [
-      "BD-H",
+      "BD-H"
+     ]
+    },
+    {
+     "id": "sylhet",
+     "name": "Sylhet",
+     "provinces": [
       "BD-G"
      ]
     },
@@ -102,23 +114,32 @@
     {
      "id": "schilddak",
      "name": "Metalen schilddaken",
-     "zones": [
-      "west",
-      "chittagong"
-     ],
      "images": [
       "bangladesh-schilddak.jpg"
+     ],
+     "zones": [
+      "west"
+     ],
+     "light": [
+      "rangpur",
+      "chittagong"
      ]
     },
     {
      "id": "driehoek",
      "name": "Daken met een driehoekig raampje onder de nok",
+     "images": [
+      "bangladesh-driehoek.jpg"
+     ],
      "zones": [
+      "sylhet"
+     ],
+     "light": [
       "mymensingh",
       "chittagong"
      ],
-     "images": [
-      "bangladesh-driehoek.jpg"
+     "also": [
+      "rangpur"
      ]
     }
    ]

@@ -269,7 +269,13 @@
       "GH-UW",
       "GH-UE",
       "GH-NP-nw",
-      "GH-NP-no",
+      "GH-NP-no"
+     ]
+    },
+    {
+     "id": "overgang",
+     "name": "Overgang",
+     "provinces": [
       "GH-NP-zw",
       "GH-NP-zo",
       "GH-BA-n"
@@ -300,21 +306,24 @@
     {
      "id": "savanne",
      "name": "Savanne met droge grond",
+     "images": [
+      "ghana-savanne.jpg"
+     ],
      "zones": [
       "noorden"
      ],
-     "images": [
-      "ghana-savanne.jpg"
+     "light": [
+      "overgang"
      ]
     },
     {
      "id": "bos",
      "name": "Dicht bos met palmen",
-     "zones": [
-      "zuidwest"
-     ],
      "images": [
       "ghana-bos.jpg"
+     ],
+     "zones": [
+      "zuidwest"
      ]
     }
    ]
